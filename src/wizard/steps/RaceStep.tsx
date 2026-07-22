@@ -1,36 +1,11 @@
 import { useTranslation } from 'react-i18next'
-import {
-  Clock,
-  Clover,
-  Footprints,
-  Moon,
-  Mountain,
-  Ruler,
-  ShieldCheck,
-  ShieldPlus,
-  Sparkles,
-  Star,
-  Swords,
-  Wind,
-  type LucideIcon,
-} from 'lucide-react'
+import { Footprints, Ruler, Star } from 'lucide-react'
 import { RACES } from '../../data/races'
 import { ABILITY_KEYS, formatModifier } from '../../types/character'
 import { useWizard } from '../WizardContext'
 import './steps.css'
 
-/**
- * Presentation-only trait -> icon mapping, positional to each race's
- * race.<key>.traits translation array. Traits are freeform display text
- * (no structured key per trait), so icons are matched by order, not content.
- */
-const TRAIT_ICONS: Record<string, LucideIcon[]> = {
-  human: [Sparkles],
-  elf: [Moon, Sparkles, Clock],
-  dwarf: [Moon, ShieldPlus, Swords, Mountain],
-  halfling: [Clover, ShieldCheck, Wind],
-}
-const FALLBACK_TRAIT_ICON = Star
+const TRAIT_ICON = Star
 
 export function RaceStep() {
   const { t } = useTranslation()
@@ -55,7 +30,6 @@ export function RaceStep() {
           const bonuses = ABILITY_KEYS.filter((key) => race.abilityBonuses[key]).map(
             (key) => `${t(`ability.${key}`)} ${formatModifier(race.abilityBonuses[key]!)}`,
           )
-          const traitIcons = TRAIT_ICONS[race.key] ?? []
           const selected = character.raceKey === race.key
 
           return (
@@ -87,15 +61,12 @@ export function RaceStep() {
                   <span className="sr-only">{t('wizard.race.size')}: </span>
                   {t(`size.${race.size}`)}
                 </li>
-                {traits.map((trait, index) => {
-                  const Icon = traitIcons[index] ?? FALLBACK_TRAIT_ICON
-                  return (
-                    <li key={trait}>
-                      <Icon size={16} aria-hidden="true" />
-                      {trait}
-                    </li>
-                  )
-                })}
+                {traits.map((trait) => (
+                  <li key={trait}>
+                    <TRAIT_ICON size={16} aria-hidden="true" />
+                    {trait}
+                  </li>
+                ))}
               </ul>
 
               <ul className="race-card__languages">
