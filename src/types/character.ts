@@ -1,0 +1,238 @@
+export type AbilityKey = 'str' | 'dex' | 'con' | 'int' | 'wis' | 'cha'
+
+export type AbilityScores = Record<AbilityKey, number>
+
+export type SkillKey =
+  | 'acrobatics'
+  | 'animalHandling'
+  | 'arcana'
+  | 'athletics'
+  | 'deception'
+  | 'history'
+  | 'insight'
+  | 'intimidation'
+  | 'investigation'
+  | 'medicine'
+  | 'nature'
+  | 'perception'
+  | 'performance'
+  | 'persuasion'
+  | 'religion'
+  | 'sleightOfHand'
+  | 'stealth'
+  | 'survival'
+
+export interface SkillDefinition {
+  key: SkillKey
+  ability: AbilityKey
+}
+
+export type SizeKey = 'small' | 'medium'
+
+export interface RaceDefinition {
+  key: string
+  abilityBonuses: Partial<AbilityScores>
+  /** speed in meters, following the pt-BR SRD conversion (9m/7.5m) */
+  speed: number
+  size: SizeKey
+  skillProficiencies?: SkillKey[]
+}
+
+export interface ClassSpellcasting {
+  ability: AbilityKey
+  cantripsKnown: number
+  /** 1st-level spell slots at level 1 */
+  spellSlotsLevel1: number
+  /** how many 1st-level spells go into the spellbook/known list (e.g. Wizard) vs prepared from full list (e.g. Cleric) */
+  spellSelectionMode: 'known' | 'preparedFromFull'
+  /** fixed count for 'known' casters; ignored for 'preparedFromFull' (computed from ability mod + level) */
+  spellsKnownOrPreparedCount?: number
+}
+
+/** level-gated feature reference; text lives at class.<classKey>.features.<key>.{name,description} */
+export interface ClassFeature {
+  key: string
+  level: number
+}
+
+/** one pick within a class's exclusive-resource pool (fighting style option, maneuver, invocation, ...) */
+export interface ExclusiveResourceOption {
+  key: string
+  /** minimum class/subclass level to pick this option, when the source data specifies one */
+  levelMin: number | null
+}
+
+/** a pool of choices unique to a class, e.g. estilos_de_luta, manobras, invocacoes_misticas */
+export interface ExclusiveResource {
+  key: string
+  options: ExclusiveResourceOption[]
+}
+
+/** text lives at class.<classKey>.subclasses.<key>.{name,description} and ...features.<featureKey>.* */
+export interface SubclassDefinition {
+  key: string
+  hasSpellcasting: boolean
+  features: ClassFeature[]
+}
+
+/**
+ * one independent starting-equipment choice (e.g. "armor" or "secondary weapon");
+ * text lives at class.<classKey>.equipment.<groupKey>.<optionKey>.{label,items}
+ */
+export interface EquipmentChoiceGroup {
+  key: string
+  optionKeys: string[]
+}
+
+export interface ClassDefinition {
+  key: string
+  hitDie: number
+  savingThrows: AbilityKey[]
+  /** count of translated proficiency-list entries at class.<key>.armorProficiencies etc, for display only */
+  skillChoices: {
+    count: number
+    options: SkillKey[]
+  }
+  startingEquipment: EquipmentChoiceGroup[]
+  spellcasting?: ClassSpellcasting
+  features: ClassFeature[]
+  exclusiveResources: ExclusiveResource[]
+  subclasses: SubclassDefinition[]
+}
+
+export interface BackgroundDefinition {
+  key: string
+  skillProficiencies: SkillKey[]
+  /** number of extra languages granted, chosen freely by the player */
+  languages: number
+  goldPieces: number
+  /** whether to render background.<key>.toolProficiencies (list lives in i18n only) */
+  hasToolProficiencies: boolean
+}
+
+export type SpellSchoolKey =
+  | 'abjuration'
+  | 'conjuration'
+  | 'divination'
+  | 'enchantment'
+  | 'evocation'
+  | 'illusion'
+  | 'necromancy'
+  | 'transmutation'
+
+export interface SpellDefinition {
+  key: string
+  level: number
+  school: SpellSchoolKey
+  ritual: boolean
+  concentration: boolean
+  classes: string[]
+  components: {
+    verbal: boolean
+    somatic: boolean
+    /** whether a material component is required; the description text lives at spell.<key>.materialComponent */
+    material: boolean
+  }
+}
+
+export type CoinKey = 'pc' | 'ps' | 'pe' | 'po' | 'pp'
+
+export interface Cost {
+  value: number
+  coin: CoinKey
+}
+
+export type WeaponCategoryKey = 'simpleMelee' | 'simpleRanged' | 'martialMelee' | 'martialRanged'
+
+export type DamageTypeKey = 'bludgeoning' | 'piercing' | 'slashing'
+
+export type WeaponPropertyKey =
+  | 'finesse'
+  | 'light'
+  | 'heavy'
+  | 'twoHanded'
+  | 'versatile'
+  | 'thrown'
+  | 'ammunition'
+  | 'reach'
+  | 'reload'
+  | 'special'
+
+export interface WeaponProperty {
+  key: WeaponPropertyKey
+  /** raw numeric fragment from the source data (range, versatile die, ...), untranslated */
+  detail?: string
+}
+
+export interface WeaponDefinition {
+  key: string
+  category: WeaponCategoryKey
+  cost: Cost
+  damage: { dice: string; type: DamageTypeKey } | null
+  weightKg: number
+  properties: WeaponProperty[]
+}
+
+export type ArmorCategoryKey = 'light' | 'medium' | 'heavy' | 'shield'
+
+export interface ArmorDefinition {
+  key: string
+  category: ArmorCategoryKey
+  cost: Cost
+  baseAC: number | null
+  bonusAC: number | null
+  addsDexModifier: boolean
+  maxDexBonus: number | null
+  strengthRequirement: number | null
+  stealthDisadvantage: boolean
+  weightKg: number
+}
+
+export interface Character {
+  name: string
+  raceKey: string | null
+  classKey: string | null
+  subclassKey: string | null
+  backgroundKey: string | null
+  abilityScores: AbilityScores
+  skillProficiencies: SkillKey[]
+  /** equipment-group key -> chosen option key */
+  equipmentChoices: Record<string, string>
+  /** exclusive-resource key (e.g. estilos_de_luta) -> chosen option key(s); single-pick resources hold exactly one */
+  resourceChoices: Record<string, string[]>
+  selectedSpells: string[]
+  currentHp: number | null
+}
+
+export const ABILITY_KEYS: AbilityKey[] = ['str', 'dex', 'con', 'int', 'wis', 'cha']
+
+export const SKILLS: SkillDefinition[] = [
+  { key: 'acrobatics', ability: 'dex' },
+  { key: 'animalHandling', ability: 'wis' },
+  { key: 'arcana', ability: 'int' },
+  { key: 'athletics', ability: 'str' },
+  { key: 'deception', ability: 'cha' },
+  { key: 'history', ability: 'int' },
+  { key: 'insight', ability: 'wis' },
+  { key: 'intimidation', ability: 'cha' },
+  { key: 'investigation', ability: 'int' },
+  { key: 'medicine', ability: 'wis' },
+  { key: 'nature', ability: 'int' },
+  { key: 'perception', ability: 'wis' },
+  { key: 'performance', ability: 'cha' },
+  { key: 'persuasion', ability: 'cha' },
+  { key: 'religion', ability: 'int' },
+  { key: 'sleightOfHand', ability: 'dex' },
+  { key: 'stealth', ability: 'dex' },
+  { key: 'survival', ability: 'wis' },
+]
+
+export function abilityModifier(score: number): number {
+  return Math.floor((score - 10) / 2)
+}
+
+export function formatModifier(mod: number): string {
+  return mod >= 0 ? `+${mod}` : `${mod}`
+}
+
+export const PROFICIENCY_BONUS_LEVEL_1 = 2
