@@ -1,0 +1,729 @@
+{
+  "padrao_hipnotico": {
+    "nome": "Padrão Hipnótico",
+    "nivel": 3,
+    "escola": "Ilusão",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "36 metros",
+    "componentes": {
+      "verbal": false,
+      "somatico": true,
+      "material": "uma vareta brilhante de incenso ou um frasco de cristal cheio de material fosforescente"
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Você cria um padrão retorcido de cores que se entrelaça através do ar dentro de um cubo de 9 metros, dentro do alcance. O padrão aparece por um momento depois desaparece. Cada criatura na área que ver o padrão, deve realizar um teste de resistência de Sabedoria. Se falhar na resistência, a criatura fica enfeitiçada pela duração. Enquanto estiver enfeitiçada por essa magia, a criatura está incapacitada e tem deslocamento 0.\nA magia acaba em uma criatura afetada se ela sofrer dano ou se alguém usar uma ação para agitar a criatura para tira-la de seu estupor.",
+    "classes": [
+      "Bardo",
+      "Bruxo",
+      "Feiticeiro",
+      "Mago"
+    ]
+  },
+  "palavra_curativa": {
+    "nome": "Palavra Curativa",
+    "nivel": 1,
+    "escola": "Evocação",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação bônus",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": false,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Uma criatura, à sua escolha, que você possa ver dentro do alcance recupera uma quantidade de pontos de vida igual a 1d4 + seu modificador de habilidade de conjuração. Essa magia não tem efeito em mortos-vivos ou constructos\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 2° nível ou superior, a cura aumenta em 1d4 para cada nível do espaço acima do 1°.",
+    "classes": [
+      "Bardo",
+      "Clérigo",
+      "Druida"
+    ]
+  },
+  "palavra_curativa_em_massa": {
+    "nome": "Palavra Curativa em Massa",
+    "nivel": 3,
+    "escola": "Evocação",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação bônus",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": false,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "À medida que você brada palavras de restauração, até seis criaturas, à sua escolha, que você possa ver, dentro do alcance, recuperam uma quantidade de pontos de vida igual a 1d4 + seu modificador de habilidade de conjuração. Essa magia não afeta mortos-vivos ou constructos.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 4° nível ou superior, a cura aumenta em 1d4 para cada nível do espaço acima do 3°.",
+    "classes": [
+      "Clérigo"
+    ]
+  },
+  "palavra_de_poder_atordoar": {
+    "nome": "Palavra de Poder Atordoar",
+    "nivel": 8,
+    "escola": "Encantamento",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": false,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você pronuncia uma palavra de poder que pode oprimir a mente de uma criatura que você possa ver, dentro do alcance, deixando-a estupefata. Se o alvo escolhido estiver com 150 pontos de vida ou menos, ele ficará atordoado. Do contrário, essa magia não produz efeito.\nO alvo atordoado deve realizar um teste de resistência de Constituição no final de cada um dos turnos dele. Se obtiver sucesso na resistência, o efeito de atordoamento termina.",
+    "classes": [
+      "Bardo",
+      "Bruxo",
+      "Feiticeiro",
+      "Mago"
+    ]
+  },
+  "palavra_de_poder_curar": {
+    "nome": "Palavra de Poder Curar",
+    "nivel": 9,
+    "escola": "Evocação",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Uma onda de energia curativa inunda a criatura tocada. O alvo recupera todos os seus pontos de vida. Se a criatura estiver enfeitiçada, amedrontada, paralisada ou atordoada, a condição termina. Se a criatura estiver caída, ela pode usar a reação dela para se levantar. Essa magia não afeta mortos-vivos ou constructos.",
+    "classes": [
+      "Bardo"
+    ]
+  },
+  "palavra_de_poder_matar": {
+    "nome": "Palavra de Poder Matar",
+    "nivel": 9,
+    "escola": "Encantamento",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": false,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você profere uma palavra de poder que pode compelir uma criatura que você possa ver, dentro do alcance, a morrer instantaneamente. Se o alvo escolhido estiver com 100 pontos de vida ou menos, ele morre. Do contrário, essa magia não produz efeito.",
+    "classes": [
+      "Bardo",
+      "Bruxo",
+      "Feiticeiro",
+      "Mago"
+    ]
+  },
+  "palavra_de_recordacao": {
+    "nome": "Palavra de Recordação",
+    "nivel": 6,
+    "escola": "Conjuração",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "1,5 metro",
+    "componentes": {
+      "verbal": true,
+      "somatico": false,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você e até cinco criaturas voluntária a 1,5 metro de você, instantaneamente são teletransportadas para um santuário previamente designado. Você e qualquer criatura que se teletransportar com você, aparece no espaço desocupado mais próximo do ponto que você designou quando preparou seu santuário (veja abaixo). Se você conjurar essa magia sem ter preparado um santuário primeiro, a magia não funciona.\nVocê deve designar um santuário na conjuração dessa magia dentro de um local, como um templo dedicado ou fortemente ligado a sua divindade. Se você tentar conjurar essa magia dessa forma em uma área que não seja dedicada à sua divindade, a magia não funciona.",
+    "classes": [
+      "Clérigo"
+    ]
+  },
+  "palavra_divina": {
+    "nome": "Palavra Divina",
+    "nivel": 7,
+    "escola": "Evocação",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação bônus",
+    "alcance": "9 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": false,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você profere uma palavra divina, imbuída com o poder que moldou o mundo na aurora da criação. Escolha qualquer quantidade de criaturas que você possa ver dentro do alcance. Cada criatura que puder ouvir você deve realizar um teste de resistência de Carisma. Ao falhar na resistência, uma criatura sofre um efeito baseado nos seus pontos de vida atuais:\n• 50 pontos de vida ou menos: surda por 1 minuto\n• 40 pontos de vida ou menos: surda e cega por 10 minutos\n• 30 pontos de vida ou menos: surda, cega e atordoada por 1 hora\n• 20 pontos de vida ou menos: morta instantaneamente\nIndependentemente dos seus pontos de vida atuais, um celestial, corruptor, elemental ou fada que falhar na sua resistência é obrigado a voltar para o plano de origem dele (se já não for aqui) e não pode retornar para o plano atual por 24 horas através de nenhum meio inferior à magia desejo.",
+    "classes": [
+      "Clérigo"
+    ]
+  },
+  "parar_o_tempo": {
+    "nome": "Parar o Tempo",
+    "nivel": 9,
+    "escola": "Transmutação",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Pessoal",
+    "componentes": {
+      "verbal": true,
+      "somatico": false,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você, por um breve momento, para o fluxo do tempo pra tudo, menos pra você. Nenhum tempo se passa para as outras criaturas, enquanto você realiza 1d4 + 1 turnos de uma vez, durante os quais você pode usar ações e se mover normalmente.\nEssa magia termina se uma das ações que você fizer durante esse período ou qualquer efeito que você criar, afetar uma criatura diferente de você ou um objeto que esteja sendo vestido ou carregado por outro que não você. Além disso, a magia termina se você se mover para um lugar a mais de 300 metros do local onde você conjurou essa magia.",
+    "classes": [
+      "Feiticeiro",
+      "Mago"
+    ]
+  },
+  "passo_nebuloso": {
+    "nome": "Passo Nebuloso",
+    "nivel": 2,
+    "escola": "Conjuração",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação bônus",
+    "alcance": "Pessoal",
+    "componentes": {
+      "verbal": true,
+      "somatico": false,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Brevemente envolto por uma neblina prateada, você se teletransporta a até 9 metros para um espaço desocupado que você possa ver.",
+    "classes": [
+      "Bruxo",
+      "Feiticeiro",
+      "Mago"
+    ]
+  },
+  "passos_longos": {
+    "nome": "Passos Longos",
+    "nivel": 1,
+    "escola": "Transmutação",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um pouco de barro"
+    },
+    "duracao": "1 hora",
+    "concentracao": false,
+    "descricao": "Você toca uma criatura. O deslocamento do alvo aumenta em 3 metros, até a magia acabar.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 2° nível ou superior, você pode afetar uma criatura adicional para cada nível do espaço acima do 1°.",
+    "classes": [
+      "Bardo",
+      "Druida",
+      "Mago",
+      "Patrulheiro"
+    ]
+  },
+  "passos_sem_pegadas": {
+    "nome": "Passos sem Pegadas",
+    "nivel": 2,
+    "escola": "Abjuração",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Pessoal",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "cinzas de uma folha de visco queimada e um ramo de pinheiro"
+    },
+    "duracao": "Concentração, até 1 hora",
+    "concentracao": true,
+    "descricao": "Um véu de sombras e silencia irradia de você, encobrindo você e seus companheiros contra detecção. Pela duração, cada criatura, à sua escolha, a até 9 metros de você (incluindo você) recebe +10 de bônus em testes de Destreza (Furtividade) e não pode ser rastreada, exceto por meio mágicos. Uma criatura que receber esse bônus não deixa quaisquer pegadas ou outros vestígios da sua passagem.",
+    "classes": [
+      "Druida",
+      "Patrulheiro"
+    ]
+  },
+  "patas_de_aranha": {
+    "nome": "Patas de Aranha",
+    "nivel": 2,
+    "escola": "Transmutação",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "uma gota de betume e uma aranha"
+    },
+    "duracao": "Concentração, até 1 hora",
+    "concentracao": true,
+    "descricao": "Até a magia acabar, uma criatura voluntária que você tocar, recebe a habilidade de se mover para cima, para baixo e através de superfícies verticais e de cabeça para baixo pelos tetos, enquanto deixa suas mãos livres. O alvo também ganha deslocamento de escalada igual a seu deslocamento de caminhada.",
+    "classes": [
+      "Bruxo",
+      "Feiticeiro",
+      "Mago"
+    ]
+  },
+  "pele_de_arvore": {
+    "nome": "Pele de Árvore",
+    "nivel": 2,
+    "escola": "Transmutação",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um pedaço de casca de carvalho"
+    },
+    "duracao": "Concentração, até 1 hora",
+    "concentracao": true,
+    "descricao": "Você toca uma criatura voluntária. Até o fim da magia, a pele da criatura fica rígida, similar a casca de um carvalho, e a CA do alvo não pode ser inferior a 16, independentemente do tipo de armadura que ela esteja vestindo.",
+    "classes": [
+      "Druida",
+      "Patrulheiro"
+    ]
+  },
+  "pele_de_pedra": {
+    "nome": "Pele de Pedra",
+    "nivel": 4,
+    "escola": "Abjuração",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "pó de diamante no valor de 100 po, consumido pela magia"
+    },
+    "duracao": "Concentração, até 1 hora",
+    "concentracao": true,
+    "descricao": "Essa magia transforma a pele de uma criatura voluntária que você tocar em rocha sólida. Até a magia acabar, o alvo tem resistência a dano de concussão, cortante e perfurante não-mágico.",
+    "classes": [
+      "Druida",
+      "Feiticeiro",
+      "Mago",
+      "Patrulheiro"
+    ]
+  },
+  "pequena_cabana_de_leomund": {
+    "nome": "Pequena Cabana de Leomund",
+    "nivel": 3,
+    "escola": "Evocação",
+    "ritual": true,
+    "tempo_conjuracao": "1 minuto",
+    "alcance": "Pessoal (hemisfério de 3 metros de raio)",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "uma pequena conta de cristal"
+    },
+    "duracao": "8 horas",
+    "concentracao": false,
+    "descricao": "Um domo de energia imóvel, de 3 metros de raio, aparece do nada, ao seu redor e acima de você e permanece parado pela duração. A magia termina se você deixar a área.\nNove criaturas de tamanho Médio ou menor podem caber dentro do domo com você. A magia falha se a área incluir criaturas maiores ou mais de nove criaturas. Criaturas e objetos dentro do domo quando você conjurou essa magia, podem se mover através dele livremente. Todas as outras criaturas e objetos são bloqueados ao tentarem atravessa-lo. Magias e outros efeitos mágicos não podem se estender através do domo ou serem conjurados através dele. A atmosfera dentro do espaço é confortável e seca, independente do clima do lado de fora.\nAté a magia acabar, você pode comandar o interior para que fique mal iluminado ou escuro. O domo é opaco do lado de fora, de qualquer cor que você desejar, mas é transparente do lado de dentro.",
+    "classes": [
+      "Bardo",
+      "Mago"
+    ]
+  },
+  "perdicao": {
+    "nome": "Perdição",
+    "nivel": 1,
+    "escola": "Encantamento",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "9 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "uma gota de sangue"
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Até três criaturas, à sua escolha, que você possa ver dentro do alcance, devem realizar um teste de resistência de Carisma. Sempre que um alvo que falhou nessa resistência realizar uma jogada de ataque ou um teste de resistência antes da magia acabar, o alvo deve rolar um d4 e subtrair o valor rolado da jogada de ataque ou teste de resistência.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 2° nível ou superior, você pode afetar uma criatura adicional para cada nível do espaço acima do 1°.",
+    "classes": [
+      "Bardo",
+      "Clérigo"
+    ]
+  },
+  "piscar": {
+    "nome": "Piscar",
+    "nivel": 3,
+    "escola": "Transmutação",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Pessoal",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "1 minuto",
+    "concentracao": false,
+    "descricao": "Role um d20 no final de cada um dos seus turnos pela duração da magia. Com um resultado de 11 ou maior, você desaparece do seu plano de existência atual e reaparece no Plano Etéreo (a magia falha e a conjuração é perdida se você já estiver nesse plano). No início do seu próximo turno e quando a magia terminar, se você estiver no Plano Etéreo, você retorna a um espaço desocupado de sua escolha que você possa ver a até 3 metros do espaço em que você desapareceu. Se não houver um espaço disponível dentro do alcance, você reaparece no espaço desocupado mais próximo (escolhido aleatoriamente, se existir mais de um espaço a mesma distância). Você pode dissipar a magia com uma ação.\nQuando estiver no Plano Etéreo, você pode ver e ouvir o plano de onde você veio, que aparece em tons de cinza, e você não pode ver nada além de 18 metros. Você só pode afetar ou ser afetado por outras criaturas no Plano Etéreo. As criaturas que não estiverem lá não podem notar você nem interagir com você, a não ser que elas tenham uma habilidade que as permita.",
+    "classes": [
+      "Feiticeiro",
+      "Mago"
+    ]
+  },
+  "porta_dimensional": {
+    "nome": "Porta Dimensional",
+    "nivel": 4,
+    "escola": "Conjuração",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "150 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": false,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você se teletransporte da sua posição atual para qualquer local dentro do alcance. Você aparece exatamente no local desejado. Pode ser um lugar que você possa ver, um que você possa visualizar ou um que você possa descrever indicando a distância e direção, como “60 metros diretamente pra baixo” ou “90 metros, subindo para noroeste num ângulo de 45 graus”.\nVocê pode levar objetos com você, contanto que o peso deles não exceda o que você pode carregar. Você também pode levar uma criatura voluntária do seu tamanho ou menor, que esteja carregando equipamento até o limite da capacidade de carga dela. A criatura deve estar a 1,5 metro de você quando você conjurar a magia.\nSe você aparecer em um lugar que já esteja ocupado por um objeto ou uma criatura, você e qualquer criatura viajando com você, sofrem 4d6 de dano de energia cada um e a magia falha em teletransportar vocês.",
+    "classes": [
+      "Bardo",
+      "Bruxo",
+      "Feiticeiro",
+      "Mago"
+    ]
+  },
+  "portal": {
+    "nome": "Portal",
+    "nivel": 9,
+    "escola": "Conjuração",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um diamante valendo, no mínimo, 5.000 po"
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Você conjura um portal conectando um espaço desocupado que você possa ver, dentro do alcance, a uma localização precisa em um plano de existência diferente. O portal é uma abertura circular, que você pode fazer ter de 1,5 a 6 metros de diâmetro. Você pode orientar o portal em qualquer direção, à sua escolha. O portal permanece pela duração.\nO portal terá uma frente e um fundo em cada plano que ele aparecer. Viajar pelo portal só é possível ao atravessa-lo pela frente. Qualquer coisa que o fizer, é instantaneamente transportado para o outro plano, aparecendo no espaço desocupado mais próximo do portal.\nDivindades e outros soberanos planares podem impedir que portais criados através dessa magia se abram na presença deles ou em qualquer parte dos seus domínios.\nQuando você conjurar essa magia, você pode falar o nome de uma criatura especifica (um pseudônimo, título ou apelido não funcionará). Se essa criatura estiver em um plano diferente do que você está, o portal se abre na vizinhança imediata da criatura nomeada e suga a criatura para dentro do portal, fazendo-a aparecer no espaço desocupado mais próximo do seu lado do portal. Você não adquire qualquer poder especial sobre a criatura e ela está livre para agir como o Mestre julgar apropriado. Ela pode ir embora, atacar você ou ajudar você.",
+    "classes": [
+      "Clérigo",
+      "Feiticeiro",
+      "Mago"
+    ]
+  },
+  "portal_arcano": {
+    "nome": "Portal Arcano",
+    "nivel": 6,
+    "escola": "Conjuração",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "150 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Concentração, até 10 minutos",
+    "concentracao": true,
+    "descricao": "Você cria portais de teletransporte conectados que permanecem abertos pela duração. Escolha dois pontos no solo que você possa ver, um ponto a até 3 metros de você e outro a até 150 metros de você. Um portal circular, com 3 metros de diâmetro, se abre em cada ponto. Se o portal se abriria num local ocupado por uma criatura, a magia falha e a conjuração é perdida.\nOs portais são dois anéis dimensionais brilhantes cheios de névoa, flutuando a centímetros do chão, perpendicular a ele no ponto escolhido. Um anel é visível apenas de um lado (à sua escolha), que é o lado que funciona como portal.\nQualquer criatura ou objeto que adentrar o portal, sairá pelo outro portal, como se ambos estivessem adjacentes um ao outro; atravessar um portal do lado que não é um portal não tem efeito. A névoa que preenche cada portal é opaca e bloqueia a visão através dele. No seu turno, você pode girar os anéis, com uma ação bônus, fazendo o lado ativo ficar em uma direção diferente.",
+    "classes": [
+      "Bruxo",
+      "Feiticeiro",
+      "Mago"
+    ]
+  },
+  "praga": {
+    "nome": "Praga",
+    "nivel": 5,
+    "escola": "Necromancia",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "7 dias",
+    "concentracao": false,
+    "descricao": "Seu toque inflige uma doença. Faça um ataque de magia corpo-a-corpo contra uma criatura ao seu alcance. Se atingir, você aflige a criatura com uma doença, de sua escolha, entre qualquer um das descritas abaixo.\nNo final de cada turno do alvo, ele deve realizar um teste de resistência de Constituição. Após obter três falhas nesses testes de resistência, o efeito da doença permanece pela duração e a criatura para de fazer testes de resistência. Após obter três sucessos nesses testes de resistência, a criatura se recupera da doença e a magia termina.\nJá que essa magia induz uma doença natural no alvo, qualquer efeito que remova uma doença, ou de outra forma, melhore os efeitos de uma doença, se aplica a ela.\nArdência Mental. A mente da criatura fica febril. A criatura tem desvantagem em testes de Inteligência, testes de resistência de Inteligência e a criatura age como se estivesse sob efeito da magia confusão durante um combate.\nEnjoo Cegante. A dor se agarra a mente da criatura e seus olhos ficam branco-leitosos. A criatura tem desvantagem em testes de Sabedoria e testes de resistência de Sabedoria e está cega.\nFebre do Esgoto. Uma febre voraz se espalha pelo corpo da criatura. A criatura tem desvantagem em testes de Força, testes de resistência de Força e jogadas de ataque que usem Força.\nNecrose da Carne. A carne da criatura se decompõe. A criatura tem desvantagem em testes de Carisma e vulnerabilidade a todos os danos.\nPerdição Pegajosa. A criatura começa a sangrar incontrolavelmente. A criatura tem desvantagem em testes de Constituição e testes de resistência de Constituição. Além disso, sempre que a criatura sofrer dano, ela ficará atordoada até o fim do seu próximo turno.\nTremedeira. A criatura é acometida por espasmos. A criatura tem desvantagem em testes de Destreza, testes de resistência de Destreza e jogadas de ataque que usem Destreza.",
+    "classes": [
+      "Clérigo",
+      "Druida"
+    ]
+  },
+  "praga_de_insetos": {
+    "nome": "Praga de Insetos",
+    "nivel": 5,
+    "escola": "Conjuração",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "90 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "alguns grãos de açúcar, alguns miolos de grão e uma mancha de gordura"
+    },
+    "duracao": "Concentração, até 10 minutos",
+    "concentracao": true,
+    "descricao": "Um enxame voraz de gafanhotos preenche uma esfera de 6 metros de raio, centrada no ponto que você escolher, dentro do alcance. A esfera se espalha dobrando esquinas. A esfera permanece pela duração e sua área é de escuridão leve. A área da esfera é de terreno difícil.\nQuando a área aparece, cada criatura dentro dela deve realizar um teste de resistência de Constituição. Uma criatura sofre 4d10 de dano perfurante se falhar na resistência ou metade desse dano se passar. Uma criatura deve, também, realizar um teste de resistência quando entrar na área da magia pela primeira vez num turno ou terminar seu turno nela.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 6° nível ou superior, o dano aumenta em 1d10 para cada nível do espaço acima do 5°.",
+    "classes": [
+      "Clérigo",
+      "Druida",
+      "Feiticeiro"
+    ]
+  },
+  "prestidigitacao": {
+    "nome": "Prestidigitação",
+    "nivel": 0,
+    "escola": "Transmutação",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "3 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Até 1 hora",
+    "concentracao": false,
+    "descricao": "Essa magia é um truque mágico simples que conjuradores iniciantes usam para praticar. Você cria um dos seguintes efeitos mágicos dentro do alcance:\n• Você cria, instantaneamente, um efeito sensorial inofensivo, como uma chuva de faíscas, um sopro de vento, notas musicais suaves ou um odor estranho.\n• Você, instantaneamente, acende ou apaga uma vela, uma tocha ou uma pequena fogueira.\n• Você, instantaneamente, limpa ou suja um objeto de até 1 metro cúbico.\n• Você esfria, esquenta ou melhora o sabor de até 1 metro cubico de matéria inorgânica por 1 hora.\n• Você faz uma cor, uma pequena marca ou um símbolo aparecer em um objeto ou superfície por 1 hora.\n• Você cria uma bugiganga não-mágica ou uma imagem ilusória que caiba na sua mão e que dura até o final do seu próximo turno.\nSe você conjurar essa magia diversas vezes, você pode ter até três dos seus efeitos não-instantâneos ativos, ao mesmo tempo, e você pode dissipar um desses efeitos com uma ação.",
+    "classes": [
+      "Bardo",
+      "Bruxo",
+      "Feiticeiro",
+      "Mago"
+    ]
+  },
+  "prisao_de_energia": {
+    "nome": "Prisão de Energia",
+    "nivel": 7,
+    "escola": "Evocação",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "30 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "pó de rubi no valor de 1.500 po"
+    },
+    "duracao": "1 hora",
+    "concentracao": false,
+    "descricao": "Uma prisão em formato cúbico, imóvel e invisível, composta de energia mágica brota do nada, em volta de uma área, à sua escolha, dentro do alcance. A prisão pode ser uma cela ou uma caixa sólida, à sua escolha.\nUma prisão em formato de cela pode ter até 6 metros quadrados e é feita de barras com 1,5 centímetro de diâmetro espaçadas a 1,5 centímetro umas das outras.\nUma prisão em formato de caixa pode ter até 3 metros quadrados, criando uma barreira sólida que impede qualquer matéria de atravessa-la e bloqueia qualquer magia conjurada de entrar ou sair da área.\nQuando você conjura a magia, qualquer criatura que estiver completamente dentro da área da prisão ficará presa. As criaturas que estiverem apenas parcialmente na área, ou as grandes demais para caber dentro da área, são empurradas do centro da área, até estarem completamente fora dela.\nUma criatura dentro da prisão não pode sair dela por meios não-mágicos. Se a criatura tentar usar teletransporte ou viagem entre planos para abandonar a prisão, ela deve, primeiro, realizar um teste de resistência de Carisma. Se obtiver sucesso, a criatura pode usar a magia e sair da prisão. Se falhar, a criatura não pode sair da prisão e desperdiça o uso da magia ou efeito. A prisão também se estende ao Plano Etéreo, bloqueando viagem etérea.\nEssa magia não pode ser dissipada por dissipar magia.",
+    "classes": [
+      "Bardo",
+      "Bruxo",
+      "Mago"
+    ]
+  },
+  "proibicao": {
+    "nome": "Proibição",
+    "nivel": 6,
+    "escola": "Abjuração",
+    "ritual": true,
+    "tempo_conjuracao": "10 minutos",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "uma borrifada de água benta, incensos raros e pó de rubi valendo, no mínimo, 1.000 po"
+    },
+    "duracao": "1 dia",
+    "concentracao": false,
+    "descricao": "Você cria uma defesa contra viagem mágica que protege até 12.000 metros quadrados de solo até 9 metros de altura do solo. Pela duração, criaturas não conseguem se teletransportar para dentro da área ou usar portais, como os criados pela magia portal, para entrar na área. A magia protege a área contra viagem planar e, portanto, impede criaturas de acessarem a área por meio do Plano Astra, Plano Etéreo, Faéria, Umbra ou pela magia viagem planar.\nAlém disso, a magia causa dano a certos tipos de criatura, à sua escolha, quando a conjurar. Escolha um ou mais dentre os seguintes: celestiais, corruptores, elementais, fadas ou mortos-vivos. Quando uma criatura escolhida entrar na área da magia pela primeira vez em um turno ou começa seu turno nela, a criatura sofre 5d6 de dano radiante ou necrótico (à sua escolha, quando você conjura a magia).\nQuando você conjura essa magia, você pode definir uma senha. Uma criatura que falar a senha quando entrar na área não sofrerá dano dessa magia.\nA área da magia não pode sobrepor a área de outra magia proibição. Se você conjurar proibição a cada dia por 30 dias no mesmo local, a magia durará até ser dissipada, e os componentes materiais serão consumidos apenas na última conjuração.",
+    "classes": [
+      "Clérigo"
+    ]
+  },
+  "projecao_astral": {
+    "nome": "Projeção Astral",
+    "nivel": 9,
+    "escola": "Necromancia",
+    "ritual": false,
+    "tempo_conjuracao": "1 hora",
+    "alcance": "3 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "para cada criatura que você afetar com essa magia, você deve fornecer um jacinto valendo, no mínimo, 1.000 po e uma barra de prata com ornamentos esculpidos valendo, no mínimo, 100 po, todos consumidos pela magia"
+    },
+    "duracao": "Especial",
+    "concentracao": false,
+    "descricao": "Você e até oito criaturas voluntárias dentro do alcance, projetam seus corpos astrais para o Plano Astral (a magia falha e a conjuração é perdida se você já estiver no plano). O corpo material que você deixa para trás ficará inconsciente e em estado de animação suspensa; ele não precisa de comida ou ar e não envelhece.\nSeu corpo astral assemelhasse à sua forma mortal em praticamente tudo, copiando suas estatísticas de jogo e posses. A principal diferença é a adição de um cordão prateado que se estende de trás da sua omoplata e traça um caminho atrás de você, sumindo após 30 centímetros. Esse cordão é a sua corrente com o seu corpo material. Enquanto sua corrente permanecer intacta, você pode encontrar seu caminho de volta pra casa. Se o cordão for cortado – algo que só pode acontecer se um efeito dizer especificamente que faz isso – sua alma e corpo estão separados, matando você instantaneamente.\nSua forma astral pode viajar livremente dentro do Plano Astral e pode passar através de portais que levam a qualquer outro plano. Se você entrar em um novo portal ou retornar para o plano que você estava quando conjurou a magia, seu corpo e posses são transportados ao longo do cordão de prata, permitindo que você reentre no seu corpo ao entrar no novo plano. Sua forma astral é uma encarnação separada. Qualquer dano ou outros efeitos que se aplicarem a ela, não terão efeito no seu corpo físico, nem persistem quando você voltar.\nA magia termina para você e seus companheiros quando você usar sua ação para dissipa-la. Quando a magia termina, as criaturas afetadas voltam para seus corpos físicos e acordam.\nA magia também pode terminar prematuramente para você ou um dos seus companheiros. Uma magia dissipar magia, bem sucedida, usada contra um corpo astral ou físico termina a magia para a criatura. Se o corpo original de uma criatura ou sua forma astral caírem a 0 pontos de vida, a magia termina para essa criatura. Se a magia terminar e o cordão prateado estiver intacto, o cordão puxa a forma astral da criatura de volta para seu corpo, terminando seu estado de animação suspensa.\nSe você retornar para o seu corpo prematuramente, seus companheiros permanecem nas suas formas astrais e devem encontrar seus próprios meios de voltar para seus corpos, geralmente caindo a 0 pontos de vida.",
+    "classes": [
+      "Bruxo",
+      "Clérigo",
+      "Mago"
+    ]
+  },
+  "projetar_imagem": {
+    "nome": "Projetar Imagem",
+    "nivel": 7,
+    "escola": "Ilusão",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "750 quilômetros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "uma pequena réplica sua feita com materiais valendo, no mínimo, 5 po"
+    },
+    "duracao": "Concentração, até 1 dia",
+    "concentracao": true,
+    "descricao": "Você cria uma cópia ilusória de si mesmo, que permanece pela duração. A cópia pode aparecer em qualquer lugar, dentro do alcance, que você já tenha visto antes, independentemente da intervenção de obstáculos. A ilusão se parece e fala como você, mas é intangível. Se a ilusão sofrer qualquer dano, ela desaparece e a magia acaba.\nVocê pode ver através dos olhos e ouvir através dos ouvidos da cópia como se você estivesse no lugar dela. Em cada um dos seus turnos, com uma ação bônus, você pode trocar o uso dos sentidos dela pelo seu ou voltar novamente. Enquanto você está usando os sentidos dela, você fica cego e surdo ao que está a sua volta.\nInteração física com a imagem revelará ela como sendo uma ilusão, já que as coisas podem atravessa-la. Uma criatura que usar sua ação para examinar a imagem, pode determinar que ela é uma ilusão sendo bem sucedida num teste de Inteligência (Investigação) contra a CD da magia para desacredita-la. Se a criatura discernir a ilusão como ela é, a criatura poderá ver através da imagem e qualquer barulho que ela fizer soará oco para a criatura.",
+    "classes": [
+      "Bardo",
+      "Mago"
+    ]
+  },
+  "protecao_contra_a_morte": {
+    "nome": "Proteção contra a Morte",
+    "nivel": 4,
+    "escola": "Abjuração",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "8 horas",
+    "concentracao": false,
+    "descricao": "Você toca uma criatura e concede a ela uma certa proteção contra a morte.\nA primeira vez que o alvo cair a 0 pontos de vida, como resultado de ter sofrido dano, o alvo, ao invés disso, cai a 1 ponto de vida e a magia termina.\nSe a magia ainda estiver funcionando quando o alvo for afetado por um efeito que poderia mata-lo instantaneamente sem causar dano, o efeito, ao invés disso, não funciona no alvo e a magia termina.",
+    "classes": [
+      "Clérigo",
+      "Paladino"
+    ]
+  },
+  "protecao_contra_energia": {
+    "nome": "Proteção contra Energia",
+    "nivel": 3,
+    "escola": "Abjuração",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Concentração, até 1 hora",
+    "concentracao": true,
+    "descricao": "Pela duração, a criatura voluntária que você tocar terá resistência a um tipo de dano de sua escolha: ácido, elétrico, fogo, frio ou trovejante.",
+    "classes": [
+      "Clérigo",
+      "Druida",
+      "Feiticeiro",
+      "Mago",
+      "Patrulheiro"
+    ]
+  },
+  "protecao_contra_laminas": {
+    "nome": "Proteção contra Lâminas",
+    "nivel": 0,
+    "escola": "Abjuração",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Pessoal",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "1 rodada",
+    "concentracao": false,
+    "descricao": "Você estende suas mãos e desenha um símbolo de proteção no ar. Até o final do seu próximo turno, você terá resistência contra dano de concussão, cortante e perfurante causado por ataques com armas.",
+    "classes": [
+      "Bardo",
+      "Bruxo",
+      "Feiticeiro",
+      "Mago"
+    ]
+  },
+  "protecao_contra_o_bem_e_mal": {
+    "nome": "Proteção contra o Bem e Mal",
+    "nivel": 1,
+    "escola": "Abjuração",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "água benta ou pó de prata e ferro, consumidos pela magia"
+    },
+    "duracao": "Concentração, até 10 minutos",
+    "concentracao": true,
+    "descricao": "Até a magia acabar, uma criatura voluntária que você tocar estará protegida contra certos tipos de criaturas: aberrações, celestiais, corruptores, elementais, fadas e mortos-vivos.\nA proteção garante diversos benefícios. As criaturas desse tipo tem desvantagem nas jogadas de ataque contra o alvo. O alvo não pode ser enfeitiçado, amedrontado ou possuído por elas. Se o alvo já estiver enfeitiçado, amedrontado ou possuído por uma dessas criaturas, o alvo terá vantagem em qualquer novo teste de resistência contra o efeito relevante.",
+    "classes": [
+      "Bruxo",
+      "Clérigo",
+      "Mago",
+      "Paladino"
+    ]
+  },
+  "protecao_contra_veneno": {
+    "nome": "Proteção contra Veneno",
+    "nivel": 2,
+    "escola": "Abjuração",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "1 hora",
+    "concentracao": false,
+    "descricao": "Você toca uma criatura. Se ela estiver envenenada, você neutraliza o veneno. Se mais de um veneno estiver afligindo o alvo, você neutraliza um veneno, que você saiba estar presente, ou neutraliza um aleatório.\nPela duração, o alvo terá vantagem em testes de resistência para não envenenado e terá resistência a dano de veneno.",
+    "classes": [
+      "Clérigo",
+      "Druida",
+      "Paladino",
+      "Patrulheiro"
+    ]
+  },
+  "proteger_fortaleza": {
+    "nome": "Proteger Fortaleza",
+    "nivel": 6,
+    "escola": "Abjuração",
+    "ritual": false,
+    "tempo_conjuracao": "10 minutos",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "incenso aceso, uma porção de enxofre e óleo, uma corda amarrada, uma porção de sangue de tribulo brutal e um pequeno bastão de prata valendo, no mínimo, 10 po"
+    },
+    "duracao": "24 horas",
+    "concentracao": false,
+    "descricao": "Você cria uma defesa que protege até 225 metros quadrados de espaço (uma área de um quadrado de 15 metros ou cem quadrados de 1,5 metro ou vinte e cinco quadrados de 3 metros). A área protegida pode ter até 6 metros de altura, no formado que você desejar. Você pode proteger diversos armazéns de uma fortaleza dividindo a área entre eles, contanto que você possa andar em cada área contígua enquanto estiver conjurando a magia.\nQuando você conjura essa magia, você pode especificar indivíduos que não serão afetados por qualquer dos efeitos que você escolher. Você também pode especificar uma senha que, ao ser falada em voz alta, deixa o orador imune aos efeitos.\nProteger fortaleza cria os seguintes efeitos dentro da área protegida.\nCorredores. Névoa preenche todos os corredores protegidos, tornando-os área de escuridão densa. Além disso, cada interseção ou passagem ramificada oferecendo uma escolha de direção, há 50 por cento de chance de uma criatura diferente de você acredite que está indo na direção oposta à que escolheu.\nPortas. Todas as portas na área protegida estão trancadas magicamente, como se estivessem seladas pela magia tranca arcana. Além disso, você pode cobrir até dez portas com uma ilusão (equivalente a função de objeto ilusório da magia ilusão menor) para fazê-las parecer seções simples da parede.\nEscadas. Teias preenchem todas as escadas na área protegida do topo ao solo, como a magia teia. Esses fios voltam a crescer em 10 minutos se forem queimados ou partidos enquanto proteger fortaleza durar.\nOutros Efeitos de Magia. Você pode colocar, à sua escolha, um dos seguintes efeitos mágicos dentro da área protegida de uma fortaleza.\n• Colocar globos de luz em quatro corredores. Você pode designar uma programação simples que as luzes repetem enquanto proteger fortaleza durar.\n• Colocar boca encantada em duas localizações.\n• Colocar névoa fétida em duas localizações. Os vapores aparecem nos locais que você designar; eles retornam dentro de 10 minutos, se forem dispersados por um vento, enquanto proteger fortaleza durar.\n• Colocar uma lufada de vento constante em um corredor ou aposento.\n• Colocar uma sugestão em uma localização. Você seleciona uma área de um quadrado de 1,5 metro e, qualquer criatura que entrar ou passar através dessa área recebe a sugestão mentalmente.\nA área protegida inteira irradia magia. Uma dissipar magia conjurada em uma área especifica, se for bem sucedida, remove apenas aquele efeito.\nVocê pode criar uma estrutura, permanentemente, afetada por proteger fortaleza ao conjurar essa magia nela a cada dia por um ano.",
+    "classes": [
+      "Bardo",
+      "Mago"
+    ]
+  },
+  "purificar_alimentos": {
+    "nome": "Purificar Alimentos",
+    "nivel": 1,
+    "escola": "Transmutação",
+    "ritual": true,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "3 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Toda comida e bebida não-mágica dentro de uma esfera de 1,5 metro de raio centrada num ponto, à sua escolha, dentro do alcance é purificada e se livrada de venenos ou doenças.",
+    "classes": [
+      "Clérigo",
+      "Druida",
+      "Paladino"
+    ]
+  }
+}

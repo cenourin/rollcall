@@ -1,0 +1,404 @@
+{
+  "encarnacao_fantasmagorica": {
+    "nome": "Encarnação Fantasmagórica",
+    "nivel": 9,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "36 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Baseado nos mais profundos medos de um grupo de criaturas, você cria criaturas ilusórias nas mentes delas, visíveis apenas por elas. Cada criatura numa esfera com 9 metros de raio centrada num ponto, à sua escolha, dentro do alcance, deve realizar um teste de resistência de Sabedoria. Se falhar na resistência, uma criatura ficará amedrontada pela duração. A ilusão invoca os medos mais profundos da criatura, manifestando seus piores pesadelos como uma ameaça implacável. No final de cada turno da criatura amedrontada, ela deve ser bem sucedida num teste de resistência de Sabedoria ou sofrerá 4d10 de dano psíquico. Se obtiver sucesso na resistência, a magia termina para essa criatura."
+  },
+  "encontrar_armadilhas": {
+    "nome": "Encontrar Armadilhas",
+    "nivel": 2,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Clérigo",
+      "Druida",
+      "Patrulheiro"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "36 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você sente a presença de qualquer armadilha dentro do alcance a qual você tenha linha de visão. Uma armadilha, para os propósitos dessa magia, inclui qualquer coisa que possa causar um efeito repentino ou inesperado em você, considerado nocivo ou indesejável, que foi especificamente planejado para ser por seu criador. Portanto, a magia sentirá a área afetada pela magia alarme, um glifo de vigilância ou uma armadilha mecânica de fosso, mas ela não revelará uma fragilidade natural no piso, um teto instável ou um sumidouro escondido.\nEssa magia apenas revela que existe uma magia presente. Você não descobre a localização de cada armadilha, mas você também descobre a natureza genérica do perigo representando pela armadilha que você sentiu."
+  },
+  "encontrar_o_caminho": {
+    "nome": "Encontrar o Caminho",
+    "nivel": 6,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Bardo",
+      "Clérigo",
+      "Druida"
+    ],
+    "tempo_conjuracao": "1 minuto",
+    "alcance": "Pessoal",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um conjunto de ferramentas de adivinhação – como ossos, bastões de marfim, dentes ou runas esculpidas – no valor de 100 po e um objeto do lugar que você deseja encontrar"
+    },
+    "duracao": "Concentração, até 1 dia",
+    "concentracao": true,
+    "descricao": "Essa magia permite que você encontre a rota física mais curta e direta para um local especifico estático, que você seja familiar, no mesmo plano de existência. Se você denominar um destino em outro plano de existência, um local que se mova (como uma fortaleza andante) ou um destino que não seja especifico (como “o covil do dragão verde”), a magia falha.\nPela duração, contanto que você esteja no mesmo plano de existência do destino, você saberá o quão longe ele está e em que direção ele se encontra. Enquanto estiver viajando, sempre que você se deparar com uma escolha de trajetória no caminho, você automaticamente determina qual trajetória tem a rota mais curta e direta (mas não necessariamente a rota mais segura) para o destino."
+  },
+  "enfeiticar_pessoa": {
+    "nome": "Enfeitiçar Pessoa",
+    "nivel": 1,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo",
+      "Bruxo",
+      "Druida",
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "9 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "1 hora",
+    "concentracao": false,
+    "descricao": "Você tenta enfeitiçar um humanoide que você possa ver dentro do alcance. Ele deve realizar um teste de resistência de Sabedoria, e recebe vantagem nesse teste se você ou seus companheiros estiverem lutando com ele. Se ele falhar, ficará enfeitiçado por você até a magia acabar ou até você ou seus companheiros fizerem qualquer coisa nociva contra ele. A criatura enfeitiçada reconhece você como um conhecido amigável. Quando a magia acabar, a criatura saberá que foi enfeitiçada por você.\nEm Níveis Superiores. Se você conjurar essa magia usando um espaço de magia de 2° nível ou superior, você pode afetar uma criatura adicional para cada nível do espaço acima do 1°. As criaturas devem estar a até 9 metros umas das outras quando você for afeta-las."
+  },
+  "enfraquecer_intelecto": {
+    "nome": "Enfraquecer Intelecto",
+    "nivel": 8,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "45 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um punhado de barro, cristal, vidro ou esferas minerais"
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você ataca a mente de uma criatura que você possa ver, dentro do alcance, tentando despedaçar seu intelecto e personalidade. O alvo sofre 4d6 de dano psíquico e deve realizar um teste de resistência de Inteligência.\nSe falhar na resistência, os valores de Inteligência e Carisma da criatura se tornam 1. A criatura não pode conjurar magias, ativar itens mágicos, compreender idiomas ou se comunicar de qualquer forma inteligível. A criatura pode, no entanto, identificar seus amigos, segui-los e, até mesmo, protege-los.\nAo final de cada 30 dias, a criatura pode repetir seu teste de resistência contra essa magia. Se ela obtiver sucesso no teste de resistência, a magia termina.\nEssa magia também pode ser terminada através de restauração maior, cura completa ou desejo."
+  },
+  "enviar_mensagem": {
+    "nome": "Enviar Mensagem",
+    "nivel": 3,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Bardo",
+      "Clérigo",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Ilimitado",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um pequeno e fino pedaço de fio de cobre"
+    },
+    "duracao": "1 rodada",
+    "concentracao": false,
+    "descricao": "Você envia uma mensagem curta, de vinte e cinco palavras ou menos, para uma criatura que seja familiar a você. A criatura ouve a mensagem na sua mente, reconhecendo que foi enviada por você, se ela te conhecer, e pode responder da mesma maneira, imediatamente. A magia permite que criaturas com valores de Inteligência de no mínimo 1, compreendam o sentido da sua mensagem.\nVocê pode enviar a mensagem através de qualquer distância e, até mesmo, para outro plano de existência, mas se o alvo estiver em um plano diferente do seu, existe 5 por cento de chance da mensagem não chegar."
+  },
+  "escrita_ilusoria": {
+    "nome": "Escrita Ilusória",
+    "nivel": 1,
+    "escola": "Ilusão",
+    "ritual": true,
+    "classes": [
+      "Bardo",
+      "Bruxo",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 minuto",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": false,
+      "somatico": true,
+      "material": "uma tinta à base de chumbo valendo, no mínimo, 10 po, que é consumida pela magia"
+    },
+    "duracao": "10 dias",
+    "concentracao": false,
+    "descricao": "Você escreve em um pergaminho, papel ou qualquer outro material adequado e tinge ele com uma poderosa ilusão que permanece pela duração.\nPara você e para qualquer criatura que você designar quando você conjura essa magia, a escrita parece normal, escrita com a sua caligrafia e transmite qualquer que seja a mensagem que você desejava quando escreveu o texto. Para todos os outros, a escrita aparece como se tivesse sido escrita com uma caligrafia desconhecida ou mágica que é inteligível. Alternativamente, você pode fazer a escrita parecer uma mensagem totalmente diferente, escrita com uma caligrafia e idioma diferentes, apesar de o idioma precisar ser um que você conheça.\nNo caso da magia ser dissipada, tanto a escrita original quanto a ilusória desaparecem.\nUma criatura com visão verdadeira pode ler a mensagem escondida."
+  },
+  "escudo_arcano": {
+    "nome": "Escudo Arcano",
+    "nivel": 1,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 reação, que você faz quando é atingido por um ataque ou alvo da magia mísseis mágicos",
+    "alcance": "Pessoal",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "1 rodada",
+    "concentracao": false,
+    "descricao": "Uma barreira de energia invisível aparece e protege você. Até o início do seu próximo turno, você recebe +5 de bônus na CA, incluindo contra o ataque que desencadeou a magia, e você não sofre dano de mísseis mágicos."
+  },
+  "escudo_da_fe": {
+    "nome": "Escudo da Fé",
+    "nivel": 1,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo",
+      "Paladino"
+    ],
+    "tempo_conjuracao": "1 ação bônus",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um pequeno pergaminho com alguns textos sagrados escritos nele"
+    },
+    "duracao": "Concentração, até 10 minutos",
+    "concentracao": true,
+    "descricao": "Um campo cintilante aparece ao redor de uma criatura, à sua escolha, dentro do alcance, concedendo +2 de bônus na CA pela duração."
+  },
+  "escudo_de_fogo": {
+    "nome": "Escudo de Fogo",
+    "nivel": 4,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Pessoal",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um pouco de fósforo ou um vagalume"
+    },
+    "duracao": "10 minutos",
+    "concentracao": false,
+    "descricao": "Finas e discretas chamas rodeiam seu corpo pela duração, emitindo luz plena em 3 metros de raio e penumbra por mais 3 metros adicionais. Você pode terminar a magia prematuramente usando sua ação para dissipa-la.\nAs chamas lhe conferem um escudo quente ou um escudo frio, à sua escolha. O escudo quente lhe garante resistência a dano de frio e o escudo frio lhe concede resistência a dano de fogo.\nAlém disso, sempre que uma criatura a 1,5 metro de você atingir você com um ataque corpo-a-corpo, o escudo expele chamas. O atacante sofre 2d8 de dano de fogo do escudo quente ou 2d8 de dano de frio do escudo frio."
+  },
+  "escuridao": {
+    "nome": "Escuridão",
+    "nivel": 2,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Bruxo",
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": false,
+      "material": "pelo de morcego e uma gota de piche ou pedaço de carvão"
+    },
+    "duracao": "Concentração, até 10 minutos",
+    "concentracao": true,
+    "descricao": "Escuridão mágica se espalha a partir de um ponto, à sua escolha, dentro do alcance e preenche uma esfera de 4,5 metros de raio pela duração. A escuridão se estende, dobrando esquinas. Uma criatura com visão no escuro não pode ver através dessa escuridão e luz não-mágica não pode iluminar dentro dela.\nSe o ponto que você escolheu for um objeto que você esteja segurando, ou um que não esteja sendo vestido ou carregado, a escuridão emanará do objeto e se moverá com ele. Cobrir completamente a fonte da escuridão com um objeto opaco, como uma vasilha ou um elmo, bloqueará a escuridão.\nSe qualquer área dessa magia sobrepor uma área de luz criada por uma magia de 2° ou inferior, a magia que criou a luz será dissipada."
+  },
+  "esfera_congelante_de_otiluke": {
+    "nome": "Esfera Congelante de Otiluke",
+    "nivel": 6,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "90 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "uma pequena esfera de cristal"
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Um globo frigido de energia gelada é arremessado das pontas dos seus dedos para um ponto, à sua escolha, dentro do alcance, onde ele explode numa esfera de 18 metros de raio. Cada criatura dentro da área deve realizar um teste de resistência de Constituição. Se falhar na resistência, uma criatura sofre 10d6 de dano de frio. Se obtiver sucesso na resistência, ela sofre metade desse dano.\nSe o globo atingir um corpo de água ou liquido composto principalmente de água (não incluindo criaturas feitas de água), ele congela o líquido até uma profundidade de 15 centímetros numa área de 9 metros quadrados. Esse gelo dura por 1 minuto. Criaturas que estiverem nadando na superfície de água congelada estarão presas no gelo. Uma criatura presa pode usar sua ação para realizar um teste de Força contra a CD da magia para se libertar.\nVocê pode evitar de disparar o globo após completar a magia, se desejar. Um pequeno globo, do tamanho de uma pedra de funda, frio ao toque, aparece em sua mão. A qualquer momento, você ou uma criatura a quem você entregar o globo, pode arremessa-lo (a uma distância de 12 metros) ou atira-lo com uma funda (ao alcance normal da funda). Ele se despedaça no impacto, produzindo o mesmo efeito da conjuração normal da magia. Você pode, também, soltar o globo no chão sem despedaça-lo. Após 1 minuto, se o globo ainda não tiver se despedaçado, ele explode.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 7° nível ou superior, o dano aumenta em 1d6 para cada nível do espaço acima do 6°."
+  },
+  "esfera_flamejante": {
+    "nome": "Esfera Flamejante",
+    "nivel": 2,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um pouco de seco, uma pitada de enxofre e uma camada de pó de ferro"
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Uma esfera de fogo, com 1,5 metro de diâmetro, aparece em um espaço desocupado, à sua escolha, dentro do alcance e permanece pela duração. Qualquer criatura que terminar seu turno a até 1,5 metro da esfera, deve realizar um teste de resistência de Destreza. A criatura sofre 2d6 de dano de fogo se falhar na resistência, ou metade desse dano se obtiver sucesso.\nCom uma ação bônus, você pode mover a esfera até 9 metros. Se você arremessar a esfera contra uma criatura, essa criatura deve realizar o teste de resistência contra o dano da esfera e a esfera para de se mover esse turno.\nQuando você move a esfera, você pode direciona-la para barreira de até 1,5 metro de altura e ela salta sobre fossos de até 3 metros de distância. A esfera incendeia objetos inflamáveis que não estejam sendo vestidos ou carregados e emite luz plena a 6 metros de raio e penumbra por mais 6 metros adicionais.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 3° nível ou superior, o dano aumenta em 1d6 para cada nível do espaço acima do 2°."
+  },
+  "esfera_resiliente_de_otiluke": {
+    "nome": "Esfera Resiliente de Otiluke",
+    "nivel": 4,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "9 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "uma peça hemisférica de cristal transparente e uma peça hemisférica que combine de goma arábica"
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Uma esfera de energia brilhante engloba uma criatura ou objeto de tamanho Grande ou menor, dentro do alcance. Uma criatura involuntária deve realizar um teste de resistência de Destreza. Se falhar na resistência, a criatura estará enclausurada pela duração.\nNada – nem objetos físicos, energia ou outros efeitos mágicos – pode passar através da barreira, para dentro ou para fora, apesar da criatura na esfera poder respirar lá dentro. A esfera é imune a todos os danos e a criatura ou objeto dentro não pode sofrer dano de ataques ou efeitos originados de fora, nem a criatura dentro da esfera, pode causar dano a nada fora dela.\nA esfera não tem peso e é grande o suficiente apenas para conter a criatura ou objeto dentro. Uma criatura enclausurada pode usar sua ação para empurrar a parede da esfera e, assim, rolar a esfera a metade do deslocamento da criatura. Similarmente, o globo pode ser erguido e movido por outras criaturas.\nA magia desintegrar lançada no globo o destruirá sem causar ferimentos a nada dentro dele."
+  },
+  "espada_de_mordenkainen": {
+    "nome": "Espada de Mordenkainen",
+    "nivel": 7,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Bardo",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "espada de platina em miniatura com cabo e pomo de cobre e zinco valendo, no mínimo, 250 po"
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Você cria um plano de energia em formato de espada que flutua dentro do alcance. Ela permanece pela duração. Quando a espada aparece, você realiza um ataque com magia contra um alvo, à sua escolha, a 1,5 metro da espada. Se atingir, o alvo sofre 3d10 de dano de energia. Até a magia acabar, você pode usar uma ação bônus, em cada um dos seus turnos, para mover a espada até 6 metros para um local que você possa ver e repetir esse ataque contra o mesmo alvo ou um diferente."
+  },
+  "espiritos_guardioes": {
+    "nome": "Espíritos Guardiões",
+    "nivel": 3,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Pessoal (4,5 metros de raio)",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um símbolo sagrado"
+    },
+    "duracao": "Concentração, até 10 minutos",
+    "concentracao": true,
+    "descricao": "Você evoca espíritos para protege-lo. Eles flutuam a seu redor, a uma distância de 4,5 metros, pela duração. Se você for bom ou neutro, as formas espectrais deles aparenta ser angelical ou feérica (à sua escolha). Se você for mau, eles pareceram demoníacos.\nQuando você conjura essa magia, você pode designar qualquer quantidade de criaturas que você possa ver para não serem afetadas por ela. O deslocamento de uma criatura afetada é reduzido à metade na área e, quando a criatura entrar na área pela primeira vez num turno ou começar seu turno nela, ela deve realizar um teste de resistência de Sabedoria. Se falhar na resistência, a criatura sofrerá 3d8 de dano radiante (se você for bom ou neutro) ou 3d8 de dano necrótico (se você for mau). Com um sucesso na resistência, a criatura sofre metade desse dano.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 4° nível ou superior, o dano aumenta em 1d8 para cada nível do espaço acima do 3°."
+  },
+  "espirro_acido": {
+    "nome": "Espirro Ácido",
+    "nivel": 0,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você arremessa uma bolha de ácido. Escolha uma criatura dentro do alcance, ou escolha duas criaturas dentro do alcance que estejam a 1,5 metro uma da outra. Um alvo deve ser bem sucedido num teste de resistência de Destreza ou sofrerá 1d6 de dano ácido.\nO dano dessa magia aumenta em 1d6 quando você alcança o 5° nível (2d6), 11° nível (3d6) e 17° nível (4d6)."
+  },
+  "esquentar_metal": {
+    "nome": "Esquentar Metal",
+    "nivel": 2,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Bardo",
+      "Druida"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um pedaço de ferro e uma chama"
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Escolha uma objeto manufaturado de metal, como uma arma de metal ou uma armadura pesada ou média de metal, que você possa ver dentro do alcance. Você faz com que o objeto brilhe vermelho-incandescente. Qualquer criatura em contato físico com o objeto sofrerá 2d8 de dano de fogo quando você conjurar a magia. Até a magia acabar, você pode usar uma ação bônus, em cada um dos seus turnos subsequentes, para causar esse dano novamente.\nSe uma criatura estiver segurando ou vestindo o objeto e sofrer o dano dele, a criatura deve ser bem sucedida num teste de resistência de Constituição ou largará o objeto se ela puder. Se ela não largar o objeto, ela terá desvantagem em jogadas de ataque e testes de habilidade até o início do seu próximo turno.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 3° nível ou superior, o dano aumenta em 1d8 para cada nível do espaço acima do 2°."
+  },
+  "estabilizar": {
+    "nome": "Estabilizar",
+    "nivel": 0,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você toca uma criatura viva que esteja com 0 pontos de vida. A criatura é estabilizada. Essa magia não afeta mortos-vivos ou constructos."
+  },
+  "explosao_solar": {
+    "nome": "Explosão Solar",
+    "nivel": 8,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Druida",
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "45 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "fogo e um pedaço de pedra do sol"
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Luz solar brilhante lampeja num raio de 18 metros, centrada num ponto, à sua escolha, dentro do alcance. Cada criatura nessa luz, deve realizar um teste de resistência de Constituição. Com uma falha na resistência, uma criatura sofrerá 12d6 de dano radiante e ficará cega por 1 minuto. Se obtiver sucesso na resistência, ela sofrerá metade desse dano e não ficará cega por essa magia. Mortos-vivos e limos tem desvantagem nos seus testes de resistência.\nUma criatura cega por essa magia faz outro teste de resistência de Constituição no final de cada um dos turnos dela. Se obtiver sucesso, ela não estará mais cega.\nEssa magia dissipa qualquer escuridão na área dela que tenha sido criada por um magia."
+  }
+}

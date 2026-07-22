@@ -1,0 +1,197 @@
+{
+  "nota_geral": "Se uma invocação mística tiver pré-requisitos, você deve possuí-los para que possa aprendê-la. Você pode aprender a invocação ao mesmo tempo que adquire os pré-requisitos dela. O pré-requisito de nível nas invocações se refere ao nível de bruxo, não ao nível de personagem.",
+  "invocacoes": {
+    "armadura_de_sombras": {
+      "nome": "Armadura de Sombras",
+      "nivel_minimo": null,
+      "requisito_extra": null,
+      "descricao": "Você pode conjurar armadura arcana em si mesmo, à vontade, sem precisar gastar um espaço de magia ou componentes materiais."
+    },
+    "correntes_de_carceri": {
+      "nome": "Correntes de Cárceri",
+      "nivel_minimo": 15,
+      "requisito_extra": "característica Corrente de Cárceri",
+      "descricao": "Você pode conjurar imobilizar monstro, à vontade – tendo como alvo um celestial, corruptor ou elemental – sem precisar gastar um espaço de magia ou componentes materiais. Você deve terminar um descanso longo antes de poder usar essa invocação na mesma criatura novamente."
+    },
+    "encharcar_a_mente": {
+      "nome": "Encharcar a Mente",
+      "nivel_minimo": 5,
+      "requisito_extra": null,
+      "descricao": "Você pode conjurar lentidão, uma vez, usando um espaço de magia de bruxo. Você não pode fazer isso novamente até terminar um descanso longo."
+    },
+    "escultor_de_carne": {
+      "nome": "Escultor de Carne",
+      "nivel_minimo": 7,
+      "requisito_extra": null,
+      "descricao": "Você pode conjurar metamorfose, uma vez, usando um espaço de magia de bruxo. Você não pode fazer isso novamente até terminar um descanso longo."
+    },
+    "explosao_agonizante": {
+      "nome": "Explosão Agonizante",
+      "nivel_minimo": null,
+      "requisito_extra": "truque rajada mística",
+      "descricao": "Quando você conjura rajada mística, adicione seu modificador de Carisma ao dano causado quando atingir."
+    },
+    "explosao_repulsiva": {
+      "nome": "Explosão Repulsiva",
+      "nivel_minimo": null,
+      "requisito_extra": "truque rajada mística",
+      "descricao": "Quando você atingir uma criatura com uma rajada mística, você pode empurrar a criatura até 3 metros para longe de você em linha reta."
+    },
+    "idioma_bestial": {
+      "nome": "Idioma Bestial",
+      "nivel_minimo": null,
+      "requisito_extra": null,
+      "descricao": "Você pode conjurar falar com animais, à vontade, sem precisar gastar um espaço de magia."
+    },
+    "influencia_enganadora": {
+      "nome": "Influência Enganadora",
+      "nivel_minimo": null,
+      "requisito_extra": null,
+      "descricao": "Você ganha proficiência nas perícias Enganação e Persuasão."
+    },
+    "lacaios_do_caos": {
+      "nome": "Lacaios do Caos",
+      "nivel_minimo": 9,
+      "requisito_extra": null,
+      "descricao": "Você pode lançar conjurar elemental, uma vez, usando um espaço de magia de bruxo. Você não pode fazer isso novamente até terminar um descanso longo."
+    },
+    "lamina_sedenta": {
+      "nome": "Lâmina Sedenta",
+      "nivel_minimo": 5,
+      "requisito_extra": "característica Pacto da Lâmina",
+      "descricao": "Você pode atacar com sua arma do pacto duas vezes, ao invés de apenas uma, quando você usa a ação de Ataque no seu turno."
+    },
+    "lanca_mistica": {
+      "nome": "Lança Mística",
+      "nivel_minimo": null,
+      "requisito_extra": "truque rajada mística",
+      "descricao": "Quando você conjura rajada mística, seu alcance será de 90 metros."
+    },
+    "larapio_dos_cinco_destinos": {
+      "nome": "Larápio dos Cinco Destinos",
+      "nivel_minimo": null,
+      "requisito_extra": null,
+      "descricao": "Você pode conjurar perdição, uma vez, usando um espaço de magia de bruxo. Você não pode fazer isso novamente até terminar um descanso longo."
+    },
+    "livro_de_segredos_antigos": {
+      "nome": "Livro de Segredos Antigos",
+      "nivel_minimo": null,
+      "requisito_extra": "Característica Pacto do Tomo",
+      "descricao": "Você pode agora, registrar rituais mágicos no seu Livro das Sombras. Escolha duas magias de 1° nível que possuam o descritor ritual da lista de magias de qualquer classe. A magia aparece no livro e não conta no número de magias que você conhece. Com o seu Livro das Sombras em mãos, você pode conjurar as magias escolhidas como rituais. Você não pode conjurar essas magias, exceto na forma de rituais, a não ser que você tenha aprendido elas através de outros meios. Você também pode conjurar uma magia de bruxo que você conheça como ritual se ela possuir o descritor ritual. Os rituais não precisam ser da mesma lista de magias.\nDurante suas aventuras, você pode adicionar outras magias de ritual ao seu Livro das Sombras. Quando você encontrar tais magias, você pode adicioná-la ao livro se o nível da magia for igual ou inferior à metade do seu nível de bruxo (arredondado para baixo) e se você tiver tempo para gastar transcrevendo a magia. Para cada nível da magia, o processo de transcrição levará 2 horas e custará 50 po, devido às tintas raras necessárias para inscrevê-la."
+    },
+    "mascara_das_muitas_faces": {
+      "nome": "Máscara das Muitas Faces",
+      "nivel_minimo": null,
+      "requisito_extra": null,
+      "descricao": "Você pode conjurar disfarçar-se, à vontade, sem precisar gastar um espaço de magia."
+    },
+    "mestre_das_infindaveis_formas": {
+      "nome": "Mestre das Infindáveis Formas",
+      "nivel_minimo": 15,
+      "requisito_extra": null,
+      "descricao": "Você pode conjurar alterar-se, à vontade, sem precisar gastar um espaço de magia."
+    },
+    "olhar_de_duas_mentes": {
+      "nome": "Olhar de Duas Mentes",
+      "nivel_minimo": null,
+      "requisito_extra": null,
+      "descricao": "Você pode usar sua ação para tocar um humanoide voluntário e perceber através do seus sentidos até o final do seu próximo turno. Conquanto que a criatura esteja no mesmo plano de existência que você, você pode usar sua ação nas rodadas subsequentes para manter a conexão, estendendo a duração até o início do seu próximo turno.\nEnquanto estiver percebendo através dos sentidos de outra criatura, você aproveita os benefícios de todos os sentidos especiais possuídos pela criatura e você fica cego e surdo ao que está a sua volta."
+    },
+    "olhos_do_guardiao_das_runas": {
+      "nome": "Olhos do Guardião das Runas",
+      "nivel_minimo": null,
+      "requisito_extra": null,
+      "descricao": "Você pode ler todas as escritas."
+    },
+    "palavra_terrivel": {
+      "nome": "Palavra Terrível",
+      "nivel_minimo": 7,
+      "requisito_extra": null,
+      "descricao": "Você pode conjurar confusão, uma vez, usando um espaço de magia de bruxo. Você não pode fazer isso novamente até terminar um descanso longo."
+    },
+    "passo_ascendente": {
+      "nome": "Passo Ascendente",
+      "nivel_minimo": 9,
+      "requisito_extra": null,
+      "descricao": "Você pode conjurar levitação em si mesmo, à vontade, sem precisar gastar um espaço de magia ou componentes materiais."
+    },
+    "salto_transcendental": {
+      "nome": "Salto Transcendental",
+      "nivel_minimo": 9,
+      "requisito_extra": null,
+      "descricao": "Você pode conjurar salto em si mesmo, à vontade, sem precisar gastar um espaço de magia ou componentes materiais."
+    },
+    "sinal_de_mau_agouro": {
+      "nome": "Sinal de Mau Agouro",
+      "nivel_minimo": 5,
+      "requisito_extra": null,
+      "descricao": "Você pode conjurar rogar maldição, uma vez, usando um espaço de magia de bruxo. Você não pode fazer isso novamente até terminar um descanso longo."
+    },
+    "sorvedor_de_vida": {
+      "nome": "Sorvedor de Vida",
+      "nivel_minimo": 12,
+      "requisito_extra": "característica Pacto da Lâmina",
+      "descricao": "Quando você atingir uma criatura com sua arma do pacto, a criatura sofre uma quantidade de dano necrótico adicional igual ao seu modificador de Carisma (mínimo 1)."
+    },
+    "sussurros_da_sepultura": {
+      "nome": "Sussurros da Sepultura",
+      "nivel_minimo": 9,
+      "requisito_extra": null,
+      "descricao": "Você pode conjurar falar com os mortos, à vontade, sem precisar gastar um espaço de magia."
+    },
+    "sussurros_sedutores": {
+      "nome": "Sussurros Sedutores",
+      "nivel_minimo": 7,
+      "requisito_extra": null,
+      "descricao": "Você pode conjurar compulsão, uma vez, usando um espaço de magia de bruxo. Você não pode fazer isso novamente até terminar um descanso longo."
+    },
+    "uno_com_as_sombras": {
+      "nome": "Uno com as Sombras",
+      "nivel_minimo": 5,
+      "requisito_extra": null,
+      "descricao": "Quando você estiver em uma área de penumbra ou escuridão, você pode usar sua ação para ficar invisível até se mover ou realizar uma ação ou reação."
+    },
+    "vigor_abissal": {
+      "nome": "Vigor Abissal",
+      "nivel_minimo": null,
+      "requisito_extra": null,
+      "descricao": "Você pode conjurar vitalidade falsa em si mesmo, à vontade, como uma magia de 1° nível, sem precisar gastar um espaço de magia ou componentes materiais."
+    },
+    "visao_da_bruxa": {
+      "nome": "Visão da Bruxa",
+      "nivel_minimo": 15,
+      "requisito_extra": null,
+      "descricao": "Você pode ver a verdadeira forma de qualquer metamorfo ou criatura oculta através de magias de ilusão ou transmutação contanto que a criatura esteja a até 9 metros de você e você tenha linha de visão."
+    },
+    "visao_diabolica": {
+      "nome": "Visão Diabólica",
+      "nivel_minimo": null,
+      "requisito_extra": null,
+      "descricao": "Você pode ver normalmente na escuridão, tanto mágica quanto normal, com um alcance de 36 metros."
+    },
+    "visao_mistica": {
+      "nome": "Visão Mística",
+      "nivel_minimo": null,
+      "requisito_extra": null,
+      "descricao": "Você pode conjurar detectar magia, à vontade, sem precisar gastar um espaço de magia."
+    },
+    "visoes_de_reinos_distantes": {
+      "nome": "Visões de Reinos Distantes",
+      "nivel_minimo": 15,
+      "requisito_extra": null,
+      "descricao": "Você pode conjurar olho arcano, à vontade, sem precisar gastar um espaço de magia."
+    },
+    "visoes_nas_brumas": {
+      "nome": "Visões nas Brumas",
+      "nivel_minimo": null,
+      "requisito_extra": null,
+      "descricao": "Você pode conjurar imagem silenciosa, à vontade, sem precisar gastar um espaço de magia ou componentes materiais."
+    },
+    "voz_do_mestre_das_correntes": {
+      "nome": "Voz do Mestre das Correntes",
+      "nivel_minimo": null,
+      "requisito_extra": "Característica Pacto da Corrente",
+      "descricao": "Você pode se comunicar telepaticamente com seu familiar e perceber através dos sentidos do seu familiar enquanto ambos estiverem no mesmo plano de existência. Além disso, enquanto estiver percebendo através dos sentidos do seu familiar, você também poderá falar através dele com a sua voz, mesmo que seu familiar, normalmente, seja incapaz de falar."
+    }
+  }
+}

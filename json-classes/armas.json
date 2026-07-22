@@ -1,0 +1,693 @@
+[
+  {
+    "id": "adaga",
+    "nome": "Adaga",
+    "categoria": "Armas Simples Corpo-a-Corpo",
+    "preco": {
+      "valor": 2,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d4",
+      "tipo": "perfurante"
+    },
+    "peso_kg": 0.5,
+    "propriedades": [
+      "Acuidade",
+      "leve",
+      "arremesso (distância 6/18)"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "azagaia",
+    "nome": "Azagaia",
+    "categoria": "Armas Simples Corpo-a-Corpo",
+    "preco": {
+      "valor": 5,
+      "moeda": "pp"
+    },
+    "dano": {
+      "dado": "1d6",
+      "tipo": "perfurante"
+    },
+    "peso_kg": 1.0,
+    "propriedades": [
+      "Arremesso (distância 9/36)"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "bordao",
+    "nome": "Bordão",
+    "categoria": "Armas Simples Corpo-a-Corpo",
+    "preco": {
+      "valor": 2,
+      "moeda": "pp"
+    },
+    "dano": {
+      "dado": "1d6",
+      "tipo": "concussão"
+    },
+    "peso_kg": 2.0,
+    "propriedades": [
+      "Versátil (1d8)"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "clava_grande",
+    "nome": "Clava Grande",
+    "categoria": "Armas Simples Corpo-a-Corpo",
+    "preco": {
+      "valor": 2,
+      "moeda": "pp"
+    },
+    "dano": {
+      "dado": "1d8",
+      "tipo": "concussão"
+    },
+    "peso_kg": 5.0,
+    "propriedades": [
+      "Pesada",
+      "duas mãos"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "foice_curta",
+    "nome": "Foice Curta",
+    "categoria": "Armas Simples Corpo-a-Corpo",
+    "preco": {
+      "valor": 1,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d4",
+      "tipo": "cortante"
+    },
+    "peso_kg": 1.0,
+    "propriedades": [
+      "Leve"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "lanca",
+    "nome": "Lança",
+    "categoria": "Armas Simples Corpo-a-Corpo",
+    "preco": {
+      "valor": 1,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d6",
+      "tipo": "perfurante"
+    },
+    "peso_kg": 1.5,
+    "propriedades": [
+      "Arremesso (distância 6/18)",
+      "versátil (1d8)"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "maca",
+    "nome": "Maça",
+    "categoria": "Armas Simples Corpo-a-Corpo",
+    "preco": {
+      "valor": 5,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d6",
+      "tipo": "concussão"
+    },
+    "peso_kg": 2.0,
+    "propriedades": [],
+    "regras_especiais": null
+  },
+  {
+    "id": "machadinha",
+    "nome": "Machadinha",
+    "categoria": "Armas Simples Corpo-a-Corpo",
+    "preco": {
+      "valor": 5,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d6",
+      "tipo": "cortante"
+    },
+    "peso_kg": 1.0,
+    "propriedades": [
+      "Leve",
+      "arremesso (distância 6/18)"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "martelo_leve",
+    "nome": "Martelo Leve",
+    "categoria": "Armas Simples Corpo-a-Corpo",
+    "preco": {
+      "valor": 2,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d4",
+      "tipo": "concussão"
+    },
+    "peso_kg": 1.0,
+    "propriedades": [
+      "Leve",
+      "arremesso (distância 6/18)"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "porrete",
+    "nome": "Porrete",
+    "categoria": "Armas Simples Corpo-a-Corpo",
+    "preco": {
+      "valor": 1,
+      "moeda": "pp"
+    },
+    "dano": {
+      "dado": "1d4",
+      "tipo": "concussão"
+    },
+    "peso_kg": 1.0,
+    "propriedades": [
+      "Leve"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "arco_curto",
+    "nome": "Arco Curto",
+    "categoria": "Armas Simples à Distância",
+    "preco": {
+      "valor": 25,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d6",
+      "tipo": "perfurante"
+    },
+    "peso_kg": 1.0,
+    "propriedades": [
+      "Munição (distância 24/96)",
+      "duas mãos"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "besta_leve",
+    "nome": "Besta Leve",
+    "categoria": "Armas Simples à Distância",
+    "preco": {
+      "valor": 25,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d8",
+      "tipo": "perfurante"
+    },
+    "peso_kg": 2.5,
+    "propriedades": [
+      "Munição (distância 24/96)",
+      "recarga",
+      "duas mãos"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "dardo",
+    "nome": "Dardo",
+    "categoria": "Armas Simples à Distância",
+    "preco": {
+      "valor": 5,
+      "moeda": "pc"
+    },
+    "dano": {
+      "dado": "1d4",
+      "tipo": "perfurante"
+    },
+    "peso_kg": 0.1,
+    "propriedades": [
+      "Acuidade",
+      "arremesso (distância 6/18)"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "funda",
+    "nome": "Funda",
+    "categoria": "Armas Simples à Distância",
+    "preco": {
+      "valor": 1,
+      "moeda": "pp"
+    },
+    "dano": {
+      "dado": "1d4",
+      "tipo": "concussão"
+    },
+    "peso_kg": 0.0,
+    "propriedades": [
+      "Munição (distância 9/36)"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "alabarda",
+    "nome": "Alabarda",
+    "categoria": "Armas Marciais Corpo-a-Corpo",
+    "preco": {
+      "valor": 20,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d10",
+      "tipo": "cortante"
+    },
+    "peso_kg": 3.0,
+    "propriedades": [
+      "Pesada",
+      "alcance",
+      "duas mãos"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "cimitarra",
+    "nome": "Cimitarra",
+    "categoria": "Armas Marciais Corpo-a-Corpo",
+    "preco": {
+      "valor": 25,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d6",
+      "tipo": "cortante"
+    },
+    "peso_kg": 1.5,
+    "propriedades": [
+      "Acuidade",
+      "leve"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "chicote",
+    "nome": "Chicote",
+    "categoria": "Armas Marciais Corpo-a-Corpo",
+    "preco": {
+      "valor": 2,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d4",
+      "tipo": "cortante"
+    },
+    "peso_kg": 1.5,
+    "propriedades": [
+      "Acuidade",
+      "alcance"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "espada_curta",
+    "nome": "Espada Curta",
+    "categoria": "Armas Marciais Corpo-a-Corpo",
+    "preco": {
+      "valor": 10,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d6",
+      "tipo": "perfurante"
+    },
+    "peso_kg": 1.0,
+    "propriedades": [
+      "Acuidade",
+      "leve"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "espada_grande",
+    "nome": "Espada Grande",
+    "categoria": "Armas Marciais Corpo-a-Corpo",
+    "preco": {
+      "valor": 50,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "2d6",
+      "tipo": "cortante"
+    },
+    "peso_kg": 3.0,
+    "propriedades": [
+      "Pesada",
+      "duas mãos"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "espada_longa",
+    "nome": "Espada Longa",
+    "categoria": "Armas Marciais Corpo-a-Corpo",
+    "preco": {
+      "valor": 15,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d8",
+      "tipo": "cortante"
+    },
+    "peso_kg": 1.5,
+    "propriedades": [
+      "Versátil (1d10)"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "glaive",
+    "nome": "Glaive",
+    "categoria": "Armas Marciais Corpo-a-Corpo",
+    "preco": {
+      "valor": 20,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d10",
+      "tipo": "cortante"
+    },
+    "peso_kg": 3.0,
+    "propriedades": [
+      "Pesada",
+      "alcance",
+      "duas mãos"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "lanca_de_montaria",
+    "nome": "Lança de Montaria",
+    "categoria": "Armas Marciais Corpo-a-Corpo",
+    "preco": {
+      "valor": 10,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d12",
+      "tipo": "perfurante"
+    },
+    "peso_kg": 3.0,
+    "propriedades": [
+      "Alcance",
+      "especial"
+    ],
+    "regras_especiais": "Você tem desvantagem quando usar a lança longa para atacar um alvo a até 1,5 metro de você. Além disso, uma lança longa requer as duas mãos para ser empunhada quando você não está em uma montaria."
+  },
+  {
+    "id": "lanca_longa",
+    "nome": "Lança Longa",
+    "categoria": "Armas Marciais Corpo-a-Corpo",
+    "preco": {
+      "valor": 5,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d10",
+      "tipo": "perfurante"
+    },
+    "peso_kg": 4.0,
+    "propriedades": [
+      "Pesada",
+      "alcance",
+      "duas mãos"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "maca_estrela",
+    "nome": "Maça Estrela",
+    "categoria": "Armas Marciais Corpo-a-Corpo",
+    "preco": {
+      "valor": 15,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d8",
+      "tipo": "perfurante"
+    },
+    "peso_kg": 2.0,
+    "propriedades": [],
+    "regras_especiais": null
+  },
+  {
+    "id": "machado_grande",
+    "nome": "Machado Grande",
+    "categoria": "Armas Marciais Corpo-a-Corpo",
+    "preco": {
+      "valor": 30,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d12",
+      "tipo": "cortante"
+    },
+    "peso_kg": 3.5,
+    "propriedades": [
+      "Pesada",
+      "duas mãos"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "machado_de_batalha",
+    "nome": "Machado de Batalha",
+    "categoria": "Armas Marciais Corpo-a-Corpo",
+    "preco": {
+      "valor": 10,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d8",
+      "tipo": "cortante"
+    },
+    "peso_kg": 2.0,
+    "propriedades": [
+      "Versátil (1d10)"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "malho",
+    "nome": "Malho",
+    "categoria": "Armas Marciais Corpo-a-Corpo",
+    "preco": {
+      "valor": 10,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "2d6",
+      "tipo": "concussão"
+    },
+    "peso_kg": 5.0,
+    "propriedades": [
+      "Pesada",
+      "duas mãos"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "mangual",
+    "nome": "Mangual",
+    "categoria": "Armas Marciais Corpo-a-Corpo",
+    "preco": {
+      "valor": 10,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d8",
+      "tipo": "concussão"
+    },
+    "peso_kg": 1.0,
+    "propriedades": [],
+    "regras_especiais": null
+  },
+  {
+    "id": "martelo_de_guerra",
+    "nome": "Martelo de Guerra",
+    "categoria": "Armas Marciais Corpo-a-Corpo",
+    "preco": {
+      "valor": 15,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d8",
+      "tipo": "concussão"
+    },
+    "peso_kg": 1.0,
+    "propriedades": [
+      "Versátil (1d10)"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "picareta_de_guerra",
+    "nome": "Picareta de Guerra",
+    "categoria": "Armas Marciais Corpo-a-Corpo",
+    "preco": {
+      "valor": 5,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d8",
+      "tipo": "perfurante"
+    },
+    "peso_kg": 1.0,
+    "propriedades": [],
+    "regras_especiais": null
+  },
+  {
+    "id": "rapieira",
+    "nome": "Rapieira",
+    "categoria": "Armas Marciais Corpo-a-Corpo",
+    "preco": {
+      "valor": 25,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d8",
+      "tipo": "perfurante"
+    },
+    "peso_kg": 1.0,
+    "propriedades": [
+      "Acuidade"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "tridente",
+    "nome": "Tridente",
+    "categoria": "Armas Marciais Corpo-a-Corpo",
+    "preco": {
+      "valor": 5,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d6",
+      "tipo": "perfurante"
+    },
+    "peso_kg": 2.0,
+    "propriedades": [
+      "Arremesso (6/18)",
+      "versátil (1d8)"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "arco_longo",
+    "nome": "Arco Longo",
+    "categoria": "Armas Marciais à Distância",
+    "preco": {
+      "valor": 50,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d8",
+      "tipo": "perfurante"
+    },
+    "peso_kg": 1.0,
+    "propriedades": [
+      "Munição (distância 45/180)",
+      "pesada",
+      "duas mãos"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "besta_de_mao",
+    "nome": "Besta de Mão",
+    "categoria": "Armas Marciais à Distância",
+    "preco": {
+      "valor": 75,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d6",
+      "tipo": "perfurante"
+    },
+    "peso_kg": 1.5,
+    "propriedades": [
+      "Munição (distância 9/36)",
+      "leve",
+      "recarga"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "besta_pesada",
+    "nome": "Besta Pesada",
+    "categoria": "Armas Marciais à Distância",
+    "preco": {
+      "valor": 50,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1d10",
+      "tipo": "perfurante"
+    },
+    "peso_kg": 4.5,
+    "propriedades": [
+      "Munição (distância 30/120)",
+      "pesada",
+      "recarga",
+      "duas mãos"
+    ],
+    "regras_especiais": null
+  },
+  {
+    "id": "rede",
+    "nome": "Rede",
+    "categoria": "Armas Marciais à Distância",
+    "preco": {
+      "valor": 1,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": null,
+      "tipo": null
+    },
+    "peso_kg": 1.5,
+    "propriedades": [
+      "Especial",
+      "arremesso (distância 1,5/4,5)"
+    ],
+    "regras_especiais": "Uma criatura Grande ou menor atingida por uma rede fica impedida até se libertar. Uma rede não afeta criaturas que não possuam uma forma definida, ou criaturas Enormes ou maiores. A criatura pode usar sua ação para realizar um teste de Força CD 10 para se libertar, ou outra criatura dentro do alcance que obtiver sucesso no teste pode fazer isso por ela. Causar 5 de dano cortante à rede (CA 10) também liberta a criatura sem feri-la, encerrando o efeito e destruindo a rede. Quando você usa uma ação, ação bônus, ou reação para atacar com a rede, você pode realizar apenas um ataque, independentemente do número de ataques que você possa realizar normalmente."
+  },
+  {
+    "id": "zarabatana",
+    "nome": "Zarabatana",
+    "categoria": "Armas Marciais à Distância",
+    "preco": {
+      "valor": 10,
+      "moeda": "po"
+    },
+    "dano": {
+      "dado": "1",
+      "tipo": "perfurante"
+    },
+    "peso_kg": 0.5,
+    "propriedades": [
+      "Munição (distância 7,5/30)",
+      "recarga"
+    ],
+    "regras_especiais": null
+  }
+]

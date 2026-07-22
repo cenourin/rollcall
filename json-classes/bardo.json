@@ -1,0 +1,215 @@
+{
+  "id": "bardo",
+  "nome": "Bardo",
+  "fonte": "Livro do Jogador",
+  "descricao": "Um mestre da canção, discurso e magia que tece palavras e música para inspirar aliados, desmoralizar oponentes, manipular mentes, criar ilusões e curar ferimentos.",
+  "dado_de_vida": 8,
+  "habilidades_primarias": [
+    "Carisma",
+    "Destreza"
+  ],
+  "testes_de_resistencia": [
+    "Destreza",
+    "Carisma"
+  ],
+  "proficiencias": {
+    "armaduras": [
+      "Armaduras leves"
+    ],
+    "armas": [
+      "Armas simples",
+      "Bestas de mão",
+      "Espadas longas",
+      "Rapieiras",
+      "Espadas curtas"
+    ],
+    "ferramentas": [
+      "Três instrumentos musicais, à sua escolha"
+    ],
+    "pericias": {
+      "escolhas": 3,
+      "opcoes": [
+        "Qualquer perícia"
+      ]
+    }
+  },
+  "equipamento_inicial": [
+    {
+      "grupo": 1,
+      "escolha": true,
+      "opcoes": [
+        {
+          "letra": "a",
+          "descricao": "uma rapieira"
+        },
+        {
+          "letra": "b",
+          "descricao": "uma espada longa"
+        },
+        {
+          "letra": "c",
+          "descricao": "qualquer arma simples"
+        }
+      ]
+    },
+    {
+      "grupo": 2,
+      "escolha": true,
+      "opcoes": [
+        {
+          "letra": "a",
+          "descricao": "um pacote de diplomata"
+        },
+        {
+          "letra": "b",
+          "descricao": "um pacote de artista"
+        }
+      ]
+    },
+    {
+      "grupo": 3,
+      "escolha": true,
+      "opcoes": [
+        {
+          "letra": "a",
+          "descricao": "um lute"
+        },
+        {
+          "letra": "b",
+          "descricao": "qualquer outro instrumento musical"
+        }
+      ]
+    },
+    {
+      "grupo": 4,
+      "escolha": false,
+      "opcoes": [
+        {
+          "letra": null,
+          "descricao": "Armadura de couro e uma adaga"
+        }
+      ]
+    }
+  ],
+  "caracteristicas_de_classe": [
+    {
+      "nivel": 1,
+      "nome": "Conjuração",
+      "descricao": "Você aprendeu a desembaraçar e remodelar o tecido da realidade em harmonia com os seus desejos e música, possuindo um repertório de magias e truques."
+    },
+    {
+      "nivel": 1,
+      "nome": "Inspiração de Bardo",
+      "descricao": "Use uma ação bônus para inspirar outra criatura a até 18 metros. Ela ganha um d6 que pode ser adicionado a um teste de habilidade, jogada de ataque ou resistência nos próximos 10 minutos (aumenta para d8 no nível 5, d10 no nível 10 e d12 no nível 15)."
+    },
+    {
+      "nivel": 2,
+      "nome": "Versatilidade",
+      "descricao": "Você pode adicionar metade do seu bônus de proficiência, arredondado para baixo, em qualquer teste de habilidade que fizer que ainda não possua seu bônus de proficiência."
+    },
+    {
+      "nivel": 2,
+      "nome": "Canção de Descanso",
+      "descricao": "Use música calma durante um descanso curto. Se você ou aliados recuperarem pontos de vida, recuperam 1d6 extra (aumenta para 1d8 no nível 9, 1d10 no nível 13 e 1d12 no nível 17)."
+    },
+    {
+      "nivel": 3,
+      "nome": "Aptidão",
+      "descricao": "Escolha duas perícias com proficiência. Seu bônus de proficiência é dobrado nelas. No 10º nível, escolhe mais duas."
+    },
+    {
+      "nivel": 5,
+      "nome": "Fonte de Inspiração",
+      "descricao": "Você recupera todas as utilizações gastas da sua Inspiração de Bardo ao terminar um descanso curto ou longo."
+    },
+    {
+      "nivel": 6,
+      "nome": "Canção de Proteção",
+      "descricao": "Com uma ação, comece uma atuação. Você e aliados a até 9 metros têm vantagem contra serem amedrontados ou enfeitiçados enquanto ela durar."
+    },
+    {
+      "nivel": 10,
+      "nome": "Segredos Mágicos",
+      "descricao": "Escolha duas magias de qualquer classe. Elas contam como magias de bardo para você. Aprende mais duas no nível 14 e nível 18."
+    },
+    {
+      "nivel": 20,
+      "nome": "Inspiração Superior",
+      "descricao": "Ao rolar iniciativa sem ter usos restantes de Inspiração de Bardo, você recupera um uso."
+    }
+  ],
+  "conjuracao": {
+    "possui_magia": true,
+    "atributo_conjuracao": "Carisma",
+    "tipo_conjuracao": null,
+    "truques_iniciais": 2,
+    "magias_iniciais": 4
+  },
+  "recursos_exclusivos": [],
+  "subclasses": [
+    {
+      "id": "colegio_do_conhecimento",
+      "nome": "Colégio do Conhecimento",
+      "descricao": "Focado em coletar pedaços de conhecimento de todas as fontes e em buscar a beleza e a verdade, usando a perspicácia para encantar audiências ou atrapalhar inimigos.",
+      "magias_de_subclasse": {
+        "possui": false,
+        "tipo": null,
+        "lista_por_nivel": {}
+      },
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Proficiência Adicional",
+          "descricao": "Você ganha proficiência em três perícias, à sua escolha."
+        },
+        {
+          "nivel": 3,
+          "nome": "Palavras de Interrupção",
+          "descricao": "Use sua reação para gastar uma Inspiração de Bardo e subtrair o valor do dado de um ataque, teste ou dano de uma criatura a até 18 metros."
+        },
+        {
+          "nivel": 6,
+          "nome": "Segredos Mágicos Adicionais",
+          "descricao": "Você aprende duas magias, à sua escolha, de qualquer classe."
+        },
+        {
+          "nivel": 14,
+          "nome": "Perícia Inigualável",
+          "descricao": "Ao fazer um teste de habilidade, pode gastar uma Inspiração de Bardo e adicionar o valor do dado ao teste."
+        }
+      ]
+    },
+    {
+      "id": "colegio_da_bravura",
+      "nome": "Colégio da Bravura",
+      "descricao": "Escaldos destemidos que mantêm viva a memória dos grandes heróis, viajando para testemunhar eventos grandiosos e se unindo ao calor da batalha.",
+      "magias_de_subclasse": {
+        "possui": false,
+        "tipo": null,
+        "lista_por_nivel": {}
+      },
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Proficiência Adicional",
+          "descricao": "Você adquire proficiência com armaduras médias, escudos e armas marciais."
+        },
+        {
+          "nivel": 3,
+          "nome": "Inspiração em Combate",
+          "descricao": "Um aliado com sua Inspiração pode usá-la para aumentar uma jogada de dano ou, com uma reação, aumentar sua CA contra um ataque."
+        },
+        {
+          "nivel": 6,
+          "nome": "Ataque Extra",
+          "descricao": "Você pode atacar duas vezes, ao invés de uma, ao usar a ação de Ataque."
+        },
+        {
+          "nivel": 14,
+          "nome": "Magia de Batalha",
+          "descricao": "Quando usar sua ação para conjurar uma magia de bardo, pode realizar um ataque com arma como uma ação bônus."
+        }
+      ]
+    }
+  ]
+}

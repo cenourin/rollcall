@@ -1,0 +1,370 @@
+{
+  "salto": {
+    "nome": "Salto",
+    "nivel": 1,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida",
+      "Feiticeiro",
+      "Mago",
+      "Patrulheiro"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "uma perna de gafanhoto"
+    },
+    "duracao": "1 minuto",
+    "concentracao": false,
+    "descricao": "Você toca uma criatura. A distância de salto da criatura é triplicada até a magia acabar."
+  },
+  "santuario": {
+    "nome": "Santuário",
+    "nivel": 1,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": "1 ação bônus",
+    "alcance": "9 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um pequeno espelho de prata"
+    },
+    "duracao": "1 minuto",
+    "concentracao": false,
+    "descricao": "Você protege uma criatura, dentro do alcance, contra ataques. Até a magia acabar, qualquer criatura que tentar atacar ou usar magias que causem dano contra criatura protegida deve, primeiro, realizar um teste de resistência de Sabedoria. Se falhar na resistência, a criatura deve escolher um novo alvo ou perderá o ataque ou magia. Essa magia não protege a criatura contra efeitos de área, como a explosão de uma bola de fogo.\nSe a criatura protegida realizar um ataque ou conjurar uma magia que afete uma criatura inimiga, essa magia acaba."
+  },
+  "santuario_particular_de_mordenkainen": {
+    "nome": "Santuário Particular de Mordenkainen",
+    "nivel": 4,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": "10 minutos",
+    "alcance": "36 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "uma folha de chumbo, um pedaço de vidro opaco, um chumaço de algodão ou pano e pó de crisólita"
+    },
+    "duracao": "24 horas",
+    "concentracao": false,
+    "descricao": "Você deixa uma área, dentro do alcance, magicamente segura. A área é um cubo que pode ser tão pequeno quanto 1,5 metro ou tão grande quanto 30 metros de cada lado. A magia permanece pela duração ou até você usar uma ação para dissipa-la.\nQuando você conjura essa magia, você decide que tipo de segurança ela fornecerá, escolhendo qualquer ou todas as propriedades a seguir:\nSons não podem atravessar a barreira na fronteira da área protegida.\nA barreira da área protegida escura e nebulosa, impedindo visão (inclusive visão no escuro) através dela.\nSensores criados por magia de adivinhação não podem aparecer dentro da área protegida ou atravessar a barreira no perímetro.\nAs criaturas na área não podem ser alvo de magias de adivinhação.\nNada pode se teletransportar para dentro ou para fora da área protegida.\nViagem planar está bloqueada para dentro da área protegida.\nConjurar essa magia no mesmo lugar, a cada dia, por um ano, torna o efeito permanente.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 5° nível ou superior, você pode aumentar o tamanho do cubo em 30 metros de cada lado para cada nível do espaço acima do 4°. Então, você poderia proteger um cubo de até 60 metros de lado usando um espaço de magia de 5° nível."
+  },
+  "saraivada_de_espinhos": {
+    "nome": "Saraivada de Espinhos",
+    "nivel": 1,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Patrulheiro"
+    ],
+    "tempo_conjuracao": "1 ação bônus",
+    "alcance": "Pessoal",
+    "componentes": {
+      "verbal": true,
+      "somatico": false,
+      "material": null
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Da próxima vez que você atingir uma criatura com um ataque à distância com arma, antes da magia acabar, essa magia cria uma chuva de espinhos que brota da sua arma à distância ou munição. Além do efeito normal do ataque, o alvo do ataque e cada criatura a até 1,5 metro dele, devem realizar um teste de resistência de Destreza. Uma criatura sofre 1d10 de dano perfurante se falhar na resistência ou metade desse dano se obtiver sucesso.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 2° nível ou superior, o dano aumenta em 1d10 para cada nível do espaço acima do 1° (até o máximo de 6d10)."
+  },
+  "semiplano": {
+    "nome": "Semiplano",
+    "nivel": 8,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Bruxo",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": false,
+      "material": null
+    },
+    "duracao": "1 hora",
+    "concentracao": false,
+    "descricao": "Você cria uma porta umbral em uma superfície sólida e lisa que você possa ver, dentro do alcance. A porta é grande o suficiente para permitir a passagem de criaturas Médias sem dificuldade. Quando aberta, a porta levará a um semiplano que parece uma sala vazia de 9 metros quadrados de dimensão, feita de madeira ou pedra. Quando a magia termina, a porta desaparece e, qualquer criatura ou objeto dentro do semiplano, permanecerá preso lá, a medida que a porta desaparece do outro lado. Cada vez que você conjura essa magia, você pode criar um novo semiplano ou fazer a porta umbral se conectar a um semiplano que você tenha criado em uma conjuração anterior dessa magia. Além disso, se você conhecer a natureza e conteúdo do semiplano criado através da conjuração dessa magia por outra criatura, você pode fazer com que a porta umbral se conecte a esse semiplano."
+  },
+  "sentido_bestial": {
+    "nome": "Sentido Bestial",
+    "nivel": 2,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Druida",
+      "Patrulheiro"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": false,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Concentração, até 1 hora",
+    "concentracao": true,
+    "descricao": "Você toca uma besta voluntária. Pela duração da magia, você pode usar sua ação para ver através dos olhos e ouvir através dos ouvidos da besta e continua a fazê-lo até você usar sua ação para retornar aos seus sentidos normais. Enquanto estiver utilizando os sentidos da besta, você ganha os benefícios de qualquer sentido especial possuído pela criatura, no entanto, você estará cego e surdo em relação aos seus próprios sentidos."
+  },
+  "servo_invisivel": {
+    "nome": "Servo Invisível",
+    "nivel": 1,
+    "escola": "Conjuração",
+    "ritual": true,
+    "classes": [
+      "Bardo",
+      "Bruxo",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um pedaço de barbante e um pouco de madeira"
+    },
+    "duracao": "1 hora",
+    "concentracao": false,
+    "descricao": "Essa magia cria uma força invisível, sem mente e sem forma que realiza tarefas simples, ao seu comando, até a magia acabar. O servo aparece do nada em um espaço desocupado no chão, dentro do alcance. Ele tem CA 10, 1 ponto de vida, Força 2 e não pode atacar. Se ele cair a 0 pontos de vida, a magia acaba.\nUma vez em cada um dos seus turnos, com uma ação bônus, você pode comandar, mentalmente, o servo para se mover até 4,5 metros e interagir com um objeto. O servo pode realizar tarefas simples que um serviçal humano faria, como buscar coisas, limpar, consertar, dobrar roupas, acender chamas, servir comida ou derramar vinho. Uma vez que um comando seja dado, o servo realiza a tarefa da melhor forma possível, até completar a tarefa, então esperará o seu próximo comando.\nSe você comandar o servo a realizar uma tarefa que poderia afasta-lo a mais de 18 metros de você, a magia termina."
+  },
+  "sexto_sentido": {
+    "nome": "Sexto Sentido",
+    "nivel": 9,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Bardo",
+      "Bruxo",
+      "Druida",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 minuto",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "uma pena de colibri"
+    },
+    "duracao": "8 horas",
+    "concentracao": false,
+    "descricao": "Você toca uma criatura voluntária e a abençoa com uma habilidade limitada de ver o futuro iminente. Pela duração, o alvo não pode ser surpreendido e tem vantagem nas jogadas de ataque, testes de habilidade e testes de resistência. Além disso, outras criaturas tem desvantagem nas jogadas de ataque contra o alvo, pela duração.\nEssa magia termina imediatamente, se você conjura-la novamente antes da duração acabar."
+  },
+  "silencio": {
+    "nome": "Silêncio",
+    "nivel": 2,
+    "escola": "Ilusão",
+    "ritual": true,
+    "classes": [
+      "Bardo",
+      "Clérigo",
+      "Patrulheiro"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "36 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Concentração, até 10 minutos",
+    "concentracao": true,
+    "descricao": "Pela duração, nenhum som pode ser criado dentro ou atravessar uma esfera de 6 metros de raio centrada num ponto, à sua escolha, dentro do alcance. Qualquer criatura ou objeto totalmente dentro da esfera é imune a dano trovejante e as criaturas estarão surdas enquanto estiverem completamente dentro dela. Conjurar magias que inclua a componente verbal é impossível ai."
+  },
+  "simbolo": {
+    "nome": "Símbolo",
+    "nivel": 7,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Bardo",
+      "Clérigo",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 minuto",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "mercúrio, fósforo e pó de diamante e opala, com um valor total de, no mínimo, 1.000 po, consumidos pela magia"
+    },
+    "duracao": "Até ser dissipada ou ativada",
+    "concentracao": false,
+    "descricao": "Quando você conjura essa magia, você inscreve um glifo nocivo, tanto sobre uma superfície (como uma secção de piso, uma parede ou mesa) quanto dentro de um objeto que possa ser fechado (como um livro, um pergaminho ou um baú de tesouro). Se você escolher uma superfície, o glifo pode cobrir uma área da superfície não superior a 3 metros de diâmetro. Se você escolher um objeto, o objeto deve permanecer no seu local; se ele for movido mais de 3 metros de onde você conjurou essa magia, o glifo será quebrado e a magia termina sem ser ativada.\nO glifo é quase invisível e requer um teste de Inteligência (Investigação) contra a CD da magia para ser encontrado.\nVocê define o que ativa o glifo quando você conjura a magia. Para glifos inscritos em uma superfície, os gatilhos mais típicos incluem tocar ou ficar sobre o glifo, remover outro objeto cobrindo o glifo, aproximar-se a uma certa distância do glifo ou manipular um objeto onde o glifo esteja inscrito. Para glifos inscritos dentro de objetos, os gatilhos mais comuns incluem abrir o objeto, aproximar-se a uma certa distância do objeto ou ver ou ler o glifo.\nVocê pode, posteriormente, aperfeiçoar o gatilho para que a magia se ative apenas sob certas circunstâncias ou de acordo com as características físicas (como altura ou peso), tipo de criatura (por exemplo, a proteção poderia ser definida para afetar aberrações ou drow) ou tendência. Você pode, também, definir condições para criaturas não ativarem o glifo, como aqueles que falarem determinada senha.\nQuando você inscreve o glifo, escolha uma das opções abaixo para seu efeito. Uma vez ativado, o glifo brilha, preenchendo uma esfera de 18 metros de raio com penumbra por 10 minutos, após esse tempo, a magia termina. Cada criatura na esfera, quando o glifo é ativado, é afetada por seu efeito, assim como uma criatura que entrar na esfera a primeira vez num turno ou termina seu turno nela.\nAtordoamento. Cada alvo deve realizar um teste de resistência de Sabedoria e ficará atordoada por 1 minuto se falhar na resistência.\nDesespero. Cada alvo deve realizar um teste de resistência de Carisma. Com uma falha na resistência, o alvo será consumido pelo desespero por 1 minuto. Durante esse período, ele não poderá atacar ou afetar qualquer criatura com habilidades, magias ou outros efeitos mágicos nocivos.\nDiscórdia. Cada alvo deve realizar um teste de resistência de Sabedoria. Com uma falha na resistência, um alvo irá brigar e discutir com outras criaturas por 1 minuto. Durante esse período, ele será incapaz de se comunicar compreensivamente e terá desvantagem nas jogadas de ataque e testes de habilidade.\nDor. Cada alvo deve realizar um teste de resistência de Constituição e ficará incapacitada com dores excruciantes por 1 minuto se falhar na resistência.\nInsanidade. Cada alvo deve realizar um teste de resistência de Inteligência. Com uma falha na resistência, o alvo é levado a loucura por 1 minuto. Uma criatura insana, não pode realizar ações, não entende o que as outras criaturas dizem, não pode ler e fala apenas coisas sem sentido. O Mestre controla seus movimentos, que serão erráticos.\nMedo. Cada alvo deve realizar um teste de resistência de Sabedoria e ficará amedrontado por 1 minuto se falhar na resistência. Enquanto estiver amedrontado, o alvo largará o que quer que esteja segurando e deve se afastar, pelo menos 9 metros do glifo em cada um dos seus turnos, se for capaz.\nMorte. Cada alvo deve realizar um teste de resistência de Constituição, sofrendo 10d10 de dano necrótico se falhar na resistência ou metade desse dano se passar na resistência.\nSono. Cada alvo deve realizar um teste de resistência de Sabedoria e cairá inconsciente por 10 minutos se falhar na resistência. Uma criatura acorda se sofrer dano ou se alguém usar sua ação para sacudi-la e estapeá-la até ela acordar."
+  },
+  "similaridade": {
+    "nome": "Similaridade",
+    "nivel": 5,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Bardo",
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "9 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "8 horas",
+    "concentracao": false,
+    "descricao": "Essa magia permite que você mude a aparência de qualquer quantidade de criaturas que você possa ver, dentro do alcance. Você dá a cada alvo que você escolheu uma nova aparência ilusória. Um alvo involuntário pode realizar um teste de resistência de Carisma, se for bem sucedido, a magia não o afetará.\nA magia disfarça a aparência física, assim como roupa, armadura, armas e equipamentos. Você pode fazer com que cada criatura pareça 30 centímetros mais baixa ou alta e aparente ser magra, gorda ou entre. Você não pode mudar o tipo do seu corpo, portanto, você deve adotar uma forma que tenha a mesma disposição básica de membros. No mais, a extensão da sua ilusão cabe a você. A magia permanece pela duração, a menos que você usa sua ação para dissipa-la precocemente.\nAs mudanças criadas por essa magia não conseguem se sustentar perante uma inspeção física. Por exemplo, se você usar essa magia para adicionar um chapéu ao seu visual, objetos que passarem pelo chapéu e qualquer um que tocá-lo não sentirá nada ou sentirá sua cabeça e cabelo. Se você usar essa magia para aparentar ser mais magro do que é, a mão de alguém que a erguer para tocar em você, irá esbarrar em você enquanto ainda está, aparentemente, está no ar.\nUma criatura pode usar a ação dela para inspecionar um alvo e fazer um teste de Inteligência (Investigação) contra a CD da sua magia. Se for bem sucedido, ele estará ciente de que o alvo está disfarçado."
+  },
+  "simulacro": {
+    "nome": "Simulacro",
+    "nivel": 7,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": "12 horas",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "neve ou gelo em quantidade suficiente para fazer uma cópia em tamanho real da criatura duplicada; algum cabelo, recortes de unha ou outro pedaço do corpo da criatura, colocado dentro da neve ou gelo; e pó de rubi no valor de 1.500 po, polvilhado sobre a duplicata e consumido pela magia"
+    },
+    "duracao": "Até ser dissipada",
+    "concentracao": false,
+    "descricao": "Você modela uma duplicata ilusória de uma besta ou humanoide, dentro do alcance, durante todo tempo de conjuração da magia. A duplicada é uma criatura, parcialmente real, formada de gelo ou neve e pode realizar ações e, no mais, ser tratada como uma criatura normal. Ela aparenta ser igual a original, mas tem metade do máximo de pontos de vida da criatura e é formada sem qualquer equipamento. No mais, a ilusão usa todas as estatísticas da criatura que ela copiou.\nO simulacro é amigável a você e às criaturas que você designar. Ele obedece aos seus comandos verbais, se movendo e agindo de acordo com seus desejos, agindo no seu turno em combate. O simulacro não possui capacidade de aprender ou de se tornar mais poderoso, portanto, ele nunca subirá de nível ou ganhará outras habilidades, nem poderá recuperar espaços de magia gastos.\nSe o simulacro sofrer dano, você pode repara-lo em um laboratório alquímico, usando ervas e minerais raros no valor de 100 po por ponto de vida recuperado. O simulacro dura até cair a 0 pontos de vida, no momento em que ele volta a ser neve e derrete instantaneamente.\nSe você conjurar essa magia novamente, qualquer duplicata atualmente ativa, que você criou com essa magia, é instantaneamente destruída."
+  },
+  "sinal_de_esperanca": {
+    "nome": "Sinal de Esperança",
+    "nivel": 3,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "9 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Essa magia confere esperança e vitalidade. Escolha qualquer quantidade de criaturas dentro do alcance. Pela duração, cada alvo tem vantagem em testes de resistência de Sabedoria e testes de resistência contra a morte e recuperam o máximo de pontos de vida possível em qualquer cura."
+  },
+  "sonho": {
+    "nome": "Sonho",
+    "nivel": 5,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Bardo",
+      "Bruxo",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 minuto",
+    "alcance": "Especial",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um punhado de areia, um pouco de tinta e uma pena de escrita arrancada de um pássaro adormecido"
+    },
+    "duracao": "8 horas",
+    "concentracao": false,
+    "descricao": "Essa magia molda os sonhos de uma criatura. Escolha uma criatura que você conheça como alvo dessa magia. O alvo deve estar no mesmo plano de existência que você. Criaturas que não dormem, como elfos, não podem ser contatados por essa magia. Você, ou uma criatura voluntária que você tocar, entram em um estado de transe. Enquanto estiver me transe, o mensageiro está ciente dos seus arredores, mas não pode realizar ações ou se mover.\nSe o alvo estiver dormindo, o mensageiro aparece no sonho do alvo e pode conversar com o alvo enquanto ele estiver dormindo, até o limite da duração da magia. O mensageiro também pode modificar o meio ambiente do sonho, criando paisagens, objetos e outras imagens. O mensageiro pode sair do transe a qualquer momento, terminando o efeito da magia prematuramente. O alvo se lembra do sonho perfeitamente quando acorda. Se o alvo estiver acordado quando a magia for conjurada, o mensageiro saberá disso e pode, tanto terminar o transe (e a magia) quando esperar o alvo cair no sono, no momento em que o mensageiro aparecerá nos sonhos do alvo.\nVocê pode fazer o mensageiro parecer monstruoso e aterrorizante para o alvo. Se o fizer, o mensageiro pode enviar uma mensagem de não mais que dez palavras, então o alvo deve realizar um teste de resistência de Sabedoria. Se falhar na resistência, ecos da monstruosidade fantasmagórica criarão um pesadelo que permanecerá pela duração do sono do alvo e impede o alvo de ganhar qualquer benefício do descanso. Além disso, quando o alvo acordar, ele sofrerá 3d6 de dano psíquico.\nSe você tiver uma parte do corpo, mecha de cabelo, recorte de unha ou porção similar do corpo do alvo, o alvo realiza seu teste de resistência com desvantagem."
+  },
+  "sono": {
+    "nome": "Sono",
+    "nivel": 1,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo",
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "36 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um punhado de areia fina, pétalas de rosas ou um grilo"
+    },
+    "duracao": "1 minuto",
+    "concentracao": false,
+    "descricao": "Essa magia põem as criaturas num entorpecimento mágico. Jogue 5d8; o total é a quantidade de pontos de vida de criaturas afetados pela magia. As criaturas numa área de 6 metros de raio, centrada no ponto escolhido, dentro do alcance, são afetadas em ordem ascendente dos pontos de vida atuais delas (ignorando criaturas inconscientes).\nComeçando com as criaturas com menos pontos de vida atuais, cada criatura afetada por essa magia cai inconsciente até a magia acabar, sofrer dano ou alguém usar sua ação para sacudi-la ou esbofeteá-la até acordar. Subtraia os pontos de vida de cada criatura do total antes de seguir para a próxima criatura com menos pontos de vida atuais. Os pontos de vida atuais da criatura devem ser iguais ou menores que o valor restante para que a criatura possa ser afetada.\nMortos-vivos e criaturas imunes a serem enfeitiçadas não são afetadas por essa magia.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 2º nível ou superior, jogue 2d8 adicionais para cada nível do espaço acima do 1°."
+  },
+  "sugestao": {
+    "nome": "Sugestão",
+    "nivel": 2,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo",
+      "Bruxo",
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "9 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": false,
+      "material": "uma língua de cobra e, ou um pedaço de favo de mel ou uma gota de azeite doce"
+    },
+    "duracao": "Concentração, até 8 horas",
+    "concentracao": true,
+    "descricao": "Você sugere um curso de atividade (limitado a uma ou duas sentenças) e, magicamente, influencia um criatura que você possa ver, dentro do alcance, e que possa ouvir e compreender você. Criaturas que não podem ser enfeitiçadas são imunes a esse efeito. A sugestão deve ser formulada de modo que o curso de ação soe razoável. Dizer para a criatura se esfaquear, se arremessar em uma lança, tocar fogo em si mesma ou fazer algum outro ato obviamente nocivo anulará o efeito da magia.\nO alvo deve realizar um teste de resistência de Sabedoria. Se falhar na resistência, ele seguirá o curso de ação que você descreveu, da melhor forma possível. O curso de ação sugerido pode continuar por toda a duração. Se a atividade sugerida puder ser completada em um tempo menor, a magia termina quando o alvo completar o que lhe foi dito para que fizesse.\nVocê pode, também, especificar condições que irão ativar uma atividade especial pela duração. Por exemplo, você poderia sugerir a um cavaleiro que entregasse seu cavalo de guerra ao primeiro mendigo que ele encontrar. Se a condição não for satisfeita antes da magia expirar, a atividade não será concluída.\nSe você ou um dos seus companheiros causar dano a uma criatura afetada por essa magia, a magia termina."
+  },
+  "sugestao_em_massa": {
+    "nome": "Sugestão em Massa",
+    "nivel": 6,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo",
+      "Bruxo",
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": false,
+      "material": "uma língua de cobra e, ou um pedaço de favo de mel ou uma gota de azeite doce"
+    },
+    "duracao": "24 horas",
+    "concentracao": false,
+    "descricao": "Você sugere um curso de atividade (limitado a uma ou duas sentenças) e, magicamente, influencia até dozes criaturas, à sua escolha, que você possa ver dentro do alcance e que possam ouvir e compreender você. Criaturas que não podem ser enfeitiçadas são imunes a esse efeito. A sugestão deve ser formulada de modo que o curso de ação soe razoável. Dizer para a criatura se esfaquear, se arremessar em uma lança, tocar fogo em si mesma ou fazer algum outro ato obviamente nocivo anulará o efeito da magia.\nCada alvo deve realizar um teste de resistência de Sabedoria. Se falhar na resistência, ele seguirá o curso de ação que você descreveu, da melhor forma possível. O curso de ação sugerido pode continuar por toda a duração. Por exemplo, você poderia sugeria a um grupo de soldados que deem todo o seu dinheiro para o primeiro mendigo que encontrarem. Se a condição não for atingida antes da magia acabar, a atividade não é realizada.\nSe você ou um dos seus companheiros causar dano a uma criatura afetada por essa magia, a magia termina para aquela criatura.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 7° nível, a duração será de 10 dias. Quando você usar um espaço de magia de 8° nível, a duração será de 30 dias. Quando você usar um espaço de magia de 9° nível, a duração será de 1 ano e 1 dia."
+  },
+  "sussurros_dissonantes": {
+    "nome": "Sussurros Dissonantes",
+    "nivel": 1,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": false,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você sussurra uma melodia dissonante que apenas uma criatura, à sua escolha, dentro do alcance pode ouvir, causando-lhe uma terrível dor. O alvo deve realizar um teste de resistência de Sabedoria. Se falhar na resistência, ele sofrerá 3d6 de dano psíquico e deve, imediatamente, usar sua reação, se disponível, para se mover para o mais longe possível de você. A criatura não se moverá para um terreno obviamente perigoso, como uma fogueira ou abismo. Se obtiver sucesso na resistência, o alvo sofre metade do dano e não precisa se afastar de você. Uma criatura surda obtém sucesso automaticamente na sua resistência.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 2° nível ou superior, o dano aumenta em 1d6 para cada nível do espaço acima do 1°."
+  }
+}

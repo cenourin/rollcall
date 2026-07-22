@@ -1,0 +1,2282 @@
+[
+  {
+    "id": "amizade",
+    "nome": "Amizade",
+    "nivel": 0,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "ataque_certeiro",
+    "nome": "Ataque Certeiro",
+    "nivel": 0,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "consertar",
+    "nome": "Consertar",
+    "nivel": 0,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "globos_de_luz",
+    "nome": "Globos de Luz",
+    "nivel": 0,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "ilusao_menor",
+    "nome": "Ilusão Menor",
+    "nivel": 0,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "luz",
+    "nome": "Luz",
+    "nivel": 0,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "maos_magicas",
+    "nome": "Mãos Mágicas",
+    "nivel": 0,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "mensagem",
+    "nome": "Mensagem",
+    "nivel": 0,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "prestidigitacao",
+    "nome": "Prestidigitação",
+    "nivel": 0,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "protecao_contra_laminas",
+    "nome": "Proteção contra Lâminas",
+    "nivel": 0,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "zombaria_viciosa",
+    "nome": "Zombaria Viciosa",
+    "nivel": 0,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "amizade_animal",
+    "nome": "Amizade Animal",
+    "nivel": 1,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "compreender_idiomas",
+    "nome": "Compreender Idiomas",
+    "nivel": 1,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "curar_ferimentos",
+    "nome": "Curar Ferimentos",
+    "nivel": 1,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "detectar_magia",
+    "nome": "Detectar Magia",
+    "nivel": 1,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "disfarcar_se",
+    "nome": "Disfarçar-se",
+    "nivel": 1,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "enfeiticar_pessoa",
+    "nome": "Enfeitiçar Pessoa",
+    "nivel": 1,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "escrita_ilusoria",
+    "nome": "Escrita Ilusória",
+    "nivel": 1,
+    "escola": "Ilusão",
+    "ritual": true,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "falar_com_animais",
+    "nome": "Falar com Animais",
+    "nivel": 1,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "fogo_das_fadas",
+    "nome": "Fogo das Fadas",
+    "nivel": 1,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "heroismo",
+    "nome": "Heroísmo",
+    "nivel": 1,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "identificacao",
+    "nome": "Identificação",
+    "nivel": 1,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "imagem_silenciosa",
+    "nome": "Imagem Silenciosa",
+    "nivel": 1,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "onda_trovejante",
+    "nome": "Onda Trovejante",
+    "nivel": 1,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "palavra_curativa",
+    "nome": "Palavra Curativa",
+    "nivel": 1,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "passos_longos",
+    "nome": "Passos Longos",
+    "nivel": 1,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "perdicao",
+    "nome": "Perdição",
+    "nivel": 1,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "queda_suave",
+    "nome": "Queda Suave",
+    "nivel": 1,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "riso_histerico_de_tasha",
+    "nome": "Riso Histérico de Tasha",
+    "nivel": 1,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "servo_invisivel",
+    "nome": "Servo Invisível",
+    "nivel": 1,
+    "escola": "Conjuração",
+    "ritual": true,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "sono",
+    "nome": "Sono",
+    "nivel": 1,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "sussurros_dissonantes",
+    "nome": "Sussurros Dissonantes",
+    "nivel": 1,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "acalmar_emocoes",
+    "nome": "Acalmar Emoções",
+    "nivel": 2,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "aprimorar_habilidade",
+    "nome": "Aprimorar Habilidade",
+    "nivel": 2,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "arrombar",
+    "nome": "Arrombar",
+    "nivel": 2,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "boca_encantada",
+    "nome": "Boca Encantada",
+    "nivel": 2,
+    "escola": "Ilusão",
+    "ritual": true,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "cativar",
+    "nome": "Cativar",
+    "nivel": 2,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "cegueira_surdez",
+    "nome": "Cegueira/Surdez",
+    "nivel": 2,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "coroa_da_loucura",
+    "nome": "Coroa da Loucura",
+    "nivel": 2,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "esquentar_metal",
+    "nome": "Esquentar Metal",
+    "nivel": 2,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "despedacar",
+    "nome": "Despedaçar",
+    "nivel": 2,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "forca_fantasmagorica",
+    "nome": "Força Fantasmagórica",
+    "nivel": 2,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "detectar_pensamentos",
+    "nome": "Detectar Pensamentos",
+    "nivel": 2,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "imobilizar_pessoa",
+    "nome": "Imobilizar Pessoa",
+    "nivel": 2,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "invisibilidade",
+    "nome": "Invisibilidade",
+    "nivel": 2,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "localizar_animais_ou_plantas",
+    "nome": "Localizar Animais ou Plantas",
+    "nivel": 2,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "localizar_objeto",
+    "nome": "Localizar Objeto",
+    "nivel": 2,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "mensageiro_animal",
+    "nome": "Mensageiro Animal",
+    "nivel": 2,
+    "escola": "Encantamento",
+    "ritual": true,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "nuvem_de_adagas",
+    "nome": "Nuvem de Adagas",
+    "nivel": 2,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "restauracao_menor",
+    "nome": "Restauração Menor",
+    "nivel": 2,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "silencio",
+    "nome": "Silêncio",
+    "nivel": 2,
+    "escola": "Ilusão",
+    "ritual": true,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "sugestao",
+    "nome": "Sugestão",
+    "nivel": 2,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "ver_o_invisivel",
+    "nome": "Ver o Invisível",
+    "nivel": 2,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "zona_da_verdade",
+    "nome": "Zona da Verdade",
+    "nivel": 2,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "ampliar_plantas",
+    "nome": "Ampliar Plantas",
+    "nivel": 3,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "clarividencia",
+    "nome": "Clarividência",
+    "nivel": 3,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "dificultar_deteccao",
+    "nome": "Dificultar Detecção",
+    "nivel": 3,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "dissipar_magia",
+    "nome": "Dissipar Magia",
+    "nivel": 3,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "enviar_mensagem",
+    "nome": "Enviar Mensagem",
+    "nivel": 3,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "falar_com_os_mortos",
+    "nome": "Falar com os Mortos",
+    "nivel": 3,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "falar_com_plantas",
+    "nome": "Falar com Plantas",
+    "nivel": 3,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "forjar_morte",
+    "nome": "Forjar Morte",
+    "nivel": 3,
+    "escola": "Necromancia",
+    "ritual": true,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "glifo_de_vigilancia",
+    "nome": "Glifo de Vigilância",
+    "nivel": 3,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "idiomas",
+    "nome": "Idiomas",
+    "nivel": 3,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "imagem_maior",
+    "nome": "Imagem Maior",
+    "nivel": 3,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "medo",
+    "nome": "Medo",
+    "nivel": 3,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "nevoa_fetida",
+    "nome": "Névoa Fétida",
+    "nivel": 3,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "padrao_hipnotico",
+    "nome": "Padrão Hipnótico",
+    "nivel": 3,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "pequena_cabana_de_leomund",
+    "nome": "Pequena Cabana de Leomund",
+    "nivel": 3,
+    "escola": "Evocação",
+    "ritual": true,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "rogar_maldicao",
+    "nome": "Rogar Maldição",
+    "nivel": 3,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "confusao",
+    "nome": "Confusão",
+    "nivel": 4,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "compulsao",
+    "nome": "Compulsão",
+    "nivel": 4,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "movimentacao_livre",
+    "nome": "Movimentação Livre",
+    "nivel": 4,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "invisibilidade_maior",
+    "nome": "Invisibilidade Maior",
+    "nivel": 4,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "localizar_criatura",
+    "nome": "Localizar Criatura",
+    "nivel": 4,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "metamorfose",
+    "nome": "Metamorfose",
+    "nivel": 4,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "porta_dimensional",
+    "nome": "Porta Dimensional",
+    "nivel": 4,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "terreno_alucinogeno",
+    "nome": "Terreno Alucinógeno",
+    "nivel": 4,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "ancora_planar",
+    "nome": "Âncora Planar",
+    "nivel": 5,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "animar_objetos",
+    "nome": "Animar Objetos",
+    "nivel": 5,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "circulo_de_teletransporte",
+    "nome": "Círculo de Teletransporte",
+    "nivel": 5,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "conhecimento_lendario",
+    "nome": "Conhecimento Lendário",
+    "nivel": 5,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "curar_ferimentos_em_massa",
+    "nome": "Curar Ferimentos em Massa",
+    "nivel": 5,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "despertar",
+    "nome": "Despertar",
+    "nivel": 5,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "despistar",
+    "nome": "Despistar",
+    "nivel": 5,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "dominar_pessoa",
+    "nome": "Dominar Pessoa",
+    "nivel": 5,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "imobilizar_monstro",
+    "nome": "Imobilizar Monstro",
+    "nivel": 5,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "missao",
+    "nome": "Missão",
+    "nivel": 5,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "modificar_memoria",
+    "nome": "Modificar Memória",
+    "nivel": 5,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "restauracao_maior",
+    "nome": "Restauração Maior",
+    "nivel": 5,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "reviver_os_mortos",
+    "nome": "Reviver os Mortos",
+    "nivel": 5,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "similaridade",
+    "nome": "Similaridade",
+    "nivel": 5,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "sonho",
+    "nome": "Sonho",
+    "nivel": 5,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "videncia",
+    "nome": "Vidência",
+    "nivel": 5,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "ataque_visual",
+    "nome": "Ataque Visual",
+    "nivel": 6,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "danca_irresistivel_de_otto",
+    "nome": "Dança Irresistível de Otto",
+    "nivel": 6,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "encontrar_o_caminho",
+    "nome": "Encontrar o Caminho",
+    "nivel": 6,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "ilusao_programada",
+    "nome": "Ilusão Programada",
+    "nivel": 6,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "proteger_fortaleza",
+    "nome": "Proteger Fortaleza",
+    "nivel": 6,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "sugestao_em_massa",
+    "nome": "Sugestão em Massa",
+    "nivel": 6,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "visao_da_verdade",
+    "nome": "Visão da Verdade",
+    "nivel": 6,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "espada_de_mordenkainen",
+    "nome": "Espada de Mordenkainen",
+    "nivel": 7,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "forma_eterea",
+    "nome": "Forma Etérea",
+    "nivel": 7,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "miragem",
+    "nome": "Miragem",
+    "nivel": 7,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "mansao_magnifica_de_mordenkainen",
+    "nome": "Mansão Magnífica de Mordenkainen",
+    "nivel": 7,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "prisao_de_energia",
+    "nome": "Prisão de Energia",
+    "nivel": 7,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "projetar_imagem",
+    "nome": "Projetar Imagem",
+    "nivel": 7,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "regeneracao",
+    "nome": "Regeneração",
+    "nivel": 7,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "ressurreicao",
+    "nome": "Ressurreição",
+    "nivel": 7,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "simbolo",
+    "nome": "Símbolo",
+    "nivel": 7,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "teletransporte",
+    "nome": "Teletransporte",
+    "nivel": 7,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "dominar_monstro",
+    "nome": "Dominar Monstro",
+    "nivel": 8,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "enfraquecer_intelecto",
+    "nome": "Enfraquecer Intelecto",
+    "nivel": 8,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "limpar_a_mente",
+    "nome": "Limpar a Mente",
+    "nivel": 8,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "loquacidade",
+    "nome": "Loquacidade",
+    "nivel": 8,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "palavra_de_poder_atordoar",
+    "nome": "Palavra de Poder Atordoar",
+    "nivel": 8,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "metamorfose_verdadeira",
+    "nome": "Metamorfose Verdadeira",
+    "nivel": 9,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "palavra_de_poder_curar",
+    "nome": "Palavra de Poder Curar",
+    "nivel": 9,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "palavra_de_poder_matar",
+    "nome": "Palavra de Poder Matar",
+    "nivel": 9,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "sexto_sentido",
+    "nome": "Sexto Sentido",
+    "nivel": 9,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  }
+]

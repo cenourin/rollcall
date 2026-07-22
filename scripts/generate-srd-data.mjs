@@ -1,0 +1,499 @@
+// Transforms json-classes/*.json (pt-BR SRD reference data) into src/data/*.ts
+// (structural facts) and src/i18n/locales/pt-BR.json (display text), per the
+// data/i18n split documented in CLAUDE.md. Re-run after editing json-classes/.
+import fs from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)))
+const JSON_DIR = path.join(ROOT, 'json-classes')
+
+const CLASS_IDS = [
+  'barbaro', 'bardo', 'bruxo', 'clerigo', 'druida', 'feiticeiro',
+  'guerreiro', 'ladino', 'mago', 'monge', 'paladino', 'patrulheiro',
+]
+
+const ABILITY_MAP = {
+  'Força': 'str',
+  'Destreza': 'dex',
+  'Constituição': 'con',
+  'Inteligência': 'int',
+  'Sabedoria': 'wis',
+  'Carisma': 'cha',
+}
+
+const SKILL_MAP = {
+  'Acrobacia': 'acrobatics',
+  'Adestrar Animais': 'animalHandling',
+  'Arcanismo': 'arcana',
+  'Atletismo': 'athletics',
+  'Enganação': 'deception',
+  'História': 'history',
+  'Intuição': 'insight',
+  'Intimidação': 'intimidation',
+  'Investigação': 'investigation',
+  'Medicina': 'medicine',
+  'Natureza': 'nature',
+  'Percepção': 'perception',
+  'Atuação': 'performance',
+  'Persuasão': 'persuasion',
+  'Religião': 'religion',
+  'Prestidigitação': 'sleightOfHand',
+  'Furtividade': 'stealth',
+  'Sobrevivência': 'survival',
+}
+
+const SCHOOL_MAP = {
+  'Abjuração': 'abjuration',
+  'Conjuração': 'conjuration',
+  'Adivinhação': 'divination',
+  'Encantamento': 'enchantment',
+  'Evocação': 'evocation',
+  'Ilusão': 'illusion',
+  'Necromancia': 'necromancy',
+  'Transmutação': 'transmutation',
+}
+
+const DAMAGE_TYPE_MAP = {
+  'cortante': 'slashing',
+  'perfurante': 'piercing',
+  'concussão': 'bludgeoning',
+}
+
+const WEAPON_CATEGORY_MAP = {
+  'Armas Simples Corpo-a-Corpo': 'simpleMelee',
+  'Armas Simples à Distância': 'simpleRanged',
+  'Armas Marciais Corpo-a-Corpo': 'martialMelee',
+  'Armas Marciais à Distância': 'martialRanged',
+}
+
+const ARMOR_CATEGORY_MAP = {
+  'Armadura Leve': 'light',
+  'Armadura Média': 'medium',
+  'Armadura Pesada': 'heavy',
+  'Escudo': 'shield',
+}
+
+const PROPERTY_BASE_MAP = {
+  'acuidade': 'finesse',
+  'alcance': 'reach',
+  'arremesso': 'thrown',
+  'especial': 'special',
+  'leve': 'light',
+  'municao': 'ammunition',
+  'pesada': 'heavy',
+  'duas maos': 'twoHanded',
+  'versatil': 'versatile',
+  'recarga': 'reload',
+}
+
+// level-1 first-level spell slots aren't in the source data; half-casters
+// (paladino, patrulheiro) get none until level 2 per standard 5e rules, so
+// they're omitted from the wizard's spellcasting step entirely.
+const CLASS_SPELL_SLOTS_LVL1 = {
+  mago: 2, clerigo: 2, druida: 2, bardo: 2, feiticeiro: 2, bruxo: 1, paladino: 0, patrulheiro: 0,
+}
+const CLASS_SPELL_SELECTION_MODE = {
+  bardo: 'known', bruxo: 'known', feiticeiro: 'known', mago: 'known',
+  clerigo: 'preparedFromFull', druida: 'preparedFromFull',
+}
+const SPELL_CLASS_NAME_TO_KEY = {
+  'Bárbaro': 'barbaro', 'Bardo': 'bardo', 'Bruxo': 'bruxo', 'Clérigo': 'clerigo',
+  'Druida': 'druida', 'Feiticeiro': 'feiticeiro', 'Guerreiro': 'guerreiro',
+  'Ladino': 'ladino', 'Mago': 'mago', 'Monge': 'monge', 'Paladino': 'paladino',
+  'Patrulheiro': 'patrulheiro',
+}
+
+function readJSON(relPath) {
+  return JSON.parse(fs.readFileSync(path.join(JSON_DIR, relPath), 'utf8'))
+}
+
+function stripAccents(s) {
+  return s.normalize('NFD').replace(/[̀-ͯ]/g, '')
+}
+
+function slugify(name) {
+  return stripAccents(name)
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '_')
+    .replace(/^_+|_+$/g, '')
+}
+
+function mapAbility(name) {
+  const key = ABILITY_MAP[name]
+  if (!key) throw new Error(`Unknown ability name: ${name}`)
+  return key
+}
+
+function mapSkill(name) {
+  const key = SKILL_MAP[name]
+  if (!key) throw new Error(`Unknown skill name: ${name}`)
+  return key
+}
+
+function mapSchool(name) {
+  const key = SCHOOL_MAP[name]
+  if (!key) throw new Error(`Unknown school name: ${name}`)
+  return key
+}
+
+function mapDamageType(name) {
+  const key = DAMAGE_TYPE_MAP[name]
+  if (!key) throw new Error(`Unknown damage type: ${name}`)
+  return key
+}
+
+function mapWeaponCategory(name) {
+  const key = WEAPON_CATEGORY_MAP[name]
+  if (!key) throw new Error(`Unknown weapon category: ${name}`)
+  return key
+}
+
+function mapArmorCategory(name) {
+  const key = ARMOR_CATEGORY_MAP[name]
+  if (!key) throw new Error(`Unknown armor category: ${name}`)
+  return key
+}
+
+function parseWeaponProperty(raw) {
+  const m = raw.match(/^(.*?)\s*\(([^)]*)\)\s*$/)
+  const basePart = (m ? m[1] : raw).trim()
+  const baseNorm = stripAccents(basePart).toLowerCase()
+  const key = PROPERTY_BASE_MAP[baseNorm]
+  if (!key) throw new Error(`Unknown weapon property: ${raw}`)
+  if (!m) return { key }
+  const detail = m[2].trim().replace(/^dist[aâ]ncia\s*/i, '').trim()
+  return { key, detail }
+}
+
+function splitItems(text) {
+  return text
+    .replace(/,?\s+e\s+/g, ', ')
+    .split(',')
+    .map((s) => s.trim())
+    .filter(Boolean)
+}
+
+function parseLanguageCount(text) {
+  if (!text) return 0
+  const norm = stripAccents(text).toLowerCase()
+  if (norm.startsWith('dois')) return 2
+  if (norm.startsWith('um')) return 1
+  return 0
+}
+
+function extractGold(items) {
+  for (let i = 0; i < items.length; i++) {
+    const m = items[i].match(/(\d+)\s*po\b/i)
+    if (m) return { gold: parseInt(m[1], 10), items: items.filter((_, j) => j !== i) }
+  }
+  return { gold: 0, items }
+}
+
+function uniqueKey(name, level, seen) {
+  const base = slugify(name)
+  let candidate = base
+  if (seen.has(candidate)) candidate = `${base}_${level}`
+  let n = 2
+  while (seen.has(candidate)) candidate = `${base}_${level}_${n++}`
+  seen.add(candidate)
+  return candidate
+}
+
+let invocationsBySlug
+function lookupInvocation(name) {
+  if (!invocationsBySlug) {
+    const raw = readJSON('invocacoes.json')
+    invocationsBySlug = new Map(Object.values(raw.invocacoes).map((v) => [slugify(v.nome), v]))
+  }
+  const found = invocationsBySlug.get(slugify(name))
+  if (!found) throw new Error(`Unknown invocation: ${name}`)
+  return found
+}
+
+function buildClass(raw) {
+  const key = raw.id
+  const rawSkillOptions = raw.proficiencias.pericias.opcoes
+  const skillOptions = rawSkillOptions.includes('Qualquer perícia')
+    ? [...new Set(Object.values(SKILL_MAP))]
+    : rawSkillOptions.map(mapSkill)
+
+  const startingEquipment = []
+  const equipmentI18n = {}
+  raw.equipamento_inicial.forEach((group, gi) => {
+    const groupKey = `group${gi + 1}`
+    const optionKeys = []
+    const optionsI18n = {}
+    for (const opt of group.opcoes) {
+      // group.escolha === false means there's nothing to pick, just a fixed grant;
+      // synthesize option key 'a' since the source leaves letra null in that case
+      const letter = opt.letra ?? 'a'
+      optionKeys.push(letter)
+      optionsI18n[letter] = { items: splitItems(opt.descricao) }
+    }
+    startingEquipment.push({ key: groupKey, optionKeys })
+    equipmentI18n[groupKey] = optionsI18n
+  })
+
+  const seenFeatures = new Set()
+  const features = raw.caracteristicas_de_classe.map((f) => ({
+    key: uniqueKey(f.nome, f.nivel, seenFeatures),
+    level: f.nivel,
+  }))
+  const featuresI18n = {}
+  raw.caracteristicas_de_classe.forEach((f, i) => {
+    featuresI18n[features[i].key] = { name: f.nome, description: f.descricao }
+  })
+
+  // some resources (e.g. bruxo's invocacoes_misticas) list options as plain
+  // name strings instead of {nome, nivel_minimo, requisito_extra, descricao};
+  // resolve those against the standalone invocacoes.json detail file.
+  const resolveOption = (o) => (typeof o === 'string' ? lookupInvocation(o) : o)
+
+  const exclusiveResources = raw.recursos_exclusivos.map((r) => ({
+    key: r.id_recurso,
+    options: r.opcoes.map((rawOpt) => {
+      const o = resolveOption(rawOpt)
+      return { key: slugify(o.nome), levelMin: o.nivel_minimo }
+    }),
+  }))
+  const resourcesI18n = {}
+  for (const r of raw.recursos_exclusivos) {
+    const optsI18n = {}
+    for (const rawOpt of r.opcoes) {
+      const o = resolveOption(rawOpt)
+      optsI18n[slugify(o.nome)] = {
+        name: o.nome,
+        description: o.descricao,
+        ...(o.requisito_extra ? { requirement: o.requisito_extra } : {}),
+      }
+    }
+    resourcesI18n[r.id_recurso] = { name: r.nome, description: r.descricao, options: optsI18n }
+  }
+
+  const subclasses = raw.subclasses.map((s) => ({
+    key: s.id,
+    hasSpellcasting: s.magias_de_subclasse.possui,
+    features: (() => {
+      const seen = new Set()
+      return s.caracteristicas.map((f) => ({ key: uniqueKey(f.nome, f.nivel, seen), level: f.nivel }))
+    })(),
+  }))
+  const subclassesI18n = {}
+  raw.subclasses.forEach((s, si) => {
+    const featI18n = {}
+    s.caracteristicas.forEach((f, fi) => {
+      featI18n[subclasses[si].features[fi].key] = { name: f.nome, description: f.descricao }
+    })
+    subclassesI18n[s.id] = { name: s.nome, description: s.descricao, features: featI18n }
+  })
+
+  let spellcasting
+  const slots = CLASS_SPELL_SLOTS_LVL1[key] ?? 0
+  if (raw.conjuracao.possui_magia && slots > 0) {
+    const mode = CLASS_SPELL_SELECTION_MODE[key]
+    spellcasting = {
+      ability: mapAbility(raw.conjuracao.atributo_conjuracao),
+      cantripsKnown: raw.conjuracao.truques_iniciais,
+      spellSlotsLevel1: slots,
+      spellSelectionMode: mode,
+      ...(mode === 'known' ? { spellsKnownOrPreparedCount: raw.conjuracao.magias_iniciais } : {}),
+    }
+  }
+
+  const classDef = {
+    key,
+    hitDie: raw.dado_de_vida,
+    savingThrows: raw.testes_de_resistencia.map(mapAbility),
+    skillChoices: { count: raw.proficiencias.pericias.escolhas, options: skillOptions },
+    startingEquipment,
+    ...(spellcasting ? { spellcasting } : {}),
+    features,
+    exclusiveResources,
+    subclasses,
+  }
+
+  const i18n = {
+    name: raw.nome,
+    description: raw.descricao,
+    armorProficiencies: raw.proficiencias.armaduras,
+    weaponProficiencies: raw.proficiencias.armas,
+    toolProficiencies: raw.proficiencias.ferramentas,
+    equipment: equipmentI18n,
+    features: featuresI18n,
+    resources: resourcesI18n,
+    subclasses: subclassesI18n,
+  }
+
+  return { classDef, i18n }
+}
+
+function buildSpells() {
+  const files = fs.readdirSync(JSON_DIR).filter((f) => /^magias_descricoes_[a-z]\.json$/.test(f))
+  const merged = {}
+  for (const f of files) Object.assign(merged, readJSON(f))
+
+  const spells = []
+  const i18n = {}
+  for (const [slug, v] of Object.entries(merged)) {
+    const classes = (v.classes || []).map((c) => {
+      const key = SPELL_CLASS_NAME_TO_KEY[c]
+      if (!key) throw new Error(`Unknown spell class name: ${c}`)
+      return key
+    })
+    const comps = v.componentes || {}
+    spells.push({
+      key: slug,
+      level: v.nivel,
+      school: mapSchool(v.escola),
+      ritual: !!v.ritual,
+      concentration: !!v.concentracao,
+      classes,
+      components: {
+        verbal: !!comps.verbal,
+        somatic: !!comps.somatico,
+        material: comps.material != null,
+      },
+    })
+    i18n[slug] = {
+      name: v.nome,
+      description: v.descricao,
+      castingTime: v.tempo_conjuracao,
+      range: v.alcance,
+      duration: v.duracao,
+      ...(comps.material ? { materialComponent: comps.material } : {}),
+    }
+  }
+  spells.sort((a, b) => a.level - b.level || a.key.localeCompare(b.key))
+  return { spells, i18n }
+}
+
+function buildBackgrounds() {
+  const raw = readJSON('antecedentes.json')
+  const backgrounds = []
+  const i18n = {}
+  for (const [key, v] of Object.entries(raw)) {
+    const skillProficiencies = (v.pericias || []).map(mapSkill)
+    const { gold, items } = extractGold(v.equipamento || [])
+    const hasToolProficiencies = !!(v.ferramentas && v.ferramentas.length)
+    backgrounds.push({
+      key,
+      skillProficiencies,
+      languages: parseLanguageCount(v.idiomas),
+      goldPieces: gold,
+      hasToolProficiencies,
+    })
+    i18n[key] = {
+      name: v.nome,
+      description: v.descricao,
+      equipment: items,
+      ...(hasToolProficiencies ? { toolProficiencies: v.ferramentas } : {}),
+      feature: { name: v.caracteristica.nome, description: v.caracteristica.descricao },
+    }
+  }
+  return { backgrounds, i18n }
+}
+
+function buildWeapons() {
+  const raw = readJSON('armas.json')
+  const weapons = []
+  const i18n = {}
+  for (const w of raw) {
+    weapons.push({
+      key: w.id,
+      category: mapWeaponCategory(w.categoria),
+      cost: { value: w.preco.valor, coin: w.preco.moeda },
+      damage: w.dano && w.dano.tipo ? { dice: w.dano.dado, type: mapDamageType(w.dano.tipo) } : null,
+      weightKg: w.peso_kg,
+      properties: (w.propriedades || []).map(parseWeaponProperty),
+    })
+    i18n[w.id] = {
+      name: w.nome,
+      ...(w.regras_especiais ? { specialRules: w.regras_especiais } : {}),
+    }
+  }
+  return { weapons, i18n }
+}
+
+function buildArmor() {
+  const raw = readJSON('armaduras.json')
+  const armors = []
+  const i18n = {}
+  for (const a of raw) {
+    armors.push({
+      key: a.id,
+      category: mapArmorCategory(a.categoria),
+      cost: { value: a.preco.valor, coin: a.preco.moeda },
+      baseAC: a.classe_de_armadura.base,
+      bonusAC: a.classe_de_armadura.bonus,
+      addsDexModifier: !!a.classe_de_armadura.adiciona_destreza,
+      maxDexBonus: a.classe_de_armadura.limite_destreza,
+      strengthRequirement: a.forca_minima,
+      stealthDisadvantage: !!a.desvantagem_furtividade,
+      weightKg: a.peso_kg,
+    })
+    i18n[a.id] = { name: a.nome, description: a.descricao }
+  }
+  return { armors, i18n }
+}
+
+function writeDataFile(fileName, typeName, constName, data) {
+  const body =
+    `// Auto-generated from json-classes/ by scripts/generate-srd-data.mjs — do not hand-edit.\n` +
+    `import type { ${typeName} } from '../types/character'\n\n` +
+    `export const ${constName}: ${typeName}[] = ${JSON.stringify(data, null, 2)}\n`
+  fs.writeFileSync(path.join(ROOT, 'src/data', fileName), body)
+}
+
+function main() {
+  const classes = []
+  const classI18n = {}
+  for (const id of CLASS_IDS) {
+    const { classDef, i18n } = buildClass(readJSON(`${id}.json`))
+    classes.push(classDef)
+    classI18n[id] = i18n
+  }
+
+  const { spells, i18n: spellI18n } = buildSpells()
+  const { backgrounds, i18n: backgroundI18n } = buildBackgrounds()
+  const { weapons, i18n: weaponI18n } = buildWeapons()
+  const { armors, i18n: armorI18n } = buildArmor()
+
+  writeDataFile('classes.ts', 'ClassDefinition', 'CLASSES', classes)
+  writeDataFile('spells.ts', 'SpellDefinition', 'SPELLS', spells)
+  writeDataFile('backgrounds.ts', 'BackgroundDefinition', 'BACKGROUNDS', backgrounds)
+  writeDataFile('weapons.ts', 'WeaponDefinition', 'WEAPONS', weapons)
+  writeDataFile('armor.ts', 'ArmorDefinition', 'ARMORS', armors)
+
+  const localePath = path.join(ROOT, 'src/i18n/locales/pt-BR.json')
+  const locale = JSON.parse(fs.readFileSync(localePath, 'utf8'))
+  locale.class = classI18n
+  locale.background = backgroundI18n
+  locale.spell = spellI18n
+  locale.weapon = weaponI18n
+  locale.armor = armorI18n
+  locale.spellSchool = {
+    abjuration: 'Abjuração', conjuration: 'Conjuração', divination: 'Adivinhação',
+    enchantment: 'Encantamento', evocation: 'Evocação', illusion: 'Ilusão',
+    necromancy: 'Necromancia', transmutation: 'Transmutação',
+  }
+  locale.damageType = { bludgeoning: 'Concussão', piercing: 'Perfurante', slashing: 'Cortante' }
+  locale.weaponProperty = {
+    finesse: 'Acuidade', light: 'Leve', heavy: 'Pesada', twoHanded: 'Duas mãos',
+    versatile: 'Versátil', thrown: 'Arremesso', ammunition: 'Munição', reach: 'Alcance',
+    reload: 'Recarga', special: 'Especial',
+  }
+  locale.weaponCategory = {
+    simpleMelee: 'Arma simples corpo a corpo', simpleRanged: 'Arma simples à distância',
+    martialMelee: 'Arma marcial corpo a corpo', martialRanged: 'Arma marcial à distância',
+  }
+  locale.armorCategory = {
+    light: 'Armadura leve', medium: 'Armadura média', heavy: 'Armadura pesada', shield: 'Escudo',
+  }
+  locale.coin = { pc: 'peças de cobre', ps: 'peças de prata', pe: 'peças de electro', po: 'peças de ouro', pp: 'peças de platina' }
+  fs.writeFileSync(localePath, JSON.stringify(locale, null, 2) + '\n')
+
+  console.log(`classes: ${classes.length}, spells: ${spells.length}, backgrounds: ${backgrounds.length}, weapons: ${weapons.length}, armor: ${armors.length}`)
+}
+
+main()

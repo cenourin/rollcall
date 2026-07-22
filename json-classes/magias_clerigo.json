@@ -1,0 +1,2016 @@
+[
+  {
+    "id": "chama_sagrada",
+    "nome": "Chama Sagrada",
+    "nivel": 0,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "consertar",
+    "nome": "Consertar",
+    "nivel": 0,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "estabilizar",
+    "nome": "Estabilizar",
+    "nivel": 0,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "luz",
+    "nome": "Luz",
+    "nivel": 0,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "orientacao",
+    "nome": "Orientação",
+    "nivel": 0,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "resistencia",
+    "nome": "Resistência",
+    "nivel": 0,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "taumaturgia",
+    "nome": "Taumaturgia",
+    "nivel": 0,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "bencao",
+    "nome": "Bênção",
+    "nivel": 1,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "comando",
+    "nome": "Comando",
+    "nivel": 1,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "criar_ou_destruir_agua",
+    "nome": "Criar ou Destruir Água",
+    "nivel": 1,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "curar_ferimentos",
+    "nome": "Curar Ferimentos",
+    "nivel": 1,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "detectar_magia",
+    "nome": "Detectar Magia",
+    "nivel": 1,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "detectar_o_bem_e_mal",
+    "nome": "Detectar o Bem e Mal",
+    "nivel": 1,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "detectar_veneno_e_doenca",
+    "nome": "Detectar Veneno e Doença",
+    "nivel": 1,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "escudo_da_fe",
+    "nome": "Escudo da Fé",
+    "nivel": 1,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "infringir_ferimentos",
+    "nome": "Infringir Ferimentos",
+    "nivel": 1,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "palavra_curativa",
+    "nome": "Palavra Curativa",
+    "nivel": 1,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "perdicao",
+    "nome": "Perdição",
+    "nivel": 1,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "protecao_contra_o_bem_e_mal",
+    "nome": "Proteção contra o Bem e Mal",
+    "nivel": 1,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "purificar_alimentos",
+    "nome": "Purificar Alimentos",
+    "nivel": 1,
+    "escola": "Transmutação",
+    "ritual": true,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "raio_guiador",
+    "nome": "Raio Guiador",
+    "nivel": 1,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "santuario",
+    "nome": "Santuário",
+    "nivel": 1,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "acalmar_emocoes",
+    "nome": "Acalmar Emoções",
+    "nivel": 2,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "ajuda",
+    "nome": "Ajuda",
+    "nivel": 2,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "aprimorar_habilidade",
+    "nome": "Aprimorar Habilidade",
+    "nivel": 2,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "arma_espiritual",
+    "nome": "Arma Espiritual",
+    "nivel": 2,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "augurio",
+    "nome": "Augúrio",
+    "nivel": 2,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "cegueira_surdez",
+    "nome": "Cegueira/Surdez",
+    "nivel": 2,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "chama_continua",
+    "nome": "Chama Contínua",
+    "nivel": 2,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "encontrar_armadilhas",
+    "nome": "Encontrar Armadilhas",
+    "nivel": 2,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "imobilizar_pessoa",
+    "nome": "Imobilizar Pessoa",
+    "nivel": 2,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "localizar_objeto",
+    "nome": "Localizar Objeto",
+    "nivel": 2,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "oracao_curativa",
+    "nome": "Oração Curativa",
+    "nivel": 2,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "protecao_contra_veneno",
+    "nome": "Proteção contra Veneno",
+    "nivel": 2,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "repouso_tranquilo",
+    "nome": "Repouso Tranquilo",
+    "nivel": 2,
+    "escola": "Necromancia",
+    "ritual": true,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "restauracao_menor",
+    "nome": "Restauração Menor",
+    "nivel": 2,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "silencio",
+    "nome": "Silêncio",
+    "nivel": 2,
+    "escola": "Ilusão",
+    "ritual": true,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "vinculo_protetor",
+    "nome": "Vínculo Protetor",
+    "nivel": 2,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "zona_da_verdade",
+    "nome": "Zona da Verdade",
+    "nivel": 2,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "andar_na_agua",
+    "nome": "Andar na Água",
+    "nivel": 3,
+    "escola": "Transmutação",
+    "ritual": true,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "animar_mortos",
+    "nome": "Animar mortos",
+    "nivel": 3,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "circulo_magico",
+    "nome": "Círculo Mágico",
+    "nivel": 3,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "clarividencia",
+    "nome": "Clarividência",
+    "nivel": 3,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "criar_alimentos",
+    "nome": "Criar Alimentos",
+    "nivel": 3,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "dissipar_magia",
+    "nome": "Dissipar Magia",
+    "nivel": 3,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "enviar_mensagem",
+    "nome": "Enviar Mensagem",
+    "nivel": 3,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "espiritos_guardioes",
+    "nome": "Espíritos Guardiões",
+    "nivel": 3,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "falar_com_os_mortos",
+    "nome": "Falar com os Mortos",
+    "nivel": 3,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "forjar_morte",
+    "nome": "Forjar Morte",
+    "nivel": 3,
+    "escola": "Necromancia",
+    "ritual": true,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "glifo_de_vigilancia",
+    "nome": "Glifo de Vigilância",
+    "nivel": 3,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "idiomas",
+    "nome": "Idiomas",
+    "nivel": 3,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "luz_do_dia",
+    "nome": "Luz do Dia",
+    "nivel": 3,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "mesclar_se_as_rochas",
+    "nome": "Mesclar-se às Rochas",
+    "nivel": 3,
+    "escola": "Transmutação",
+    "ritual": true,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "palavra_curativa_em_massa",
+    "nome": "Palavra Curativa em Massa",
+    "nivel": 3,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "protecao_contra_energia",
+    "nome": "Proteção contra Energia",
+    "nivel": 3,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "rogar_maldicao",
+    "nome": "Rogar maldição",
+    "nivel": 3,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "sinal_de_esperanca",
+    "nome": "Sinal de Esperança",
+    "nivel": 3,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "remover_maldicao",
+    "nome": "Remover Maldição",
+    "nivel": 3,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "revivificar",
+    "nome": "Revivificar",
+    "nivel": 3,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "adivinhacao",
+    "nome": "Adivinhação",
+    "nivel": 4,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "banimento",
+    "nome": "Banimento",
+    "nivel": 4,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "controlar_a_agua",
+    "nome": "Controlar a Água",
+    "nivel": 4,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "localizar_criatura",
+    "nome": "Localizar Criatura",
+    "nivel": 4,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "guardiao_da_fe",
+    "nome": "Guardião da Fé",
+    "nivel": 4,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "moldar_rochas",
+    "nome": "Moldar Rochas",
+    "nivel": 4,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "movimentacao_livre",
+    "nome": "Movimentação Livre",
+    "nivel": 4,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "protecao_contra_a_morte",
+    "nome": "Proteção contra a Morte",
+    "nivel": 4,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "ancora_planar",
+    "nome": "Âncora Planar",
+    "nivel": 5,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "coluna_de_chamas",
+    "nome": "Coluna de Chamas",
+    "nivel": 5,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "comunhao",
+    "nome": "Comunhão",
+    "nivel": 5,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "conhecimento_lendario",
+    "nome": "Conhecimento Lendário",
+    "nivel": 5,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "consagrar",
+    "nome": "Consagrar",
+    "nivel": 5,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "curar_ferimentos_em_massa",
+    "nome": "Curar Ferimentos em Massa",
+    "nivel": 5,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "dissipar_o_bem_e_mal",
+    "nome": "Dissipar o Bem e Mal",
+    "nivel": 5,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "missao",
+    "nome": "Missão",
+    "nivel": 5,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "praga",
+    "nome": "Praga",
+    "nivel": 5,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "praga_de_insetos",
+    "nome": "Praga de Insetos",
+    "nivel": 5,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "restauracao_maior",
+    "nome": "Restauração Maior",
+    "nivel": 5,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "reviver_os_mortos",
+    "nome": "Reviver os Mortos",
+    "nivel": 5,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "videncia",
+    "nome": "Vidência",
+    "nivel": 5,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "aliado_planar",
+    "nome": "Aliado Planar",
+    "nivel": 6,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "barreira_de_laminas",
+    "nome": "Barreira de Lâminas",
+    "nivel": 6,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "criar_mortos_vivos",
+    "nome": "Criar Mortos-Vivos",
+    "nivel": 6,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "cura_completa",
+    "nome": "Cura Completa",
+    "nivel": 6,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "encontrar_o_caminho",
+    "nome": "Encontrar o Caminho",
+    "nivel": 6,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "doenca_plena",
+    "nome": "Doença Plena",
+    "nivel": 6,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "banquete_dos_herois",
+    "nome": "Banquete dos Heróis",
+    "nivel": 6,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "palavra_de_recordacao",
+    "nome": "Palavra de Recordação",
+    "nivel": 6,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "proibicao",
+    "nome": "Proibição",
+    "nivel": 6,
+    "escola": "Abjuração",
+    "ritual": true,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "visao_da_verdade",
+    "nome": "Visão da Verdade",
+    "nivel": 6,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "conjurar_celestial",
+    "nome": "Conjurar Celestial",
+    "nivel": 7,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "forma_eterea",
+    "nome": "Forma Etérea",
+    "nivel": 7,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "palavra_divina",
+    "nome": "Palavra Divina",
+    "nivel": 7,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "regeneracao",
+    "nome": "Regeneração",
+    "nivel": 7,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "ressurreicao",
+    "nome": "Ressurreição",
+    "nivel": 7,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "simbolo",
+    "nome": "Símbolo",
+    "nivel": 7,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "tempestade_de_fogo",
+    "nome": "Tempestade de Fogo",
+    "nivel": 7,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "viagem_planar",
+    "nome": "Viagem Planar",
+    "nivel": 7,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "aura_sagrada",
+    "nome": "Aura Sagrada",
+    "nivel": 8,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "campo_antimagia",
+    "nome": "Campo Antimagia",
+    "nivel": 8,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "controlar_o_clima",
+    "nome": "Controlar o Clima",
+    "nivel": 8,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "terremoto",
+    "nome": "Terremoto",
+    "nivel": 8,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "cura_completa_em_massa",
+    "nome": "Cura Completa em Massa",
+    "nivel": 9,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "portal",
+    "nome": "Portal",
+    "nivel": 9,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "projecao_astral",
+    "nome": "Projeção Astral",
+    "nivel": 9,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "ressurreicao_verdadeira",
+    "nome": "Ressurreição Verdadeira",
+    "nivel": 9,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  }
+]

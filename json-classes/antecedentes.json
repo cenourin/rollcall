@@ -1,0 +1,2499 @@
+{
+  "acolito": {
+    "nome": "Acólito",
+    "descricao": "Você viveu a serviço de um templo de algum deus especifico ou de um panteão de deuses. Você age como um intermediário entre o reino divino e o reino dos mortais, realizando rituais e ofertando sacrifícios para conduzir cada vez mais pessoas a adorarem a divindade. Você não é necessariamente um clérigo – realizar ritos sagrados não é a mesma coisa que canalizar poder divino.\nEscolha um deus, um panteão de deuses ou outro ser quase divino entre aqueles descritos no apêndice B ou outro especificado pelo seu Mestre para detalhar a natureza do seu serviço religioso. Você foi um serviçal menor no templo, criado desde a infância para auxiliar os sacerdotes em ritos sagrados? Ou você foi um alto sacerdote que repentinamente sentiu o chamado para servir seu deus de uma maneira diferente? Talvez você foi o líder de um pequeno culto não associado a templo algum, ou mesmo uma seita secreta que servia a uma entidade demoníaca que agora você nega.",
+    "pericias": [
+      "Intuição",
+      "Religião"
+    ],
+    "ferramentas": null,
+    "idiomas": "Dois à sua escolha",
+    "equipamento": [
+      "um símbolo sagrado (um presente dado quando você entrou no templo)",
+      "um livro de preces ou uma conta de orações",
+      "5 varetas de incenso",
+      "vestimentas",
+      "um conjunto de roupas comuns",
+      "uma algibeira contendo 15 po"
+    ],
+    "caracteristica": {
+      "nome": "Abrigo dos Fiéis",
+      "descricao": "Como um acólito, você detém o respeito daqueles que compartilham de sua fé, e você pode realizar cerimônias de sua divindade. Você e seus companheiros de aventura podem até receber cura e caridade de um templo, santuário ou outro posto de sua fé, embora devam fornecer quaisquer componentes materiais necessários para as magias. Aqueles que compartilham de sua religião vão garantir a você (mas apenas você), custeando um estilo de vida modesto.\nVocê também pode possuir laços com um templo específico devotado à sua divindade ou panteão, e fixar residência nele. Pode ser o templo que você está acostumado a servir, se ainda tiver boas relações com ele, ou um templo no qual você encontrou um novo lar. Enquanto frequentar as redondezas desse templo, você pode solicitar os sacerdotes para assisti-lo, desde que essa assistência não seja de alguma forma perigosa e que você sempre esteja em uma boa relação com seu templo."
+    },
+    "secoes_extras": null,
+    "tracos_personalidade": {
+      "dado": "d8",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu idolatro um herói particular da minha fé, e constantemente me refiro a seus feitos e exemplos."
+        },
+        {
+          "id": 2,
+          "texto": "Eu consigo encontrar semelhanças mesmo entre os inimigos mais violentos, com empatia e sempre trabalhando pela paz."
+        },
+        {
+          "id": 3,
+          "texto": "Eu vejo presságios em cada evento e ação. Os deuses estão falando conosco, nós apenas temos de ouvi-los."
+        },
+        {
+          "id": 4,
+          "texto": "Nada pode abalar minha atitude otimista."
+        },
+        {
+          "id": 5,
+          "texto": "Eu cito (corretamente ou não) textos sagrados e provérbios em quase qualquer situação."
+        },
+        {
+          "id": 6,
+          "texto": "Eu sou tolerante (ou intolerante) a qualquer outra fé, e respeito (ou condeno) a adoração a outros deuses."
+        },
+        {
+          "id": 7,
+          "texto": "Eu aprecio comida requintada, bebidas e a elite entre o alto escalão de meu templo. Uma vida dura me irrita."
+        },
+        {
+          "id": 8,
+          "texto": "Eu passei tanto tempo no templo que possuo pouca prática em lidar com as pessoas mundo a fora."
+        }
+      ]
+    },
+    "ideais": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Tradição. As tradições ancestrais de adoração e sacrifício devem ser preservadas e perpetradas.",
+          "tendencia": "Leal"
+        },
+        {
+          "id": 2,
+          "texto": "Caridade. Eu sempre tento ajudar aqueles em necessidade, não importando o custo pessoal.",
+          "tendencia": "Bom"
+        },
+        {
+          "id": 3,
+          "texto": "Mudança. Nós devemos ajudar a conduzir as mudanças que os deuses estão constantemente trabalhando para o mundo.",
+          "tendencia": "Caótico"
+        },
+        {
+          "id": 4,
+          "texto": "Poder. Eu espero que um dia eu consiga chegar ao topo na hierarquia da minha religião.",
+          "tendencia": "Leal"
+        },
+        {
+          "id": 5,
+          "texto": "Fé. Eu acredito que minha divindade guia minhas ações. Eu tenho fé que, se eu trabalhar duro, coisas boas acontecerão.",
+          "tendencia": "Leal"
+        },
+        {
+          "id": 6,
+          "texto": "Aspiração. Eu busco ser digno da graça do meu deus ao corresponder minhas ações aos seus ensinamentos.",
+          "tendencia": "Qualquer"
+        }
+      ]
+    },
+    "vinculos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu morreria para recuperar uma relíquia ancestral de minha fé, perdida há muito tempo."
+        },
+        {
+          "id": 2,
+          "texto": "Eu ainda terei minha vingança contra o templo corrupto que me acusou de heresia."
+        },
+        {
+          "id": 3,
+          "texto": "Eu devo minha vida ao sacerdote que me acolheu quando meus pais morreram."
+        },
+        {
+          "id": 4,
+          "texto": "Tudo o que faço, faço pelo povo."
+        },
+        {
+          "id": 5,
+          "texto": "Eu farei qualquer coisa para proteger o templo que sirvo."
+        },
+        {
+          "id": 6,
+          "texto": "Eu busco guardar um texto sagrado que meus inimigos dizem ser herético e tentam destruí-lo."
+        }
+      ]
+    },
+    "defeitos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu julgo os outros severamente, e a mim mesmo mais ainda."
+        },
+        {
+          "id": 2,
+          "texto": "Eu deposito muita confiança naqueles que detêm o poder na hierarquia de meu templo."
+        },
+        {
+          "id": 3,
+          "texto": "Minha devoção é muitas vezes me cega perante aqueles que professam a fé do meu deus."
+        },
+        {
+          "id": 4,
+          "texto": "Meu pensamento é inflexível."
+        },
+        {
+          "id": 5,
+          "texto": "Eu suspeito de estranhos e sempre espero o pior deles."
+        },
+        {
+          "id": 6,
+          "texto": "Depois de escolher um objetivo, eu fico obcecado em cumpri-lo, até mesmo em detrimento de qualquer outra coisa em minha vida."
+        }
+      ]
+    },
+    "variantes": null
+  },
+  "artesao_de_guilda": {
+    "nome": "Artesão de Guilda",
+    "descricao": "Você é membro de uma guilda de artesãos, perito em um campo especifico e intimamente associado a outros artesãos. Você é uma parte bem estabelecida do mundo mercantil, livre, graças aos seus talentos e riqueza, das restrições de uma ordem social feudal. Você aprendeu suas perícias como aprendiz de um mestre artesão, com o patrocínio da sua guilda, até se tornar um mestre por seus próprios méritos.",
+    "pericias": [
+      "Intuição",
+      "Persuasão"
+    ],
+    "ferramentas": [
+      "Um tipo de ferramenta de artesão"
+    ],
+    "idiomas": "Uma, à sua escolha",
+    "equipamento": [
+      "um conjunto de ferramentas de artesão (à sua escolha)",
+      "uma carta de apresentação da sua guilda",
+      "um conjunto de roupas de viajante",
+      "uma algibeira com 15 po"
+    ],
+    "caracteristica": {
+      "nome": "Associados da Guilda",
+      "descricao": "Como um membro cativo e respeitado da guilda, você pode contar com certos benefícios que a sociedade garante. Seus camaradas, membros da guilda, irão provê-lo com hospedagem e comida, se necessário, e pagarão pelo seu funeral se preciso for. Em algumas cidades e vilas, um salão da guilda oferece um local central para conhecer outros membros de profissão, podendo ser um bom lugar para se conhecer patrões, aliados e empregados em potencial.\nGuildas, muitas vezes, detêm tremendos poderes políticos. Se você for acusado de um crime, sua guilda irá ampará-lo se uma boa defesa puder ser apresentada para provar sua inocência ou se o crime for justificável. Você pode, também, ter acesso a figuras políticas poderosas através da guilda, se você for um membro bem posicionado. Tais conexões devem exigir doações de dinheiro ou itens mágicos para os cofres da guilda.\nVocê deve pagar cotas de 5 po por mês a guilda. Se você não pagar, você irá contrair uma dívida para permanecer nas boas graças da guilda."
+    },
+    "secoes_extras": [
+      {
+        "nome": "Negócios da Guilda",
+        "descricao": "Guildas são encontradas, geralmente, em cidades grandes o suficiente para suportar inúmeros artesãos praticando o mesmo negócio. No entanto, sua guilda, ao invés disso, pode ser uma rede de artesãos, cada um trabalhando em uma vila diferente dentro de um reino maior. Converse com o Mestre para determinar a natureza da sua guilda. Você pode escolher seu negócio da guilda da tabela Negócios da Guilda ou rolar aleatoriamente.\nComo um membro da sua guilda, você conhece as perícias necessárias para criar itens completos a partir de matéria-prima (refletido na sua proficiência em um certo tipo de ferramenta de artesão), assim como, os princípios de comércio e boas práticas comerciais. A questão agora é se você abandona seu comércio para se aventurar ou faz um esforço extra para tentar manter aventuras e comércio juntos.",
+        "tabela": {
+          "dado": "d20",
+          "opcoes": [
+            {
+              "id": 1,
+              "texto": "Alquimistas e boticários"
+            },
+            {
+              "id": 2,
+              "texto": "Armeiros, chaveiros e ferreiros finos"
+            },
+            {
+              "id": 3,
+              "texto": "Cervejeiros, destiladores e viticultores"
+            },
+            {
+              "id": 4,
+              "texto": "Calígrafos, escribas e escrivães"
+            },
+            {
+              "id": 5,
+              "texto": "Carpinteiros, construtores de telhado e estucadores"
+            },
+            {
+              "id": 6,
+              "texto": "Cartógrafos, agrimensores e desenhistas"
+            },
+            {
+              "id": 7,
+              "texto": "Remendões e sapateiros"
+            },
+            {
+              "id": 8,
+              "texto": "Cozinheiros e padeiros"
+            },
+            {
+              "id": 9,
+              "texto": "Vidraceiros e escultores"
+            },
+            {
+              "id": 10,
+              "texto": "Joalheiros e lapidários"
+            },
+            {
+              "id": 11,
+              "texto": "Coureiros, peleiros e curtidores"
+            },
+            {
+              "id": 12,
+              "texto": "Pedreiros e marceneiros"
+            },
+            {
+              "id": 13,
+              "texto": "Pintores, iluminadores e construtores de placas"
+            },
+            {
+              "id": 14,
+              "texto": "Oleiros e telheiros"
+            },
+            {
+              "id": 15,
+              "texto": "Armadores e veleiros"
+            },
+            {
+              "id": 16,
+              "texto": "Ferreiros e forjadores"
+            },
+            {
+              "id": 17,
+              "texto": "Funileiros, latoeiros e galheteiros"
+            },
+            {
+              "id": 18,
+              "texto": "Fabricantes de carroças e fabricantes de rodas"
+            },
+            {
+              "id": 19,
+              "texto": "Tecelões e tintureiros"
+            },
+            {
+              "id": 20,
+              "texto": "Entalhadores, tanoeiros e construtores de arcos"
+            }
+          ]
+        }
+      }
+    ],
+    "tracos_personalidade": {
+      "dado": "d8",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu acredito que tudo que valha a pena fazer, vale a pena ser feito direito. Eu não posso evitar – Eu sou perfeccionista."
+        },
+        {
+          "id": 2,
+          "texto": "Eu sou um esnobe que olha de cima a baixo aqueles que não sabem apreciar artes requintadas."
+        },
+        {
+          "id": 3,
+          "texto": "Eu sempre quero aprender como as coisas funcionam e o que deixa as pessoas motivadas."
+        },
+        {
+          "id": 4,
+          "texto": "Eu sou cheio de aforismos espirituosos e tenho um proverbio para cada ocasião."
+        },
+        {
+          "id": 5,
+          "texto": "Eu sou grosso com as pessoas que não tem o mesmo comprometimento que eu com o trabalho duro e honesto."
+        },
+        {
+          "id": 6,
+          "texto": "Eu gosto de falar longamente sobre minha profissão."
+        },
+        {
+          "id": 7,
+          "texto": "Eu não gasto meu dinheiro facilmente e vou barganhar incansavelmente para conseguir o melhor acordo possível."
+        },
+        {
+          "id": 8,
+          "texto": "Eu sou bem conhecido pelo meu trabalho e quero ter certeza que todos o apreciam. Eu sempre fico surpreso quando conheço pessoas que não ouviram falar de mim."
+        }
+      ]
+    },
+    "ideais": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Comunidade. É dever de todo cidadão civilizado fortalecer os elos da comunidade e a segurança da civilização.",
+          "tendencia": "Leal"
+        },
+        {
+          "id": 2,
+          "texto": "Generosidade. Meus talentos me foram dados para que eu pudesse usá-los para beneficiar o mundo.",
+          "tendencia": "Bom"
+        },
+        {
+          "id": 3,
+          "texto": "Liberdade. Todos deveriam ser livres para perseguir seus próprios meios de vida.",
+          "tendencia": "Caótico"
+        },
+        {
+          "id": 4,
+          "texto": "Ganância. Eu só estou aqui pelo dinheiro.",
+          "tendencia": "Mau"
+        },
+        {
+          "id": 5,
+          "texto": "Povo. Eu sou cometido com o povo com quem me importo, não com ideias.",
+          "tendencia": "Neutro"
+        },
+        {
+          "id": 6,
+          "texto": "Aspiração. Eu trabalho duro para ser o melhor no meu ofício.",
+          "tendencia": "Qualquer"
+        }
+      ]
+    },
+    "vinculos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "A oficina onde aprendi meu negócio é o local mais importante do mundo pra mim."
+        },
+        {
+          "id": 2,
+          "texto": "Eu criei um trabalho incrível para alguém, mas descobri que ele não era merecedor de recebê-lo. Ainda estou à procura de alguém que seja merecedor."
+        },
+        {
+          "id": 3,
+          "texto": "Eu tenho uma grande dívida para com minha guilda por fazer de mim a pessoa que sou hoje."
+        },
+        {
+          "id": 4,
+          "texto": "Eu busco riqueza para conseguir o amor de alguém."
+        },
+        {
+          "id": 5,
+          "texto": "Um dia eu voltarei para a minha guilda e provarei que sou o maior artesão dentre eles."
+        },
+        {
+          "id": 6,
+          "texto": "Eu irei me vingar das forças malignas que destruíram meu local de negócios e arruinaram meu estilo de vida."
+        }
+      ]
+    },
+    "defeitos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu farei de tudo para pôr minha mãos em algo raro ou inestimável."
+        },
+        {
+          "id": 2,
+          "texto": "Eu rapidamente presumo que alguém está tentando me trapacear."
+        },
+        {
+          "id": 3,
+          "texto": "Ninguém nunca poderá saber que eu, certa vez, roubei dinheiro dos cofres da guilda."
+        },
+        {
+          "id": 4,
+          "texto": "Eu nunca estou satisfeito com o que tenho – eu sempre quero mais."
+        },
+        {
+          "id": 5,
+          "texto": "Eu mataria para adquirir um título de nobreza."
+        },
+        {
+          "id": 6,
+          "texto": "Eu sou terrivelmente invejoso com qualquer um que possa ofuscar meu ofício. Todo lugar que eu vou, estou cercado de rivais."
+        }
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Mercador de Guilda",
+        "descricao": "Ao invés de um artesão de guilda, você pertence a uma guilda de mercadores, mestres de caravana ou comerciantes. Você não constrói itens, mas ganhou a vida comprando e vendendo os trabalhos dos outros (ou a matéria-prima que os artesãos precisam para praticar seus ofícios). Sua guilda deve ser um grande consorcio (ou família) de mercadores com interesses por toda a região. Talvez você transporte bens de um lugar para outro, de barco, carroça ou em caravana, ou compra esses bens de comerciantes que viajam e os vende na sua própria pequena loja. De certas formas, a vida de comerciante viajante por si, tende a levar a aventuras, muito mais que a vida de artesão.\nAo invés de proficiência com ferramentas de artesão, você deveria ter proficiência com ferramentas de navegador ou um idioma adicional. E, ao invés de ferramentas de artesão, você poderia começar com uma mula ou carroça.",
+        "caracteristica_alternativa": null
+      }
+    ]
+  },
+  "artista": {
+    "nome": "Artista",
+    "descricao": "Você cresce em frente a uma audiência. Você sabe como fasciná-los, entretê-los e, até mesmo, inspirá-los. Suas poesias podem avivar o coração daqueles que te ouvem, despertando tristeza ou alegria, risadas ou ira. Sua música ergue seus espíritos ou captura suas aflições. Seus passos de dança cativam, seu humor os extasia rapidamente. Qualquer que sejam as técnicas que você use, sua arte é sua vida.",
+    "pericias": [
+      "Acrobacia",
+      "Atuação"
+    ],
+    "ferramentas": [
+      "Kit de disfarce",
+      "um tipo de instrumento musical"
+    ],
+    "idiomas": null,
+    "equipamento": [
+      "um instrumento musical (à sua escolha)",
+      "um presente de um admirador (carta de amor, mecha de cabelo ou uma bijuteria)",
+      "um traje",
+      "uma algibeira contendo 15 po"
+    ],
+    "caracteristica": {
+      "nome": "Pela Demanda Popular",
+      "descricao": "Você sempre encontra um lugar para atuar, geralmente em tavernas ou estalagens mas, possivelmente em circos, teatros ou até em cortes nobres. Em tais lugares, você recebe alojamento e comida modesta ou de patrões confortáveis, de graça (dependendo da qualidade do estabelecimento), contanto que você atue a cada noite. Além disso, sua atuação torna você um tipo de figura local. Quando estranhos reconhecerem você em uma cidade em que você já tenha atuado, eles geralmente gostaram de você."
+    },
+    "secoes_extras": [
+      {
+        "nome": "Rotinas de Artista",
+        "descricao": "Um bom artista é versátil, apimentando cada atuação com uma variedade de rotinas diferentes. Escolha de uma a três rotinas, ou role na tabela abaixo, para definir suas especialidades artísticas.",
+        "tabela": {
+          "dado": "d10",
+          "opcoes": [
+            {
+              "id": 1,
+              "texto": "Acrobata"
+            },
+            {
+              "id": 2,
+              "texto": "Ator"
+            },
+            {
+              "id": 3,
+              "texto": "Bufão"
+            },
+            {
+              "id": 4,
+              "texto": "Cantor"
+            },
+            {
+              "id": 5,
+              "texto": "Dançarino"
+            },
+            {
+              "id": 6,
+              "texto": "Engolidor de fogo"
+            },
+            {
+              "id": 7,
+              "texto": "Instrumentista"
+            },
+            {
+              "id": 8,
+              "texto": "Malabarista"
+            },
+            {
+              "id": 9,
+              "texto": "Narrador"
+            },
+            {
+              "id": 10,
+              "texto": "Poeta"
+            }
+          ]
+        }
+      }
+    ],
+    "tracos_personalidade": {
+      "dado": "d8",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu conheço uma história relevante de praticamente todas as situações."
+        },
+        {
+          "id": 2,
+          "texto": "Sempre que eu chego em um lugar novo, eu coleto os rumores locais e espalho fofocas."
+        },
+        {
+          "id": 3,
+          "texto": "Eu sou um romântico incorrigível, sempre em busca daquele \"alguém especial.\""
+        },
+        {
+          "id": 4,
+          "texto": "Ninguém fica com raiva de mim ou perto de mim por muito tempo, já que eu posso acabar com qualquer tipo de tensão."
+        },
+        {
+          "id": 5,
+          "texto": "Eu amo um bom insulto, até os direcionados a mim."
+        },
+        {
+          "id": 6,
+          "texto": "Eu fico sentido se eu não for o centro das atenções."
+        },
+        {
+          "id": 7,
+          "texto": "Eu não vou me contentar com nada menos que a perfeição."
+        },
+        {
+          "id": 8,
+          "texto": "Eu mudo de ânimo ou de pensamento tão rápido quando mudo eu mudo de nota em uma canção."
+        }
+      ]
+    },
+    "ideais": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Beleza. Quando eu atuo, eu torno o mundo um lugar melhor.",
+          "tendencia": "Bom"
+        },
+        {
+          "id": 2,
+          "texto": "Tradição. As histórias, lendas e canções do passado nunca devem ser esquecidas, pois elas nos ensinam quem nós somos.",
+          "tendencia": "Leal"
+        },
+        {
+          "id": 3,
+          "texto": "Criatividade. O mundo precisa de novas ideias e ações ousadas.",
+          "tendencia": "Caótico"
+        },
+        {
+          "id": 4,
+          "texto": "Ganância. Eu só estou aqui pelo dinheiro e pela fama.",
+          "tendencia": "Mau"
+        },
+        {
+          "id": 5,
+          "texto": "Povo. Eu gosto de ver os sorrisos nos rostos das pessoas quando eu atuo. Isso é tudo que importa.",
+          "tendencia": "Neutro"
+        },
+        {
+          "id": 6,
+          "texto": "Honestidade. A arte deve refletir a alma; ela deve vir de dentro e revelar quem realmente somos.",
+          "tendencia": "Qualquer"
+        }
+      ]
+    },
+    "vinculos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Meu instrumento é meu bem mais valioso e ele me lembra de alguém que eu amo."
+        },
+        {
+          "id": 2,
+          "texto": "Alguém roubou meu precioso instrumento e, algum dia, eu vou pegá-lo de volta."
+        },
+        {
+          "id": 3,
+          "texto": "Eu quero ser famoso, custe o que custar."
+        },
+        {
+          "id": 4,
+          "texto": "Eu idolatro um herói dos contos antigos e mensuro meus feitos baseados nessa personalidade."
+        },
+        {
+          "id": 5,
+          "texto": "Eu vou fazer tudo para provar que sou superior eu meu odiado rival."
+        },
+        {
+          "id": 6,
+          "texto": "Eu faria qualquer coisa pelos membros da minha antiga trupe."
+        }
+      ]
+    },
+    "defeitos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu farei de tudo para ganhar fama e renome."
+        },
+        {
+          "id": 2,
+          "texto": "Eu viro um idiota quando vejo um rosto bonito."
+        },
+        {
+          "id": 3,
+          "texto": "Um escândalo me impede de voltar para casa novamente. Esse tipo de problema parece me perseguir por ai."
+        },
+        {
+          "id": 4,
+          "texto": "Eu, certa vez, satirizei um nobre que ainda quer minha cabeça. Foi um erro que eu adoraria repetir."
+        },
+        {
+          "id": 5,
+          "texto": "Eu tenho problemas em esconder meus verdadeiros sentimentos. Minha língua afiada me mete em confusão."
+        },
+        {
+          "id": 6,
+          "texto": "Apesar dos meus melhores esforços, meus amigos não me consideram confiável."
+        }
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Gladiador",
+        "descricao": "Um gladiador é tanto um artista quanto qualquer menestrel ou artista circense, treinado para tornar as artes do combate em um espetáculo para a multidão poder se divertir. Esse tipo de combate chamativo é sua rotina de artista, apesar de você também dever ter alguma perícia como acrobata ou ator. Usando sua característica Pela Demanda Popular, você pode encontrar um lugar para atuar em qualquer lugar que considere o combate uma forma de entretenimento – talvez uma arena gladiatória ou um clube de luta secreto no subúrbio. Você pode trocar o instrumento musical do seu pacote de equipamentos por uma arma barata, porem incomum, como um tridente ou uma rede.",
+        "caracteristica_alternativa": null
+      }
+    ]
+  },
+  "charlatao": {
+    "nome": "Charlatão",
+    "descricao": "Você sempre teve jeito com as pessoas. Você sabe o que os deixa extasiados, você pode destrinchar os desejos em seus corações após alguns minutos de conversa e, com algumas perguntas capciosas, você pode lê-los como se eles fossem livros infantis. É um talento útil e que você está perfeitamente disposto a usar em sua vantagem.\nVocê sabe o que as pessoas querem e você as entrega ou, pelo menos, promete que irá entregar. O bom senso deveria manter as pessoas longe de coisas que parecem muito boas pra serem verdade, mas o bom senso parece desaparecer quando você está por perto. A garrafa de liquido cor de rosa irá, sem dúvida, curar essa brotoeja horrenda, essa pomada – nada mais é que um pouco de banha com uma pitada de sal de prata – pode restaurar a juventude e vigor e existe uma ponte na cidade que acabar de ficar a venda. Essas maravilhas soam improváveis, mas você as faz soar como barganhas reais.",
+    "pericias": [
+      "Enganação",
+      "Prestidigitação"
+    ],
+    "ferramentas": [
+      "Kit de disfarce",
+      "kit de falsificação"
+    ],
+    "idiomas": null,
+    "equipamento": [
+      "um conjunto de roupas finas",
+      "um kit de disfarce",
+      "ferramentas de trapaça, à sua escolha (dez garrafas tampadas preenchidas com líquidos coloridos, um conjunto de dados viciados, um baralho de cartas marcadas ou um anel de sinete de um duque imaginário)",
+      "uma algibeira contendo 15 po"
+    ],
+    "caracteristica": {
+      "nome": "Identidade Falsa",
+      "descricao": "Você criou uma segunda identidade que inclui documentos, conhecidos estabelecidos e disfarces que possibilitam que você assuma essa persona. Além disso, você pode forjar documentos, incluindo papeis oficiais e cartas pessoais, contanto que você tenha visto um exemplo desse tipo de documento ou a caligrafia de quem você está tentando copiar."
+    },
+    "secoes_extras": [
+      {
+        "nome": "Esquemas Prediletos",
+        "descricao": "Cada charlatão tem um tipo de esquema que ele prefere usar em detrimento de outros. Escolha sua tramoia predileta ou role na tabela abaixo.",
+        "tabela": {
+          "dado": "d6",
+          "opcoes": [
+            {
+              "id": 1,
+              "texto": "Eu trapaceio em jogos de azar."
+            },
+            {
+              "id": 2,
+              "texto": "Eu falsifico moedas ou forjo documentos."
+            },
+            {
+              "id": 3,
+              "texto": "Eu me infiltro na vida das pessoas para descobrir suas fraquezas e ficar com suas fortunas."
+            },
+            {
+              "id": 4,
+              "texto": "Eu troco de identidade como troco de roupa."
+            },
+            {
+              "id": 5,
+              "texto": "Eu faço furtos rápidos nas esquinas das ruas."
+            },
+            {
+              "id": 6,
+              "texto": "Eu convenço as pessoas que tranqueiras inúteis valem seu suado dinheiro."
+            }
+          ]
+        }
+      }
+    ],
+    "tracos_personalidade": {
+      "dado": "d8",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu me apaixono e desapaixono facilmente, e estou sempre em busca de alguém."
+        },
+        {
+          "id": 2,
+          "texto": "Eu tenho uma piada para cada ocasião, especialmente ocasiões em que o humor é inapropriado."
+        },
+        {
+          "id": 3,
+          "texto": "Bajulação é meu truque predileto para conseguir o que eu quero."
+        },
+        {
+          "id": 4,
+          "texto": "Eu sou um jogador nato que não consegue resistir a se arriscar por uma possível recompensa."
+        },
+        {
+          "id": 5,
+          "texto": "Eu minto sobre quase tudo, mesmo quando não existe qualquer boa razão."
+        },
+        {
+          "id": 6,
+          "texto": "Sarcasmo e insultos são minhas armas prediletas."
+        },
+        {
+          "id": 7,
+          "texto": "Eu tenho vários símbolos sagrados comigo, e invoco a divindade que seja mais útil em cada dado momento."
+        },
+        {
+          "id": 8,
+          "texto": "Eu furto qualquer coisa que eu vejo que possa ter algum valor."
+        }
+      ]
+    },
+    "ideais": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Independência. Sou um espirito livre – ninguém me diz o que fazer.",
+          "tendencia": "Caótico"
+        },
+        {
+          "id": 2,
+          "texto": "Justiça. Eu nunca roubo de pessoas que não podem perder algumas moedas.",
+          "tendencia": "Leal"
+        },
+        {
+          "id": 3,
+          "texto": "Caridade. Eu distribuo o dinheiro que adquiro com as pessoas que realmente precisam.",
+          "tendencia": "Bom"
+        },
+        {
+          "id": 4,
+          "texto": "Criatividade. Eu nunca faço a mesma trapaça duas vezes.",
+          "tendencia": "Caótico"
+        },
+        {
+          "id": 5,
+          "texto": "Amizade. Bens materiais vem e vão. Os laços de amizade duram pra sempre.",
+          "tendencia": "Bom"
+        },
+        {
+          "id": 6,
+          "texto": "Aspiração. Eu estou determinado a fazer algo por mim mesmo.",
+          "tendencia": "Qualquer"
+        }
+      ]
+    },
+    "vinculos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu extorqui a pessoa errada e devo trabalhar para que esse indivíduo nunca mais cruze meu caminho ou o das pessoas com quem me importo."
+        },
+        {
+          "id": 2,
+          "texto": "Eu devo tudo ao meu mentor – uma pessoa terrível que, provavelmente, está apodrecendo na cadeia em algum lugar."
+        },
+        {
+          "id": 3,
+          "texto": "Em algum lugar por ai, eu tenho um filho que não me conhece. Eu estou tornando o mundo melhor para ele."
+        },
+        {
+          "id": 4,
+          "texto": "Eu vim de uma família nobre e, um dia, irei reivindicar minhas terras e título daqueles que o roubaram de mim."
+        },
+        {
+          "id": 5,
+          "texto": "Uma pessoa poderosa matou alguém que eu amava. Algum dia, em breve, terei minha vingança."
+        },
+        {
+          "id": 6,
+          "texto": "Eu enganei e arruinei a vida de uma pessoa que não merecia. Eu busco reparar meus erros, mas talvez nunca seja capaz de me perdoar."
+        }
+      ]
+    },
+    "defeitos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Não resisto um rostinho bonito."
+        },
+        {
+          "id": 2,
+          "texto": "Estou sempre com dividas. Eu gasto meus lucros ilícitos com luxurias decadentes mais rápido do que os ganho..."
+        },
+        {
+          "id": 3,
+          "texto": "Estou convencido que ninguém pode me enganar da forma que eu engano os outros."
+        },
+        {
+          "id": 4,
+          "texto": "Eu sou ganancioso demais pra meu próprio bem. Eu não consigo resistir a me arriscar se tiver dinheiro envolvido."
+        },
+        {
+          "id": 5,
+          "texto": "Eu não resisto a enganar pessoas que são mais poderosas que eu."
+        },
+        {
+          "id": 6,
+          "texto": "Eu odeio admitir e vou me odiar por isso, mas, eu vou correr e salvar minha própria pele se as coisas engrossarem."
+        }
+      ]
+    },
+    "variantes": null
+  },
+  "criminoso": {
+    "nome": "Criminoso",
+    "descricao": "Você é um criminoso experiente com um histórico de contravenções. Você gastou um bom tempo entre outros criminosos e ainda mantém contato com eles e com o submundo do crime. Você está mais perto do que a maioria do submundo do assassinato, roubo e violência que prevalece no ventre da sociedade, e você sobreviveu até esse ponto desprezando a lei e os regulamentos da sociedade.",
+    "pericias": [
+      "Enganação",
+      "Furtividade"
+    ],
+    "ferramentas": [
+      "Um tipo de kit de jogo",
+      "ferramentas de ladrão"
+    ],
+    "idiomas": null,
+    "equipamento": [
+      "um pé de cabra",
+      "um conjunto de roupas escuras comuns com capuz",
+      "uma algibeira contendo 15 po"
+    ],
+    "caracteristica": {
+      "nome": "Contato Criminal",
+      "descricao": "Você possui contatos de confiança que agem como seus informantes em uma rede criminosa. Você sabe como se comunicar com eles mesmo em grandes distâncias. Você conhece em especial os mensageiros locais, mestres de caravana corruptos, e marinheiros escusos que podem transmitir seus recados."
+    },
+    "secoes_extras": [
+      {
+        "nome": "Especialidade Criminosa",
+        "descricao": "Existem vários tipos de criminosos, e dentro de uma guilda de ladrões ou outra organização criminosa, cada membro possui sua especialidade. Mesmo os criminosos que operam fora de tais organizações têm fortes preferências por certos tipos de crimes sobre os outros. Escolha um papel que você assumiu durante sua vida como criminoso, ou role na tabela abaixo.",
+        "tabela": {
+          "dado": "d8",
+          "opcoes": [
+            {
+              "id": 1,
+              "texto": "Assaltante"
+            },
+            {
+              "id": 2,
+              "texto": "Assassino de aluguel"
+            },
+            {
+              "id": 3,
+              "texto": "Batedor de carteira"
+            },
+            {
+              "id": 4,
+              "texto": "Chantagista"
+            },
+            {
+              "id": 5,
+              "texto": "Contrabandista"
+            },
+            {
+              "id": 6,
+              "texto": "Executor"
+            },
+            {
+              "id": 7,
+              "texto": "Ladrão de estrada"
+            },
+            {
+              "id": 8,
+              "texto": "Receptador"
+            }
+          ]
+        }
+      }
+    ],
+    "tracos_personalidade": {
+      "dado": "d8",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu sempre tenho um plano para quando as coisas dão errado."
+        },
+        {
+          "id": 2,
+          "texto": "Eu estou sempre calmo, não importa a situação. Eu nunca levanto minha voz ou deixo minhas emoções me controlarem."
+        },
+        {
+          "id": 3,
+          "texto": "A primeira coisa que faço ao chegar a um novo local é decorar a localização de coisas valiosas – ou onde essas coisas podem estar escondidas."
+        },
+        {
+          "id": 4,
+          "texto": "Eu prefiro fazer um novo amigo a um novo inimigo."
+        },
+        {
+          "id": 5,
+          "texto": "Eu sou incrivelmente receoso em confiar. Aqueles que parecem mais amigáveis geralmente têm mais a esconder."
+        },
+        {
+          "id": 6,
+          "texto": "Eu não presto atenção aos riscos envolvidos em uma situação, nunca me alerte sobre as probabilidades de fracasso."
+        },
+        {
+          "id": 7,
+          "texto": "A melhor maneira de me levar a fazer algo é dizendo que eu não posso fazer."
+        },
+        {
+          "id": 8,
+          "texto": "Eu explodo ao menor insulto."
+        }
+      ]
+    },
+    "ideais": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Honra. Eu não roubo de irmãos de profissão.",
+          "tendencia": "Leal"
+        },
+        {
+          "id": 2,
+          "texto": "Liberdade. Correntes foram feitas para serem partidas, assim como aqueles que as forjaram.",
+          "tendencia": "Caótico"
+        },
+        {
+          "id": 3,
+          "texto": "Caridade. Eu roubo dos ricos para dar aos que realmente precisam.",
+          "tendencia": "Bom"
+        },
+        {
+          "id": 4,
+          "texto": "Ganância. Eu farei qualquer coisa para me tornar rico.",
+          "tendencia": "Mal"
+        },
+        {
+          "id": 5,
+          "texto": "Povo. Eu sou leal aos meus amigos, não a qualquer ideal, e todos sabem que posso viajar até o Estige por aqueles que me importo.",
+          "tendencia": "Neutro"
+        },
+        {
+          "id": 6,
+          "texto": "Redenção. Há uma centelha de bondade em todo mundo.",
+          "tendencia": "Bom"
+        }
+      ]
+    },
+    "vinculos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu estou tentando quitar uma dívida que tenho com um generoso benfeitor."
+        },
+        {
+          "id": 2,
+          "texto": "Meus ganhos, honestos ou não, são para sustentar minha família."
+        },
+        {
+          "id": 3,
+          "texto": "Algo importante foi roubado de mim, e eu vou recuperá-lo."
+        },
+        {
+          "id": 4,
+          "texto": "Eu me tornarei o maior ladrão que já existiu."
+        },
+        {
+          "id": 5,
+          "texto": "Eu sou culpado por um terrível crime, espero algum dia poder me redimir."
+        },
+        {
+          "id": 6,
+          "texto": "Alguém que amo morreu por causa de um erro que cometi. Isso nunca acontecerá novamente."
+        }
+      ]
+    },
+    "defeitos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Quando vejo algo valioso, não consigo pensar em mais nada, além de roubá-lo."
+        },
+        {
+          "id": 2,
+          "texto": "Quando confrontado com uma escolha entre dinheiro e amigo, eu bem que escolho o dinheiro."
+        },
+        {
+          "id": 3,
+          "texto": "Se há um plano, eu vou esquecê-lo. Se eu não esquecê-lo, vou ignorá-lo."
+        },
+        {
+          "id": 4,
+          "texto": "Eu tenho um \"tique\" que revela se estou mentindo."
+        },
+        {
+          "id": 5,
+          "texto": "Eu viro as costas e corro quando as coisas começam a ficar ruins."
+        },
+        {
+          "id": 6,
+          "texto": "Um inocente foi preso por um crime que eu cometi. Por mim tudo bem."
+        }
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Espião",
+        "descricao": "Embora suas habilidades não sejam muito diferentes de ladrões ou contrabandistas, você as aprendeu e as praticou em um contexto bem diferente: um agente de espionagem. Você pode ser um oficial sancionado pela coroa ou talvez seja só alguém que venda os segredos que descobre pela oferta mais alta.",
+        "caracteristica_alternativa": null
+      }
+    ]
+  },
+  "eremita": {
+    "nome": "Eremita",
+    "descricao": "Você viveu em reclusão – ou em uma comunidade isolada como um monastério ou completamente sozinho – por um período importante da sua vida. No tempo em que passou longe do clamor da sociedade, você encontrou quietude, solidão e, talvez, algumas das respostas que procurava.",
+    "pericias": [
+      "Medicina",
+      "Religião"
+    ],
+    "ferramentas": [
+      "Kit de herbalismo"
+    ],
+    "idiomas": "Um à sua escolha",
+    "equipamento": [
+      "um estojo de pergaminho cheio de notas dos seus estudos e orações",
+      "um cobertor de inverno",
+      "um conjunto de roupas comuns",
+      "um kit de herbalismo",
+      "5 po"
+    ],
+    "caracteristica": {
+      "nome": "Descoberta",
+      "descricao": "A calma reclusão da seu eremitério prolongado lhe deu acesso a descobertas únicas e poderosas. A natureza exata dessas revelações depende da natureza da sua reclusão. Poderia ser uma grande verdade sobre o cosmos, os deuses, os poderosos seres de outros planos ou as forças da natureza. Poderia ser um local nunca visto por mais ninguém. Você pode ter descoberto um fato que a muito foi esquecido, ou desenterrado uma relíquia do passado que poderia reescrever a história. Poderia ser uma informação que seria prejudicial para as pessoas responsáveis pelo seu exilio, consequentemente, a razão que fez você voltar para a sociedade.\nConverse com o Mestre para determinar os detalhes da sua descoberta e o impacto na campanha."
+    },
+    "secoes_extras": [
+      {
+        "nome": "Vida de Isolamento",
+        "descricao": "Qual foi o motivo do seu isolamento e o que mudou para permitir que você desse fim a sua solidão? Você pode trabalhar com o Mestre para definir a natureza exata da sua reclusão ou você pode escolher rolar na tabela abaixo para determinar a razão por trás do seu isolamento.",
+        "tabela": {
+          "dado": "d8",
+          "opcoes": [
+            {
+              "id": 1,
+              "texto": "Eu estava em busca de esclarecimento espiritual."
+            },
+            {
+              "id": 2,
+              "texto": "Eu estava participando da vida comunal de acordo com os ditames de uma ordem religiosa."
+            },
+            {
+              "id": 3,
+              "texto": "Eu fui exilado por um crime que não cometi."
+            },
+            {
+              "id": 4,
+              "texto": "Eu me afastei da sociedade após um evento que mudou minha vida."
+            },
+            {
+              "id": 5,
+              "texto": "Eu precisava de um lugar tranquilo para trabalhar minha arte, literatura, música ou manifesto."
+            },
+            {
+              "id": 6,
+              "texto": "Eu precisava comungar com a natureza, longe da civilização."
+            },
+            {
+              "id": 7,
+              "texto": "Eu era o guardião de uma ruina ou relíquia antiga."
+            },
+            {
+              "id": 8,
+              "texto": "Eu era um peregrino em busca de uma pessoa, lugar ou relíquia de grande significância espiritual."
+            }
+          ]
+        }
+      },
+      {
+        "nome": "Outros Eremitas",
+        "descricao": "O antecedente eremita pressupõem um tipo de isolamento contemplativo que permite espaço para estudo e oração. Se você deseja jogar com um rude recluso selvagem que vive em terras ermas enquanto tenta evitar a companhia de outras pessoas, veja o antecedente forasteiro. Por outro lado, se você deseja ir por um caminho mais voltado à religião, o acolito pode ser o que você procura. Ou você poderia, até mesmo, ser um charlatão, fingindo ser uma pessoa sábia e santa, deixando tolos fervorosos sustentarem você."
+      }
+    ],
+    "tracos_personalidade": {
+      "dado": "d8",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu fiquei tanto tempo isolado que raramente falo, preferindo gestos e grunhidos ocasionais."
+        },
+        {
+          "id": 2,
+          "texto": "Eu sou absurdamente sereno, mesmo em face do desespero."
+        },
+        {
+          "id": 3,
+          "texto": "O líder da minha comunidade tem algo sábio a dizer sobre cada tópico, eu estou ansioso para partilhar dessa sabedoria."
+        },
+        {
+          "id": 4,
+          "texto": "Eu sinto uma empatia tremenda por todos que sofrem."
+        },
+        {
+          "id": 5,
+          "texto": "Eu estou alheio a etiqueta e expectativas sociais."
+        },
+        {
+          "id": 6,
+          "texto": "Eu relaciono tudo que acontece comigo a um grande plano cósmico."
+        },
+        {
+          "id": 7,
+          "texto": "Eu, muitas vezes, me perco em meus pensamentos e contemplação me tornando alheio ao meu redor."
+        },
+        {
+          "id": 8,
+          "texto": "Eu estou trabalhando em uma grande teoria filosófica e adoro partilhar minhas ideias."
+        }
+      ]
+    },
+    "ideais": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Bem Maior. Meus dons devem ser partilhados com todos, não usados em benefício próprio.",
+          "tendencia": "Bom"
+        },
+        {
+          "id": 2,
+          "texto": "Lógica. Emoções não podem obscurecer meus sentidos do que é certo e verdade, ou meu pensamento lógico.",
+          "tendencia": "Leal"
+        },
+        {
+          "id": 3,
+          "texto": "Pensamento Livre. Questionamentos e curiosidade são os pilares do progresso.",
+          "tendencia": "Caótico"
+        },
+        {
+          "id": 4,
+          "texto": "Poder. Isolamento e contemplação são caminhos para poderes místicos e mágicos.",
+          "tendencia": "Mau"
+        },
+        {
+          "id": 5,
+          "texto": "Viva e Deixe Viver. Se intrometer nos assuntos dos outros só traz problemas.",
+          "tendencia": "Neutro"
+        },
+        {
+          "id": 6,
+          "texto": "Autoconhecimento. Se você conhece a si mesmo, não a mais nada para saber.",
+          "tendencia": "Qualquer"
+        }
+      ]
+    },
+    "vinculos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Nada é mais importante que os outros membros do eremitério, ordem ou associação."
+        },
+        {
+          "id": 2,
+          "texto": "Eu entrei em reclusão para me esconder daqueles que ainda devem estar me caçando. Algum dia irei confrontá-los."
+        },
+        {
+          "id": 3,
+          "texto": "Eu ainda busco o esclarecimento que eu perseguia durante meu isolamento e continuo a me iludir."
+        },
+        {
+          "id": 4,
+          "texto": "Eu entrei em reclusão porque eu amava alguém que eu não podia ter."
+        },
+        {
+          "id": 5,
+          "texto": "Se minha descoberta vir à tona, ela poderá trazer destruição ao mundo."
+        },
+        {
+          "id": 6,
+          "texto": "Meu isolamento me deu grande discernimento sobre um grande mal que apenas eu posso destruir."
+        }
+      ]
+    },
+    "defeitos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Agora que voltei ao mundo, eu desfruto de seus prazeres um pouco demais."
+        },
+        {
+          "id": 2,
+          "texto": "Eu escondo nas sombras, pensamentos sanguinários que meu isolamento e meditação não conseguiram apagar."
+        },
+        {
+          "id": 3,
+          "texto": "Eu sou dogmático em meus pensamentos e filosofia."
+        },
+        {
+          "id": 4,
+          "texto": "Eu deixo meu desejo de vencer discussões ofuscar amizades e harmonia."
+        },
+        {
+          "id": 5,
+          "texto": "Eu me arrisco muito para descobrir um pouco de conhecimento perdido."
+        },
+        {
+          "id": 6,
+          "texto": "Eu gosto de guardar segredos e não os partilho com ninguém."
+        }
+      ]
+    },
+    "variantes": null
+  },
+  "forasteiro": {
+    "nome": "Forasteiro",
+    "descricao": "Você cresceu em uma área selvagem, longe da civilização e dos confortos da cidade e tecnologia. Você testemunhou a migração de manadas maiores que florestas, sobreviveu à climas mais extremos que qualquer citadino poderia compreender e é adepto da solidão de ser a única criatura pensante em quilômetros, em qualquer direção. O isolamento está no seu sangue, quer você seja um nômade, um explorador, um recluso, um forrageador ou mesmo um saqueador. Mesmo em lugares que você não conheça as características especificas do terreno, você vai conseguir se virar.",
+    "pericias": [
+      "Atletismo",
+      "Sobrevivência"
+    ],
+    "ferramentas": [
+      "Um tipo de instrumento musical"
+    ],
+    "idiomas": "Um à sua escolha",
+    "equipamento": [
+      "um bordão",
+      "uma armadilha de caça",
+      "um fetiche de um animal que você matou",
+      "um conjunto de roupas de viajante",
+      "uma algibeira contendo 10 po"
+    ],
+    "caracteristica": {
+      "nome": "Andarilho",
+      "descricao": "Você tem uma memória excelente para mapas e geografia, e você sempre pode recobrar o plano geral de terrenos, assentamentos ou outras características ao seu redor. Além disso, você pode encontrar comida e água fresca para você a até cinco outras pessoas a cada dia, considerando que a terra ofereça bagas, pequenas frutas, água e similares."
+    },
+    "secoes_extras": [
+      {
+        "nome": "Origem",
+        "descricao": "Você esteve em locais estranhos e viu coisas que os outros não conseguiriam entender. Considere algumas das terras distantes que você visitou e qual impacto elas causaram em você. Você pode rolar na tabela a seguir ou determinar sua ocupação durante seu período no ermo, ou escolher o que melhor se encaixa ao seu personagem.",
+        "tabela": {
+          "dado": "d10",
+          "opcoes": [
+            {
+              "id": 1,
+              "texto": "Assentado"
+            },
+            {
+              "id": 2,
+              "texto": "Armadilheiro"
+            },
+            {
+              "id": 3,
+              "texto": "Caçador de recompensa"
+            },
+            {
+              "id": 4,
+              "texto": "Exilado ou pária"
+            },
+            {
+              "id": 5,
+              "texto": "Forrageador"
+            },
+            {
+              "id": 6,
+              "texto": "Guia"
+            },
+            {
+              "id": 7,
+              "texto": "Mateiro"
+            },
+            {
+              "id": 8,
+              "texto": "Nômade tribal"
+            },
+            {
+              "id": 9,
+              "texto": "Peregrino"
+            },
+            {
+              "id": 10,
+              "texto": "Saqueador tribal"
+            }
+          ]
+        }
+      }
+    ],
+    "tracos_personalidade": {
+      "dado": "d8",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu fui guiado por uma sede de viagens que me levou a abandonas meu lar."
+        },
+        {
+          "id": 2,
+          "texto": "Eu cuido dos meus amigos como se eles fossem filhotes recém-nascidos."
+        },
+        {
+          "id": 3,
+          "texto": "Certa vez, eu corri quarenta quilômetros sem parar alertar meu clã da aproximação de uma horda orc. Eu faria de novo se fosse necessário."
+        },
+        {
+          "id": 4,
+          "texto": "Eu tenho uma lição pra cada situação, aprendida observando a natureza."
+        },
+        {
+          "id": 5,
+          "texto": "Eu não vejo lugar para o povo rico e educado. Dinheiro e modos não vão salvá-lo de um urso-coruja faminto."
+        },
+        {
+          "id": 6,
+          "texto": "Estou sempre pegando coisas, distraidamente brincando com elas e, às vezes, quebrando-as."
+        },
+        {
+          "id": 7,
+          "texto": "Eu me sinto muito mais confortável entre animais que entre pessoas."
+        },
+        {
+          "id": 8,
+          "texto": "Eu fui, de fato, criado por lobos."
+        }
+      ]
+    },
+    "ideais": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Mudança. A vida é como as estações, em constante mudança, e nós devemos mudar com ela.",
+          "tendencia": "Caótico"
+        },
+        {
+          "id": 2,
+          "texto": "Bem maior. É responsabilidade de todos trazer a maior felicidade para toda a tribo.",
+          "tendencia": "Bom"
+        },
+        {
+          "id": 3,
+          "texto": "Honra. Se eu me desonrar, eu desonrarei todo o meu clã.",
+          "tendencia": "Leal"
+        },
+        {
+          "id": 4,
+          "texto": "Força. O mais forte deve governar.",
+          "tendencia": "Mau"
+        },
+        {
+          "id": 5,
+          "texto": "Natureza. O mundo natural é mais importante que todas as construções da civilização.",
+          "tendencia": "Neutro"
+        },
+        {
+          "id": 6,
+          "texto": "Gloria. Eu devo adquirir gloria em batalha, para mim e para meu clã.",
+          "tendencia": "Qualquer"
+        }
+      ]
+    },
+    "vinculos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Minha família, clã ou tribo é a coisa mais importante na minha vida, mesmo quando eles estão longe."
+        },
+        {
+          "id": 2,
+          "texto": "Uma ofensa a natureza intocada do meu lar é uma ofensa a mim."
+        },
+        {
+          "id": 3,
+          "texto": "Eu trarei uma fúria terrível aos malfeitores que destruíram minha terra natal."
+        },
+        {
+          "id": 4,
+          "texto": "Eu sou o último da minha tribo e cabe a mim garantir que seus nomes façam parte das lendas."
+        },
+        {
+          "id": 5,
+          "texto": "Eu sofro de visões terríveis de um desastre vindouro, e farei qualquer coisa para impedi-lo."
+        },
+        {
+          "id": 6,
+          "texto": "É meu dever prover filhos para sustentar minha tribo."
+        }
+      ]
+    },
+    "defeitos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Sou muito apaixonado por cerveja, vinho e outras bebidas."
+        },
+        {
+          "id": 2,
+          "texto": "Não existe lugar para precaução em uma vida vivida ao máximo."
+        },
+        {
+          "id": 3,
+          "texto": "Eu lembro de cada insulto que sofri e nutro um ressentimento silencioso contra qualquer um que já tenha me insultado."
+        },
+        {
+          "id": 4,
+          "texto": "Eu tenho dificuldade em confiar em membros de outras raças, tribos ou sociedades."
+        },
+        {
+          "id": 5,
+          "texto": "A violência é minha resposta para quase todos os obstáculos."
+        },
+        {
+          "id": 6,
+          "texto": "Não espere que eu salve aqueles que não conseguem se virar sozinhos. É a lei da natureza que os fortes prosperem e os fracos pereçam."
+        }
+      ]
+    },
+    "variantes": null
+  },
+  "heroi_do_povo": {
+    "nome": "Herói do Povo",
+    "descricao": "Você veio de uma parcela humilde da sociedade, mas está destinado a muito mais. O povo de sua vila já o reconhece como campeão, e seu destino o conduz a batalhas contra tiranos e monstros que ameaçam o povo aonde quer que você vá.",
+    "pericias": [
+      "Adestrar Animais",
+      "Sobrevivência"
+    ],
+    "ferramentas": [
+      "Um tipo de ferramenta de artesão",
+      "veículos (terrestre)"
+    ],
+    "idiomas": null,
+    "equipamento": [
+      "um conjunto de ferramentas de artesão (à sua escolha)",
+      "uma pá",
+      "um pote de ferro",
+      "um conjunto de roupas comuns",
+      "uma algibeira contendo 10 po"
+    ],
+    "caracteristica": {
+      "nome": "Hospitalidade Rústica",
+      "descricao": "Já que você ascendeu da categoria de pessoas comuns até onde você está agora, é fácil se misturar a eles. Você pode encontrar lugar entre os camponeses para se esconder, descansar ou se recuperar, a menos que isso ofereça um risco direto a eles. Eles o esconderão da lei e de qualquer um que venha perguntando por você, desde que não tenham que arriscar suas vidas."
+    },
+    "secoes_extras": [
+      {
+        "nome": "Evento Definidor",
+        "descricao": "Você possuía uma simples profissão entre os camponeses, talvez um fazendeiro, mineiro, serviçal, pastor, lenhador ou até mesmo coveiro. Mas algo aconteceu e o colocou em um caminho diferente, marcando-o para grandes feitos. Escolha aleatoriamente o evento que definiu você como o herói do povo.",
+        "tabela": {
+          "dado": "d10",
+          "opcoes": [
+            {
+              "id": 1,
+              "texto": "Eu me opus contra agentes de um tirano."
+            },
+            {
+              "id": 2,
+              "texto": "Eu salvei pessoas durante um desastre natural."
+            },
+            {
+              "id": 3,
+              "texto": "Eu enfrentei sozinho um terrível monstro."
+            },
+            {
+              "id": 4,
+              "texto": "Eu roubei de um mercador corrupto para ajudar os pobres."
+            },
+            {
+              "id": 5,
+              "texto": "Eu liderei uma milícia na batalha contra um exército."
+            },
+            {
+              "id": 6,
+              "texto": "Eu invadi o castelo de um tirano e roubei armas para entregar ao povo."
+            },
+            {
+              "id": 7,
+              "texto": "Eu treinei os camponeses no uso de ferramentas do campo como armas para enfrentar soldados de um tirano."
+            },
+            {
+              "id": 8,
+              "texto": "Um lorde rescindiu um decreto que desfavorecia o povo após eu protestar contra ele."
+            },
+            {
+              "id": 9,
+              "texto": "Um ser celestial, feérico, ou similar, deu-me uma bênção ou revelou minha origem secreta."
+            },
+            {
+              "id": 10,
+              "texto": "Recrutado para o exército de um lorde, eu prevaleci na liderança e fui condecorado por heroísmo."
+            }
+          ]
+        }
+      }
+    ],
+    "tracos_personalidade": {
+      "dado": "d8",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu julgo as pessoas por suas ações, não por suas palavras."
+        },
+        {
+          "id": 2,
+          "texto": "Se alguém está em apuros, eu estou sempre pronto para ajudar."
+        },
+        {
+          "id": 3,
+          "texto": "Quando eu fixo minha mente em algo, eu sigo esse caminho, não importa o que fique no caminho."
+        },
+        {
+          "id": 4,
+          "texto": "Eu possuo um forte senso de justiça e sempre tento encontrar a solução mais equilibrada para as discussões."
+        },
+        {
+          "id": 5,
+          "texto": "Eu confio em minhas habilidades e farei o que for necessário para que os outros confiem também."
+        },
+        {
+          "id": 6,
+          "texto": "Pensar é para os outros, eu prefiro agir."
+        },
+        {
+          "id": 7,
+          "texto": "Eu abuso de palavras longas na tentativa de soar inteligente."
+        },
+        {
+          "id": 8,
+          "texto": "Eu me entedio fácil. Para onde devo ir para me encontrar com meu destino?"
+        }
+      ]
+    },
+    "ideais": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Respeito. As pessoas merecem ser tratadas com dignidade e respeito.",
+          "tendencia": "Bom"
+        },
+        {
+          "id": 2,
+          "texto": "Justiça. Ninguém merece tratamento diferenciado perante a lei, muito menos estar acima dela.",
+          "tendencia": "Leal"
+        },
+        {
+          "id": 3,
+          "texto": "Liberdade. Não pode haver permissão para tiranos oprimirem o povo.",
+          "tendencia": "Caótico"
+        },
+        {
+          "id": 4,
+          "texto": "Força. Se eu ficar forte, eu posso pegar tudo o que eu quiser – o que eu desejar.",
+          "tendencia": "Mal"
+        },
+        {
+          "id": 5,
+          "texto": "Sinceridade. Não há nada de bom em fingir ser algo que não sou.",
+          "tendencia": "Neutro"
+        },
+        {
+          "id": 6,
+          "texto": "Destino. Nada, nem ninguém, pode me manter longe do meu chamado.",
+          "tendencia": "Qualquer"
+        }
+      ]
+    },
+    "vinculos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu tenho família, embora não faça a mínima ideia de onde eles estão, espero encontrá-los um dia."
+        },
+        {
+          "id": 2,
+          "texto": "Eu trabalho a terra, eu amo a terra e eu vou defender a terra."
+        },
+        {
+          "id": 3,
+          "texto": "Um nobre orgulhoso me deu uma bela surra, e eu vou ter minha vingança em qualquer valentão que encontrar."
+        },
+        {
+          "id": 4,
+          "texto": "Minhas ferramentas são símbolo de minha vida passada, eu as carregarei para nunca me esquecer de minhas origens."
+        },
+        {
+          "id": 5,
+          "texto": "Eu devo proteger aqueles que não podem se defender."
+        },
+        {
+          "id": 6,
+          "texto": "Gostaria que meu amor viesse comigo para seguir meu destino."
+        }
+      ]
+    },
+    "defeitos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "O tirano que comanda minha terra não vai parar até ver meu cadáver."
+        },
+        {
+          "id": 2,
+          "texto": "Eu estou convencido sobre o significado do meu destino, e cego aos riscos e falhas."
+        },
+        {
+          "id": 3,
+          "texto": "As pessoas que me conhecem desde criança sabem de um vergonhoso segredo meu, eu não poderei voltar para casa nunca."
+        },
+        {
+          "id": 4,
+          "texto": "Eu tenho uma fraqueza pelos vícios da cidade, especialmente a bebedeira."
+        },
+        {
+          "id": 5,
+          "texto": "Secretamente, eu acredito que as coisas estariam melhores se algum tirano comandasse a região."
+        },
+        {
+          "id": 6,
+          "texto": "Eu tenho dificuldades em confiar em meus aliados."
+        }
+      ]
+    },
+    "variantes": null
+  },
+  "marinheiro": {
+    "nome": "Marinheiro",
+    "descricao": "Você navegou em um navio pelo mar por anos. Nesse período, você enfrentou poderosas tormentas, monstros das profundezas e aqueles que queriam afundar o seu ganha-pão para as profundezas insondáveis. Seu primeiro amor é a distante linha do horizonte, mas chegou a hora de você por suas mãos em algo novo.\nConverse sobre a natureza do navio que você navegou anteriormente com seu Mestre. Era um navio mercante, uma embarcação naval, um navio de exploração ou um navio pirata? O quão famoso (ou infame) ele é? Ele era muito viajado? Ele continua navegando, ou está desaparecido e, provavelmente, perdido com seus tripulantes?\nQuais eram seus deveres a bordo – contramestre, capitão, navegador, cozinheiro ou outra posição? Quem eram o capitão e primeiro marinheiro? Você deixou o navio de bem com seus companheiros ou fugiu?",
+    "pericias": [
+      "Atletismo",
+      "Percepção"
+    ],
+    "ferramentas": [
+      "Ferramentas de navegador",
+      "veículo (aquático)"
+    ],
+    "idiomas": null,
+    "equipamento": [
+      "uma malagueta (clava)",
+      "15 metros de corda de seda",
+      "um amuleto da sorte como um pé de coelho ou uma pequena pedra com um furo no centro (ou você pode rolar uma bugiganga da tabela Bugigangas no capítulo 5)",
+      "um conjunto de trajes comuns",
+      "uma algibeira contendo 10 po"
+    ],
+    "caracteristica": {
+      "nome": "Passagem de Navio",
+      "descricao": "Quando você precisar, você pode conseguir passagem de graça em um navio para você e seus companheiros de aventura. Você precisa viajar no navio em que você trabalhou ou em outro navio com o qual você teve boas relações (talvez um comandado por um ex-companheiro de tripulação). Por ser um favor, você não pode solicitar uma programação ou rota que atenda à todas as suas necessidades. Seu Mestre determina quanto tempo levará pra chegar aonde você quer ir. Em troca da passagem grátis, espera-se que você e seus companheiros ajudem a tripulação durante a viagem."
+    },
+    "secoes_extras": null,
+    "tracos_personalidade": {
+      "dado": "d8",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Meus amigos sabem que podem contar comigo pro que der e vier."
+        },
+        {
+          "id": 2,
+          "texto": "Eu trabalho duro para que possa me divertir muito quando o trabalho estiver pronto."
+        },
+        {
+          "id": 3,
+          "texto": "Eu gosto de navegar para novos portos e fazer novas amizades acompanhado de uma jarra de cerveja."
+        },
+        {
+          "id": 4,
+          "texto": "Eu modifico alguns fatos para o bem de uma boa história."
+        },
+        {
+          "id": 5,
+          "texto": "Pra mim, uma briga de taverna é uma ótima forma de conhecer uma nova cidade."
+        },
+        {
+          "id": 6,
+          "texto": "Eu nunca deixo passar uma aposta amigável."
+        },
+        {
+          "id": 7,
+          "texto": "Meu vocabulário é tão sujo quanto o covil de um otyugh."
+        },
+        {
+          "id": 8,
+          "texto": "Eu gosto de trabalhos bem feitos, especialmente se eu puder convencer alguém a fazê-los."
+        }
+      ]
+    },
+    "ideais": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Respeito. A coisa que mantem um navio unido é o respeito mútuo entre o capitão e a tripulação.",
+          "tendencia": "Bem"
+        },
+        {
+          "id": 2,
+          "texto": "Justiça. Todos nós fazemos o trabalho, portanto, todos partilhamos os espólios.",
+          "tendencia": "Leal"
+        },
+        {
+          "id": 3,
+          "texto": "Liberdade. O mar é liberdade – a liberdade de ir aonde quiser.",
+          "tendencia": "Caótico"
+        },
+        {
+          "id": 4,
+          "texto": "Domínio. Eu sou um predador e os outros navios no mar são minhas presas.",
+          "tendencia": "Mau"
+        },
+        {
+          "id": 5,
+          "texto": "Povo. Eu sou apegado aos meus companheiros de tripulação, não a ideais.",
+          "tendencia": "Neutro"
+        },
+        {
+          "id": 6,
+          "texto": "Aspiração. Algum dia eu serei dono do meu próprio navio e traçarei meu próprio destino.",
+          "tendencia": "Qualquer"
+        }
+      ]
+    },
+    "vinculos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu sou leal ao meu capitão, primeiramente, o resto vem em segundo."
+        },
+        {
+          "id": 2,
+          "texto": "O navio é o mais importante – tripulantes e capitães vem e vão."
+        },
+        {
+          "id": 3,
+          "texto": "Eu sempre me lembrarei do meu primeiro navio."
+        },
+        {
+          "id": 4,
+          "texto": "Em uma cidade portuária, eu tenho uma amante que quase me roubou do mar."
+        },
+        {
+          "id": 5,
+          "texto": "Eu fui enganado na divisão dos espólios e eu quero o que me é devido."
+        },
+        {
+          "id": 6,
+          "texto": "Cruéis piratas mataram meu capitão e companheiros de tripulação, saquearam nosso navio e me deixaram para morrer. A vingança será minha."
+        }
+      ]
+    },
+    "defeitos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu sigo ordens, mesmo que eu ache que estão erradas."
+        },
+        {
+          "id": 2,
+          "texto": "Eu direi qualquer coisa para evitar trabalho extra."
+        },
+        {
+          "id": 3,
+          "texto": "Certa vez, alguém duvidou da minha coragem, eu nunca recuo, não importa o quão perigosa seja a situação."
+        },
+        {
+          "id": 4,
+          "texto": "Quando começo a beber, é difícil pra mim parar."
+        },
+        {
+          "id": 5,
+          "texto": "Eu não resisto a uma sacolinha de moedas dando sopa ou outras bugigangas que encontro."
+        },
+        {
+          "id": 6,
+          "texto": "Meu orgulho provavelmente levará a minha destruição."
+        }
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Pirata",
+        "descricao": "Você passou sua juventude sobre o domínio de um pirata infame, um degolador cruel que te ensinou a sobreviver em um mundo de tubarões e selvageria. Você participou de saques em alto-mar e enviou mais de uma alma merecedora para uma sepultura salgada. Medo e derramamento de sangue não são estranhos para você, e você já adquiriu uma reputação um tanto desagradável em várias cidades portuárias.\nSe você decidir que sua carreira como marinheiro envolve pirataria, você pode escolher a característica Má Reputação ao invés da característica Passagens de Navio.",
+        "caracteristica_alternativa": {
+          "nome": "Má Reputação",
+          "descricao": "Não importa aonde você vá, as pessoas tem medo de você devido a sua reputação. Quando você está em locais civilizados, você pode cometer pequenos delitos, como se negar a pagar por comida em uma taverna ou por a baixo portas de lojas locais, já que a maioria das pessoas não vão denunciar suas atividades às autoridades."
+        }
+      }
+    ]
+  },
+  "nobre": {
+    "nome": "Nobre",
+    "descricao": "Você entende de riqueza, poder e privilégios. Você carrega um título de nobreza, sua família possui terras, coleta impostos e exerce uma influência política significativa. Você pode ser um aristocrata mimado pouco familiarizado com o trabalho ou com o desconforto, um ex-comerciante elevado à nobreza ou um malandro deserdado com um sentido desproporcional de direitos. Ou pode ser um dono de terra honesto e trabalhador que se preocupa com as pessoas que vivem e trabalham em sua terra, sutilmente ciente da sua responsabilidade para com eles.\nConverse com seu Mestre para chegar a um título adequado e determinar a quantidade de autoridade esse título carrega. Um título de nobreza não fica com você – é conectado a uma família inteira, e qualquer título que você possuir passará para seus filhos. Você não precisa determinar seu título de nobreza sozinho, você também deve conversar com seu Mestre para descrever sua família e a influência dela sobre você.\nSua família é antiga e estabelecida ou só recentemente você foi agraciado com seu título? Qual a influência que sua família exerce e sobre qual área? Que tipo de reputação sua família tem entre os outros aristocratas da região? Como as pessoas comuns consideram sua família? Qual é sua posição na família? Um herdeiro ou chefe da família? Você já herdou o título? Como você se sente sobre essa responsabilidade? Você está tão abaixo da linha de herança que ninguém se importa com o que você faz, contanto que não envergonhe a família? Como é que o chefe da família se sente sobre a sua carreira de aventuras? Você está de bem com a família ou anda afastado dela?\nSua família tem um brasão de armas? Uma insígnia que você pode usar em um anel de sinete? Cores específicas que você usa o tempo todo? Um animal que você considera como um símbolo de sua linhagem ou um membro espiritual da família?\nEsses detalhes ajudam a estabelecer sua família e seu título como características do mundo de campanha.",
+    "pericias": [
+      "História",
+      "Persuasão"
+    ],
+    "ferramentas": [
+      "Um tipo de kit de jogos"
+    ],
+    "idiomas": "Um à sua escolha",
+    "equipamento": [
+      "um conjunto de trajes finos",
+      "um anel de sinete",
+      "um pergaminho de linhagem",
+      "uma algibeira contendo 25 po"
+    ],
+    "caracteristica": {
+      "nome": "Posição Privilegiada",
+      "descricao": "Graças a sua origem nobre, as pessoas tendem a pensar o melhor de você. Você é bem-vindo na alta sociedade e as pessoas assumem que você tem o direito de estar onde está. As pessoas comuns fazem todos os esforços para acomodá-lo e evitar seu desprazer, e outros nobres o tratam como um membro da mesma classe social. Você pode conseguir uma audiência com um nobre local se precisar."
+    },
+    "secoes_extras": null,
+    "tracos_personalidade": {
+      "dado": "d8",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Minha bajulação eloquente faz com que todos com quem eu converse se sintam a pessoa mais maravilhosa e importante do mundo."
+        },
+        {
+          "id": 2,
+          "texto": "As pessoas comuns me amam por minha bondade e generosidade."
+        },
+        {
+          "id": 3,
+          "texto": "Ninguém pode duvidar, olhando para o meu porte real, que estou acima das massas plebeias."
+        },
+        {
+          "id": 4,
+          "texto": "Eu tenho grande cuidado de sempre estar no meu melhor e seguir as últimas modas."
+        },
+        {
+          "id": 5,
+          "texto": "Eu não gosto de sujar minhas mãos, e eu não vou ser pego em acomodações inadequadas."
+        },
+        {
+          "id": 6,
+          "texto": "Apesar da minha origem nobre, eu não estou acima dos outros. O sangue é um só."
+        },
+        {
+          "id": 7,
+          "texto": "Meu apoio, uma vez perdido, não volta."
+        },
+        {
+          "id": 8,
+          "texto": "Se você me ferir, eu irei esmagá-lo, arruinar seu nome, e salgar seus campos."
+        }
+      ]
+    },
+    "ideais": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Respeito. O respeito a mim é devido por causa da minha posição, mas todas as pessoas, independentemente da posição merecem ser tratados com dignidade.",
+          "tendencia": "Bom"
+        },
+        {
+          "id": 2,
+          "texto": "Responsabilidade. É o meu dever respeitar a autoridade daqueles acima de mim, assim como aqueles abaixo de mim devem me respeitar.",
+          "tendencia": "Leal"
+        },
+        {
+          "id": 3,
+          "texto": "Independência. Devo provar que posso me cuidar sem os mimos da minha família.",
+          "tendencia": "Caótico"
+        },
+        {
+          "id": 4,
+          "texto": "Poder. Se eu puder alcançar mais poder, ninguém vai me dizer o que fazer.",
+          "tendencia": "Mau"
+        },
+        {
+          "id": 5,
+          "texto": "Família. O sangue corre mais grosso que a água.",
+          "tendencia": "Qualquer"
+        },
+        {
+          "id": 6,
+          "texto": "Obrigação Nobre. É o meu dever proteger e cuidar das pessoas abaixo de mim.",
+          "tendencia": "Bom"
+        }
+      ]
+    },
+    "vinculos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu vou encarar qualquer desafio para ganhar a aprovação da minha família."
+        },
+        {
+          "id": 2,
+          "texto": "A aliança da minha casa com outra família nobre deve ser mantida a todo custo."
+        },
+        {
+          "id": 3,
+          "texto": "Nada é mais importante do que os outros membros da minha família."
+        },
+        {
+          "id": 4,
+          "texto": "Eu sou apaixonado pela herdeira de uma família que a minha família despreza."
+        },
+        {
+          "id": 5,
+          "texto": "Minha lealdade ao meu soberano é inabalável."
+        },
+        {
+          "id": 6,
+          "texto": "As pessoas comuns devem me ver como um herói do povo."
+        }
+      ]
+    },
+    "defeitos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu secretamente acredito que todos estão abaixo de mim."
+        },
+        {
+          "id": 2,
+          "texto": "Eu escondo um segredo verdadeiramente escandaloso que poderia arruinar minha família para sempre."
+        },
+        {
+          "id": 3,
+          "texto": "Muitas vezes eu ouço insultos e ameaças veladas em cada palavra dirigida a mim, e me irrito muito rápido."
+        },
+        {
+          "id": 4,
+          "texto": "Eu tenho um desejo insaciável por prazeres carnais."
+        },
+        {
+          "id": 5,
+          "texto": "Na verdade, o mundo gira ao meu redor."
+        },
+        {
+          "id": 6,
+          "texto": "Pelas minhas palavras e ações, muitas vezes, envergonho minha família."
+        }
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Cavaleiro",
+        "descricao": "A fidalguia, está entre os títulos de nobreza mais baixos na maioria das sociedades, mas ele pode ser o caminho para posições maiores. Se você deseja ser um cavaleiro, escolha a característica Retentores ao invés da característica Posição Privilegiada. Um dos seus plebeus retentores é substituído por um nobre que serve como seu escudeiro, ajudando você em troca de treinamento no próprio caminho dele para a cavalaria. Seus dois retentores restantes podem ser um cavalariço, para cuidar do seu cavalo, e um servo que poli sua armadura (e até mesmo ajuda você a vesti-la).\nComo um emblema de cavalaria e os ideias de amor cortês, você deveria incluir entre seus equipamentos um estandarte ou outro símbolo de um nobre lorde ou lady a quem você deu seu coração – em uma espécie de voto de castidade. (Essa pessoa pode ser seu vínculo.)",
+        "caracteristica_alternativa": {
+          "nome": "Retentores",
+          "descricao": "Você tem o serviço de três retentores leais a sua família. Esses retentores podem ser atendentes ou mensageiros, e um pode ser um mordomo. Seus retentores são camponeses que podem realizar tarefas comuns para você, mas eles não irão lutar por você, não irão segui-lo para área obviamente perigosas (como masmorras) e irão embora se forem frequentemente expostos ao perigo ou abuso."
+        }
+      }
+    ]
+  },
+  "orfao": {
+    "nome": "Órfão",
+    "descricao": "Você cresceu nas ruas, sozinho, órfão e pobre. Você não tinha ninguém para cuidar de você ou te alimentar, então, aprendeu a se virar sozinho. Você lutou ferozmente por comida e se manteve constantemente atendo a outras almas desesperadas que pudessem te roubar. Você dormiu em telhados e becos, exposto aos elementos e suportou doenças sem ajuda da medicina ou um lugar para se recuperar. Você sobreviveu a despeito de tudo e, conseguiu isso através de astucia, força, agilidade ou uma combinação de cada.\nVocê começa sua carreira de aventureiro com dinheiro o suficiente para viver modestamente, mas em segurança, por pelo menos dez dias. Como você conseguiu esse dinheiro? O que aconteceu para que você conseguisse se libertar das circunstancias desesperadoras e embarcasse em uma vida melhor?",
+    "pericias": [
+      "Furtividade",
+      "Prestidigitação"
+    ],
+    "ferramentas": [
+      "Kit de disfarce",
+      "ferramentas de ladrão"
+    ],
+    "idiomas": null,
+    "equipamento": [
+      "uma faca pequena",
+      "um mapa da cidade em que você cresceu",
+      "um rato de estimação",
+      "um pequeno objeto para lembrar dos seus pais",
+      "um conjunto de roupas comuns",
+      "uma algibeira contendo 10 po"
+    ],
+    "caracteristica": {
+      "nome": "Segredos da Cidade",
+      "descricao": "Você conhece os padrões secretos e o fluxo das cidades e pode encontrar passagens através da expansão urbana que os outros deixariam passar. Quando você não estiver em combate, você (e os companheiros que você guiar) podem viajar entre dois locais quaisquer na cidade com o dobro da velocidade normalmente permitida."
+    },
+    "secoes_extras": null,
+    "tracos_personalidade": {
+      "dado": "d8",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu escondo pedaços de comida e bugigangas em meus bolsos."
+        },
+        {
+          "id": 2,
+          "texto": "Eu pergunto um monte e coisas."
+        },
+        {
+          "id": 3,
+          "texto": "Eu gosto de me espremer em locais pequenos onde ninguém possa me alcançar."
+        },
+        {
+          "id": 4,
+          "texto": "Eu durmo encostado em um muro ou árvore, abraçado com todas as minhas posses."
+        },
+        {
+          "id": 5,
+          "texto": "Eu como feito um porco e tenho maus modos."
+        },
+        {
+          "id": 6,
+          "texto": "Eu acho que todos que são gentis comigo tem segundas intenções."
+        },
+        {
+          "id": 7,
+          "texto": "Eu não gosto de tomar banho."
+        },
+        {
+          "id": 8,
+          "texto": "Eu digo na cara o que as outras pessoas insinuam ou escondem."
+        }
+      ]
+    },
+    "ideais": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Respeito. Todas as pessoas, ricas ou pobres, merecem respeito.",
+          "tendencia": "Bom"
+        },
+        {
+          "id": 2,
+          "texto": "Comunidade. Nós temos que tomar conta uns dos outros, porque ninguém mais o fará.",
+          "tendencia": "Leal"
+        },
+        {
+          "id": 3,
+          "texto": "Mudança. Os baixos se erguerão e os altos irão tombar. A mudança é a natureza das coisas.",
+          "tendencia": "Caótico"
+        },
+        {
+          "id": 4,
+          "texto": "Retribuição. Os ricos precisam ver como a vida e morte é nas sarjetas.",
+          "tendencia": "Mau"
+        },
+        {
+          "id": 5,
+          "texto": "Povo. Eu ajudo as pessoas que me ajudam – é isso que nos mantem vivos.",
+          "tendencia": "Neutro"
+        },
+        {
+          "id": 6,
+          "texto": "Aspiração. Eu vou provar que sou merecedor de uma vida melhor.",
+          "tendencia": "Qualquer"
+        }
+      ]
+    },
+    "vinculos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Minha cidade ou vila é meu lar, e eu vou lutar para defendê-lo."
+        },
+        {
+          "id": 2,
+          "texto": "Eu patrocino um orfanato para que outros não passem pelo que fui forçado a passar."
+        },
+        {
+          "id": 3,
+          "texto": "Eu devo minha sobrevivência a outros órfão que me ensinou a vida nas ruas."
+        },
+        {
+          "id": 4,
+          "texto": "Eu tenho uma dívida que nunca poderei pagar com uma pessoa que teve pena de mim."
+        },
+        {
+          "id": 5,
+          "texto": "Eu sai da minha vida de pobreza roubando uma pessoa importante, eu sou procurado por isso."
+        },
+        {
+          "id": 6,
+          "texto": "Ninguém deveria ter suportar as dificuldades pelas quais passei."
+        }
+      ]
+    },
+    "defeitos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Se eu estiver em desvantagem, eu vou fugir de uma briga."
+        },
+        {
+          "id": 2,
+          "texto": "Ouro parece ser muito dinheiro pra mim, e eu faria praticamente qualquer coisa por mais dele."
+        },
+        {
+          "id": 3,
+          "texto": "Eu nunca vou confiar em ninguém plenamente, além de mim mesmo."
+        },
+        {
+          "id": 4,
+          "texto": "Eu prefiro matar alguém enquanto dorme que uma luta justa."
+        },
+        {
+          "id": 5,
+          "texto": "Não é roubo se eu preciso mais que outra pessoa."
+        },
+        {
+          "id": 6,
+          "texto": "As pessoas que não podem se virar sozinhas, tem o que merecem."
+        }
+      ]
+    },
+    "variantes": null
+  },
+  "sabio": {
+    "nome": "Sábio",
+    "descricao": "Você ficou anos aprendendo sobre o conhecimento do multiverso. Você decorou manuscritos, estudou pergaminhos e escutou os grandes especialistas nos temas que o interessam. Seus esforços fizeram de você um mestre no seu campo de estudo.",
+    "pericias": [
+      "Arcanismo",
+      "História"
+    ],
+    "ferramentas": null,
+    "idiomas": "Dois à sua escolha",
+    "equipamento": [
+      "um vidro de tinta escura",
+      "uma pena",
+      "uma faca pequena",
+      "uma carta de um falecido colega perguntando a você algo que você nunca terá a chance de responder",
+      "um conjunto de roupas comuns",
+      "uma algibeira contendo 10 po"
+    ],
+    "caracteristica": {
+      "nome": "Pesquisador",
+      "descricao": "Quando tentar obter ou recuperar um fragmento de conhecimento que você não saiba, você descobre aonde e com quem pode obter essa informação. Normalmente ela será adquirida em bibliotecas, arquivos de escribas, universidade ou outros sábios e pessoas aptas. Seu Mestre pode decidir que o conhecimento que busca está escondido em algum lugar quase inacessível, ou é simplesmente impossível de se obter. Desvendar os segredos mais profundos do multiverso pode requerer uma campanha inteira."
+    },
+    "secoes_extras": [
+      {
+        "nome": "Especialidade",
+        "descricao": "Para determinar a natureza de seus estudos, role um d8 ou escolha na tabela abaixo.",
+        "tabela": {
+          "dado": "d8",
+          "opcoes": [
+            {
+              "id": 1,
+              "texto": "Acadêmico desacreditado"
+            },
+            {
+              "id": 2,
+              "texto": "Alquimista"
+            },
+            {
+              "id": 3,
+              "texto": "Aprendiz de mago"
+            },
+            {
+              "id": 4,
+              "texto": "Astrônomo"
+            },
+            {
+              "id": 5,
+              "texto": "Bibliotecário"
+            },
+            {
+              "id": 6,
+              "texto": "Escriba"
+            },
+            {
+              "id": 7,
+              "texto": "Pesquisador"
+            },
+            {
+              "id": 8,
+              "texto": "Professor"
+            }
+          ]
+        }
+      }
+    ],
+    "tracos_personalidade": {
+      "dado": "d8",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu uso palavras polissilábicas para endossar minha impressão de grande erudição."
+        },
+        {
+          "id": 2,
+          "texto": "Eu já li todos os livros das grandes bibliotecas – ou gosto de me vangloriar e dizer que li."
+        },
+        {
+          "id": 3,
+          "texto": "Eu costumo ajudar os outros que não são tão inteligentes quanto eu, e pacientemente explico tudo quantas vezes forem necessárias."
+        },
+        {
+          "id": 4,
+          "texto": "Nada para mim é melhor que um bom mistério."
+        },
+        {
+          "id": 5,
+          "texto": "Eu voluntariamente escuto cada lado, e seus argumentos, antes de tomar uma decisão final."
+        },
+        {
+          "id": 6,
+          "texto": "Eu...falo...lentamente...ao...conversar...com idiotas...que tentam...se comparar...comigo."
+        },
+        {
+          "id": 7,
+          "texto": "E sou horrível e estranho em situações sociais."
+        },
+        {
+          "id": 8,
+          "texto": "Estou convencido de que todos tentam roubar os meus segredos de mim."
+        }
+      ]
+    },
+    "ideais": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Conhecimento. O caminho para o poder e o auto aperfeiçoamento é através do conhecimento.",
+          "tendencia": "Neutro"
+        },
+        {
+          "id": 2,
+          "texto": "Beleza. O que é belo nos mostra o que está além disso perto do que é verdadeiro.",
+          "tendencia": "Bom"
+        },
+        {
+          "id": 3,
+          "texto": "Logica. Emoções não devem nublar seu pensamento lógico.",
+          "tendencia": "Leal"
+        },
+        {
+          "id": 4,
+          "texto": "Sem Limites. Nada pode apaziguar a possibilidade infinita de toda a existência.",
+          "tendencia": "Caótico"
+        },
+        {
+          "id": 5,
+          "texto": "Poder. Conhecimento é o caminho para o poder e a dominação.",
+          "tendencia": "Mau"
+        },
+        {
+          "id": 6,
+          "texto": "Auto Aperfeiçoamento. O objetivo de uma vida de estudos é a melhoria de si mesmo.",
+          "tendencia": "Qualquer"
+        }
+      ]
+    },
+    "vinculos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "É meu dever proteger meus estudantes."
+        },
+        {
+          "id": 2,
+          "texto": "Eu guardo um texto ancestral que contém terríveis segredos que não podem cair em mãos erradas."
+        },
+        {
+          "id": 3,
+          "texto": "Eu trabalho para preservar uma biblioteca, universidade, arquivo de escribas ou monastério."
+        },
+        {
+          "id": 4,
+          "texto": "O trabalho a da minha vida é uma série de tomos relatando um campo de conhecimento específico."
+        },
+        {
+          "id": 5,
+          "texto": "Eu venho procurando a minha vida inteira pela resposta de certa questão."
+        },
+        {
+          "id": 6,
+          "texto": "Eu vendi minha alma por conhecimento. Espero realizar grandes feitos para ganhá-la de volta."
+        }
+      ]
+    },
+    "defeitos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu me distraio facilmente com a promessa de informação."
+        },
+        {
+          "id": 2,
+          "texto": "Muitas pessoas gritam e correm quando veem um corruptor. Eu paro e tomo notas de sua anatomia."
+        },
+        {
+          "id": 3,
+          "texto": "Desvendar um mistério ancestral pode muito bem valer o preço e uma civilização."
+        },
+        {
+          "id": 4,
+          "texto": "E prefiro soluções óbvias a complicadas."
+        },
+        {
+          "id": 5,
+          "texto": "Eu falo sem antes pensar em minhas palavras, invariavelmente insultando outros."
+        },
+        {
+          "id": 6,
+          "texto": "Eu não consigo guardar um segredo para salvar minha vida. Ou a vida de qualquer outra pessoa."
+        }
+      ]
+    },
+    "variantes": null
+  },
+  "soldado": {
+    "nome": "Soldado",
+    "descricao": "A guerra esteve na sua vida desde que você se recorda. Você foi treinado desde jovem, estudou o uso das armas e armaduras, aprendeu técnicas básicas de sobrevivência, incluindo como permanecer vivo no campo de batalha. Você pode ter feito parte de uma armada nacional, ou uma companhia de mercenários, talvez até mesmo uma milícia local, que cresceu proeminentemente durante uma guerra recente.\nQuando você escolher esse antecedente, converse com seu Mestre para determinar de qual organização militar você fez parte, quão longe você progrediu na hierarquia e que tipos de experiência você teve na sua carreira militar? Foi um exército de guarda, uma patrulha de cidade ou a milícia de uma pequena vila? Ou talvez você tenha participado da defesa pessoal de um nobre, ou mercador, ou de um cartel de mercenários.",
+    "pericias": [
+      "Atletismo",
+      "Intimidação"
+    ],
+    "ferramentas": [
+      "Um tipo de kit de jogo",
+      "veículo (terrestre)"
+    ],
+    "idiomas": null,
+    "equipamento": [
+      "uma insígnia de patente",
+      "um fetiche obtido de um inimigo caído (uma adaga, lâmina partida ou tira de estandarte)",
+      "um conjunto de dados de osso ou baralho",
+      "um conjunto de roupas comuns",
+      "uma algibeira contendo 10 po"
+    ],
+    "caracteristica": {
+      "nome": "Patente Militar",
+      "descricao": "Você possui uma patente militar da sua época como soldado. Soldados leais à sua antiga organização reconhecem sua autoridade e influência, e o prestam deferência se forem de uma patente mais baixa. Você pode invocar sua patente para exercer influência sobre soldados, e requisitar equipamentos simples ou cavalos para uso temporário. Você também pode ganhar acesso a acampamentos militares aliados, e fortalezas onde usa patente é reconhecida."
+    },
+    "secoes_extras": [
+      {
+        "nome": "Especialidade",
+        "descricao": "Durante sua experiência como soldado, você desempenhou um papel específico em uma unidade ou exército. Jogue o d8 ou escolha entre as opções na tabela abaixo.",
+        "tabela": {
+          "dado": "d8",
+          "opcoes": [
+            {
+              "id": 1,
+              "texto": "Batedor"
+            },
+            {
+              "id": 2,
+              "texto": "Cavaleiro"
+            },
+            {
+              "id": 3,
+              "texto": "Contramestre"
+            },
+            {
+              "id": 4,
+              "texto": "Equipe de apoio (cozinheiro, ferreiro)"
+            },
+            {
+              "id": 5,
+              "texto": "Infantaria"
+            },
+            {
+              "id": 6,
+              "texto": "Médico"
+            },
+            {
+              "id": 7,
+              "texto": "Oficial"
+            },
+            {
+              "id": 8,
+              "texto": "Porta-estandarte"
+            }
+          ]
+        }
+      }
+    ],
+    "tracos_personalidade": {
+      "dado": "d8",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu sou sempre polido e respeitoso."
+        },
+        {
+          "id": 2,
+          "texto": "Eu sou assombrado pelas memórias da guerra. Não consigo tirar aquelas imagens da minha cabeça."
+        },
+        {
+          "id": 3,
+          "texto": "Eu perdi muitos amigos, e sou muito devagar para fazer novos."
+        },
+        {
+          "id": 4,
+          "texto": "Eu tenho muitas histórias de inspiração e cautela da época de minha experiência militar que são relevantes em todas as situações de combate."
+        },
+        {
+          "id": 5,
+          "texto": "Eu não consigo encarar um cão infernal sem vacilar."
+        },
+        {
+          "id": 6,
+          "texto": "Eu gosto de ser forte e de quebrar coisas."
+        },
+        {
+          "id": 7,
+          "texto": "Eu tenho um senso de humor grosseiro."
+        },
+        {
+          "id": 8,
+          "texto": "Eu enfrento os problemas de frente. Uma solução direta é o melhor caminho para o sucesso."
+        }
+      ]
+    },
+    "ideais": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Bem Maior. Nosso destino é dar nossas vidas em defesa de terceiros.",
+          "tendencia": "Bom"
+        },
+        {
+          "id": 2,
+          "texto": "Responsabilidade. Eu faço o que tenho que fazer e obedeço apenas a autoridade.",
+          "tendencia": "Leal"
+        },
+        {
+          "id": 3,
+          "texto": "Independência. Quando pessoas seguem ordens cegas elas apoiam um tipo de tirania.",
+          "tendencia": "Caótico"
+        },
+        {
+          "id": 4,
+          "texto": "Força. A vida é como uma guerra, o mais forte vence.",
+          "tendencia": "Mau"
+        },
+        {
+          "id": 5,
+          "texto": "Viva e Deixa Viver. Ideais não valem a pena se você matar, ou for à guerra por eles.",
+          "tendencia": "Neutro"
+        },
+        {
+          "id": 6,
+          "texto": "Aspiração. Minha cidade, nação ou meu povo, são tudo o que importa para mim.",
+          "tendencia": "Qualquer"
+        }
+      ]
+    },
+    "vinculos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "Eu ainda daria a minha vida pelas pessoas com quem servi."
+        },
+        {
+          "id": 2,
+          "texto": "Alguém salvou minha vida no campo de batalha. Desde aquele dia eu nunca deixo nenhum amigo para trás."
+        },
+        {
+          "id": 3,
+          "texto": "Minha honra é minha vida."
+        },
+        {
+          "id": 4,
+          "texto": "Eu nunca esquecerei a destruidora derrota que minha companhia sofreu ou os inimigos que a causaram."
+        },
+        {
+          "id": 5,
+          "texto": "Aqueles que lutam ao meu lado são aqueles por quem vale a pena morrer."
+        },
+        {
+          "id": 6,
+          "texto": "Eu luto por aqueles que não podem lutar por si mesmos."
+        }
+      ]
+    },
+    "defeitos": {
+      "dado": "d6",
+      "opcoes": [
+        {
+          "id": 1,
+          "texto": "O inimigo monstruoso que enfrentei em uma batalha ainda me deixa tremendo de medo."
+        },
+        {
+          "id": 2,
+          "texto": "Eu tenho pouco respeito por aqueles que não se provam bons combatentes."
+        },
+        {
+          "id": 3,
+          "texto": "Eu cometi um terrível erro em batalha, o que custou muitas vidas – eu farei de tudo para manter esse erro em segredo."
+        },
+        {
+          "id": 4,
+          "texto": "Meu ódio por meus inimigos é cego e irracional."
+        },
+        {
+          "id": 5,
+          "texto": "Eu obedeço a lei, mesmo se a lei trouxer a angústia."
+        },
+        {
+          "id": 6,
+          "texto": "Eu prefiro comer minha armadura a admitir que estou errado."
+        }
+      ]
+    },
+    "variantes": null
+  }
+}

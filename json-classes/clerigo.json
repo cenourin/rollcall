@@ -1,0 +1,580 @@
+{
+  "id": "clerigo",
+  "nome": "Clérigo",
+  "fonte": "Livro do Jogador",
+  "descricao": "Intermediadores entre o mundo mortal e o distante plano dos deuses, capazes de canalizar magia divina para curar aliados e destruir inimigos.",
+  "dado_de_vida": 8,
+  "habilidades_primarias": [
+    "Sabedoria"
+  ],
+  "testes_de_resistencia": [
+    "Sabedoria",
+    "Carisma"
+  ],
+  "proficiencias": {
+    "armaduras": [
+      "Armaduras leves",
+      "Armaduras médias",
+      "Escudos"
+    ],
+    "armas": [
+      "Todas as armas simples"
+    ],
+    "ferramentas": [],
+    "pericias": {
+      "escolhas": 2,
+      "opcoes": [
+        "História",
+        "Intuição",
+        "Medicina",
+        "Persuasão",
+        "Religião"
+      ]
+    }
+  },
+  "equipamento_inicial": [
+    {
+      "grupo": 1,
+      "escolha": true,
+      "opcoes": [
+        {
+          "letra": "a",
+          "descricao": "uma maça"
+        },
+        {
+          "letra": "b",
+          "descricao": "um martelo de guerra"
+        }
+      ]
+    },
+    {
+      "grupo": 2,
+      "escolha": true,
+      "opcoes": [
+        {
+          "letra": "a",
+          "descricao": "brunea"
+        },
+        {
+          "letra": "b",
+          "descricao": "armadura de couro"
+        },
+        {
+          "letra": "c",
+          "descricao": "cota de malha"
+        }
+      ]
+    },
+    {
+      "grupo": 3,
+      "escolha": true,
+      "opcoes": [
+        {
+          "letra": "a",
+          "descricao": "um besta leve e 20 virotes"
+        },
+        {
+          "letra": "b",
+          "descricao": "qualquer arma simples"
+        }
+      ]
+    },
+    {
+      "grupo": 4,
+      "escolha": true,
+      "opcoes": [
+        {
+          "letra": "a",
+          "descricao": "um pacote de sacerdote"
+        },
+        {
+          "letra": "b",
+          "descricao": "um pacote de aventureiro"
+        }
+      ]
+    },
+    {
+      "grupo": 5,
+      "escolha": false,
+      "opcoes": [
+        {
+          "letra": null,
+          "descricao": "Um escudo e um símbolo sagrado"
+        }
+      ]
+    }
+  ],
+  "caracteristicas_de_classe": [
+    {
+      "nivel": 1,
+      "nome": "Conjuração",
+      "descricao": "Como um canalizador de poder divino, você pode conjurar magias de clérigo. Você prepara diariamente uma lista de magias baseada em seu modificador de Sabedoria + nível de clérigo."
+    },
+    {
+      "nivel": 1,
+      "nome": "Domínio Divino",
+      "descricao": "Você escolhe um domínio relacionado à sua divindade, o que lhe concede magias de domínio e características especiais nos níveis 1, 2, 6, 8 e 17."
+    },
+    {
+      "nivel": 2,
+      "nome": "Canalizar Divindade",
+      "descricao": "Você pode canalizar energia divina para criar efeitos mágicos (1 vez por descanso, 2 vezes no nível 6, 3 vezes no nível 18). Inclui Expulsar Mortos-vivos e opções específicas do seu domínio."
+    },
+    {
+      "nivel": 2,
+      "nome": "Canalizar Divindade: Expulsar Mortos-vivos",
+      "descricao": "Como uma ação, mortos-vivos a até 9 metros que falharem em um teste de Sabedoria ficam expulsos por 1 minuto, forçados a fugir de você."
+    },
+    {
+      "nivel": 5,
+      "nome": "Destruir Mortos-Vivos",
+      "descricao": "Quando um morto-vivo falha no teste de resistência de Expulsar Mortos-vivos, ele é instantaneamente destruído se tiver um ND igual ou menor que um valor estipulado (ND 1/2 no nível 5, escalando até ND 4 no nível 17)."
+    },
+    {
+      "nivel": 10,
+      "nome": "Intervenção Divina",
+      "descricao": "Rogar à sua divindade por auxílio usando uma ação (role d100; se o resultado for menor ou igual ao seu nível, ela intervém). No 20º nível, funciona automaticamente."
+    }
+  ],
+  "conjuracao": {
+    "possui_magia": true,
+    "atributo_conjuracao": "Sabedoria",
+    "tipo_conjuracao": "Magias Preparadas",
+    "truques_iniciais": 3,
+    "magias_iniciais": 0
+  },
+  "recursos_exclusivos": [],
+  "subclasses": [
+    {
+      "id": "dominio_do_conhecimento",
+      "nome": "Domínio do Conhecimento",
+      "descricao": "Focado em coletar e compartilhar informações, descobrindo segredos, estudando tomos e usando magia para ler pensamentos.",
+      "magias_de_subclasse": {
+        "possui": true,
+        "tipo": "Domínio",
+        "lista_por_nivel": {
+          "1": [
+            "comando",
+            "identificação"
+          ],
+          "3": [
+            "augúrio",
+            "sugestão"
+          ],
+          "5": [
+            "dificultar detecção",
+            "falar com os mortos"
+          ],
+          "7": [
+            "olho arcano",
+            "confusão"
+          ],
+          "9": [
+            "conhecimento lendário",
+            "vidência"
+          ]
+        }
+      },
+      "caracteristicas": [
+        {
+          "nivel": 1,
+          "nome": "Bênçãos do Conhecimento",
+          "descricao": "Você aprende dois idiomas. Ganha proficiência em duas perícias dentre Arcanismo, História, Natureza ou Religião, e dobra seu bônus de proficiência nelas."
+        },
+        {
+          "nivel": 2,
+          "nome": "Canalizar Divindade: Conhecimento das Eras",
+          "descricao": "Ganhe proficiência com qualquer perícia ou ferramenta por 10 minutos."
+        },
+        {
+          "nivel": 6,
+          "nome": "Canalizar Divindade: Ler Pensamentos",
+          "descricao": "Leia a mente de uma criatura a até 18 metros e use isso para conjurar 'sugestão' nela sem gastar espaço de magia."
+        },
+        {
+          "nivel": 8,
+          "nome": "Conjuração Poderosa",
+          "descricao": "Adiciona o modificador de Sabedoria ao dano dos seus truques de clérigo."
+        },
+        {
+          "nivel": 17,
+          "nome": "Visões do Passado",
+          "descricao": "Convoque visões do passado relativas a um objeto que você segura ou à área ao seu redor."
+        }
+      ]
+    },
+    {
+      "id": "dominio_da_enganacao",
+      "nome": "Domínio da Enganação",
+      "descricao": "Deuses que favorecem a travessura, trapaça, rebeldia e a quebra de orgulhos, preferindo o subterfúgio e o roubo ao invés de confronto direto.",
+      "magias_de_subclasse": {
+        "possui": true,
+        "tipo": "Domínio",
+        "lista_por_nivel": {
+          "1": [
+            "enfeitiçar pessoa",
+            "disfarçar-se"
+          ],
+          "3": [
+            "reflexos",
+            "passos sem pegadas"
+          ],
+          "5": [
+            "piscar",
+            "dissipar magia"
+          ],
+          "7": [
+            "porta dimensional",
+            "metamorfose"
+          ],
+          "9": [
+            "dominar pessoa",
+            "modificar memória"
+          ]
+        }
+      },
+      "caracteristicas": [
+        {
+          "nivel": 1,
+          "nome": "Bênção do Trapaceiro",
+          "descricao": "Conceda vantagem em testes de Furtividade a outra criatura por 1 hora."
+        },
+        {
+          "nivel": 2,
+          "nome": "Canalizar Divindade: Invocar Duplicidade",
+          "descricao": "Crie uma duplicata ilusória de si mesmo, que pode se mover, conjurar magias a partir de seu espaço e conceder vantagem em ataques quando vocês flanqueiam o alvo."
+        },
+        {
+          "nivel": 6,
+          "nome": "Canalizar Divindade: Manto de Sombras",
+          "descricao": "Torne-se invisível até o final de seu próximo turno."
+        },
+        {
+          "nivel": 8,
+          "nome": "Golpe Divino",
+          "descricao": "Uma vez por turno, adiciona 1d8 (aumenta para 2d8 no nível 14) de dano de veneno ao acerto de um ataque com arma."
+        },
+        {
+          "nivel": 17,
+          "nome": "Duplicidade Aprimorada",
+          "descricao": "Pode criar até quatro duplicatas simultâneas ao usar Invocar Duplicidade."
+        }
+      ]
+    },
+    {
+      "id": "dominio_da_guerra",
+      "nome": "Domínio da Guerra",
+      "descricao": "Focado no heroísmo, conquista, batalhas e violência justificada ou destrutiva.",
+      "magias_de_subclasse": {
+        "possui": true,
+        "tipo": "Domínio",
+        "lista_por_nivel": {
+          "1": [
+            "auxílio divino",
+            "escudo da fé"
+          ],
+          "3": [
+            "arma mágica",
+            "arma espiritual"
+          ],
+          "5": [
+            "manto do cruzado",
+            "espíritos guardiões"
+          ],
+          "7": [
+            "movimentação livre",
+            "pele de pedra"
+          ],
+          "9": [
+            "coluna de chamas",
+            "imobilizar monstro"
+          ]
+        }
+      },
+      "caracteristicas": [
+        {
+          "nivel": 1,
+          "nome": "Proficiência Adicional",
+          "descricao": "Proficiência em armas marciais e armaduras pesadas."
+        },
+        {
+          "nivel": 1,
+          "nome": "Sacerdote da Guerra",
+          "descricao": "Ao usar a ação de Ataque, pode fazer um ataque adicional como ação bônus (usos iguais ao mod. Sabedoria)."
+        },
+        {
+          "nivel": 2,
+          "nome": "Canalizar Divindade: Ataque Dirigido",
+          "descricao": "Adiciona +10 a uma jogada de ataque recém realizada."
+        },
+        {
+          "nivel": 6,
+          "nome": "Canalizar Divindade: Bênção do Deus da Guerra",
+          "descricao": "Concede +10 de bônus em um ataque feito por uma criatura a até 9 metros (usa sua reação)."
+        },
+        {
+          "nivel": 8,
+          "nome": "Golpe Divino",
+          "descricao": "Uma vez por turno, adiciona 1d8 (2d8 no nível 14) do mesmo dano da arma no acerto."
+        },
+        {
+          "nivel": 17,
+          "nome": "Avatar da Batalha",
+          "descricao": "Ganha resistência a dano de concussão, cortante e perfurante de armas não mágicas."
+        }
+      ]
+    },
+    {
+      "id": "dominio_da_luz",
+      "nome": "Domínio da Luz",
+      "descricao": "Associa-se a ideais de renascimento, vigilância e iluminação, voltado a afastar mentiras e incinerar escuridão.",
+      "magias_de_subclasse": {
+        "possui": true,
+        "tipo": "Domínio",
+        "lista_por_nivel": {
+          "1": [
+            "mãos flamejantes",
+            "fogo das fadas"
+          ],
+          "3": [
+            "esfera flamejante",
+            "raio ardente"
+          ],
+          "5": [
+            "luz do dia",
+            "bola de fogo"
+          ],
+          "7": [
+            "guardião da fé",
+            "muralha de fogo"
+          ],
+          "9": [
+            "coluna de chamas",
+            "vidência"
+          ]
+        }
+      },
+      "caracteristicas": [
+        {
+          "nivel": 1,
+          "nome": "Truque Adicional",
+          "descricao": "Aprende o truque 'luz'."
+        },
+        {
+          "nivel": 1,
+          "nome": "Labareda Protetora",
+          "descricao": "Usa reação para impor desvantagem a um ataque inimigo antes de atingi-lo (usos iguais ao mod. Sabedoria)."
+        },
+        {
+          "nivel": 2,
+          "nome": "Canalizar Divindade: Radiação do Amanhecer",
+          "descricao": "Dissipa escuridão mágica em um raio de 9m e causa 2d10 + nível de clérigo de dano radiante a inimigos que falharem na resistência."
+        },
+        {
+          "nivel": 6,
+          "nome": "Labareda Aprimorada",
+          "descricao": "Permite utilizar Labareda Protetora para proteger aliados atacados a até 9 metros."
+        },
+        {
+          "nivel": 8,
+          "nome": "Conjuração Poderosa",
+          "descricao": "Adiciona seu modificador de Sabedoria ao dano dos seus truques."
+        },
+        {
+          "nivel": 17,
+          "nome": "Coroa de Luz",
+          "descricao": "Emite luz plena (18m) e impõe desvantagem nas resistências inimigas contra suas magias de fogo ou dano radiante."
+        }
+      ]
+    },
+    {
+      "id": "dominio_da_natureza",
+      "nome": "Domínio da Natureza",
+      "descricao": "Concede poder sobre bosques, florestas e vida selvagem.",
+      "magias_de_subclasse": {
+        "possui": true,
+        "tipo": "Domínio",
+        "lista_por_nivel": {
+          "1": [
+            "amizade animal",
+            "falar com animais"
+          ],
+          "3": [
+            "pele de árvore",
+            "crescer espinhos"
+          ],
+          "5": [
+            "ampliar plantas",
+            "muralha de vento"
+          ],
+          "7": [
+            "dominar besta",
+            "vinha esmagadora"
+          ],
+          "9": [
+            "praga de insetos",
+            "caminhar em árvores"
+          ]
+        }
+      },
+      "caracteristicas": [
+        {
+          "nivel": 1,
+          "nome": "Acólito da Natureza",
+          "descricao": "Aprende um truque de druida. Proficiência em Adestrar Animais, Natureza ou Sobrevivência."
+        },
+        {
+          "nivel": 1,
+          "nome": "Proficiência Adicional",
+          "descricao": "Proficiência em armaduras pesadas."
+        },
+        {
+          "nivel": 2,
+          "nome": "Canalizar Divindade: Enfeitiçar Animais e Plantas",
+          "descricao": "Enfeitiça bestas e plantas num raio de 9 metros (teste de Sabedoria)."
+        },
+        {
+          "nivel": 6,
+          "nome": "Amortecer Elementos",
+          "descricao": "Concede resistência usando reação quando você ou um aliado a até 9m sofrer dano ácido, frio, fogo, elétrico ou de trovão."
+        },
+        {
+          "nivel": 8,
+          "nome": "Golpe Divino",
+          "descricao": "Uma vez por turno, adiciona 1d8 (2d8 no nível 14) de dano de frio, fogo ou elétrico."
+        },
+        {
+          "nivel": 17,
+          "nome": "Senhor da Natureza",
+          "descricao": "Pode usar ação bônus para comandar livremente criaturas enfeitiçadas pela sua característica."
+        }
+      ]
+    },
+    {
+      "id": "dominio_da_tempestade",
+      "nome": "Domínio da Tempestade",
+      "descricao": "Deuses das tempestades, relâmpagos, oceanos e ventanias ferozes.",
+      "magias_de_subclasse": {
+        "possui": true,
+        "tipo": "Domínio",
+        "lista_por_nivel": {
+          "1": [
+            "névoa obscurecente",
+            "onda trovejante"
+          ],
+          "3": [
+            "lufada de vento",
+            "despedaçar"
+          ],
+          "5": [
+            "convocar relâmpagos",
+            "nevasca"
+          ],
+          "7": [
+            "controlar a água",
+            "tempestade de gelo"
+          ],
+          "9": [
+            "onda destrutiva",
+            "praga de insetos"
+          ]
+        }
+      },
+      "caracteristicas": [
+        {
+          "nivel": 1,
+          "nome": "Proficiência Adicional",
+          "descricao": "Proficiência em armas marciais e armaduras pesadas."
+        },
+        {
+          "nivel": 1,
+          "nome": "Ira da Tormenta",
+          "descricao": "Reaja contra ataques desferindo dano elétrico ou trovejante no atacante."
+        },
+        {
+          "nivel": 2,
+          "nome": "Canalizar Divindade: Ira Destruidora",
+          "descricao": "Pode rolar dano máximo no lugar de rolar os dados em magias de dano elétrico ou trovejante."
+        },
+        {
+          "nivel": 6,
+          "nome": "Golpe de Relâmpago",
+          "descricao": "Quando causar dano elétrico, empurra criaturas (Grande ou menor) até 3m."
+        },
+        {
+          "nivel": 8,
+          "nome": "Golpe Divino",
+          "descricao": "Uma vez por turno, adiciona 1d8 (2d8 no nível 14) de dano trovejante em um ataque."
+        },
+        {
+          "nivel": 17,
+          "nome": "Filho da Tormenta",
+          "descricao": "Ganha velocidade de voo ao ar livre."
+        }
+      ]
+    },
+    {
+      "id": "dominio_da_vida",
+      "nome": "Domínio da Vida",
+      "descricao": "Foca na cura dos doentes e feridos, prosperidade e proteção, erradicando os mortos-vivos.",
+      "magias_de_subclasse": {
+        "possui": true,
+        "tipo": "Domínio",
+        "lista_por_nivel": {
+          "1": [
+            "bênção",
+            "curar ferimentos"
+          ],
+          "3": [
+            "restauração menor",
+            "arma espiritual"
+          ],
+          "5": [
+            "sinal de esperança",
+            "revivificar"
+          ],
+          "7": [
+            "proteção contra a morte",
+            "guardião da fé"
+          ],
+          "9": [
+            "curar ferimentos em massa",
+            "reviver os mortos"
+          ]
+        }
+      },
+      "caracteristicas": [
+        {
+          "nivel": 1,
+          "nome": "Proficiência Adicional",
+          "descricao": "Proficiência em armaduras pesadas."
+        },
+        {
+          "nivel": 1,
+          "nome": "Discípulo da Vida",
+          "descricao": "Suas magias de cura curam 2 + nível da magia em PV extras."
+        },
+        {
+          "nivel": 2,
+          "nome": "Canalizar Divindade: Preservar a Vida",
+          "descricao": "Restaura PV igual a 5 vezes o seu nível de clérigo distribuídos entre criaturas a até 9m, mas cura só até a metade da vida total do alvo."
+        },
+        {
+          "nivel": 6,
+          "nome": "Curandeiro Abençoado",
+          "descricao": "Ao curar um alvo com uma magia, também cura a si próprio (2 + nível da magia)."
+        },
+        {
+          "nivel": 8,
+          "nome": "Golpe Divino",
+          "descricao": "Uma vez por turno, adiciona 1d8 (2d8 no nível 14) de dano radiante a um acerto armado."
+        },
+        {
+          "nivel": 17,
+          "nome": "Cura Suprema",
+          "descricao": "Recupera o máximo de vida possível em toda rolagem de magias de cura (ex: um 2d6 curará 12 instantaneamente)."
+        }
+      ]
+    }
+  ]
+}

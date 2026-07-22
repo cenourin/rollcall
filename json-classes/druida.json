@@ -1,0 +1,234 @@
+{
+  "id": "druida",
+  "nome": "Druida",
+  "fonte": "Livro do Jogador",
+  "descricao": "Quer seja convocando as forças elementais da natureza, ou emulando as criaturas do mundo animal, os druidas são encarnações da resistência, astúcia e fúria da natureza. Eles reverenciam a natureza acima de tudo, adquirindo suas magias e poderes da própria força da natureza ou de uma divindade silvestre.",
+  "dado_de_vida": 8,
+  "habilidades_primarias": [
+    "Sabedoria"
+  ],
+  "testes_de_resistencia": [
+    "Inteligência",
+    "Sabedoria"
+  ],
+  "proficiencias": {
+    "armaduras": [
+      "Armaduras leves",
+      "Armaduras médias",
+      "Escudos (druidas não irão vestir armaduras ou usar escudos feitos de metal)"
+    ],
+    "armas": [
+      "Clavas",
+      "adagas",
+      "dardos",
+      "azagaias",
+      "maças",
+      "bordões",
+      "cimitarras",
+      "foices",
+      "fundas",
+      "lanças"
+    ],
+    "ferramentas": [
+      "Kit de herbalismo"
+    ],
+    "pericias": {
+      "escolhas": 2,
+      "opcoes": [
+        "Arcanismo",
+        "Adestrar Animais",
+        "Intuição",
+        "Medicina",
+        "Natureza",
+        "Percepção",
+        "Religião",
+        "Sobrevivência"
+      ]
+    }
+  },
+  "equipamento_inicial": [
+    {
+      "grupo": 1,
+      "escolha": true,
+      "opcoes": [
+        {
+          "letra": "a",
+          "descricao": "um escudo de madeira"
+        },
+        {
+          "letra": "b",
+          "descricao": "qualquer arma simples"
+        }
+      ]
+    },
+    {
+      "grupo": 2,
+      "escolha": true,
+      "opcoes": [
+        {
+          "letra": "a",
+          "descricao": "uma cimitarra"
+        },
+        {
+          "letra": "b",
+          "descricao": "qualquer arma corpo-a-corpo simples"
+        }
+      ]
+    },
+    {
+      "grupo": 3,
+      "escolha": true,
+      "opcoes": [
+        {
+          "letra": "a",
+          "descricao": "um pacote de estudioso"
+        },
+        {
+          "letra": "b",
+          "descricao": "um pacote de explorador"
+        }
+      ]
+    },
+    {
+      "grupo": 4,
+      "escolha": false,
+      "opcoes": [
+        {
+          "letra": null,
+          "descricao": "Armadura de couro, um pacote de aventureiro e um foco druídico"
+        }
+      ]
+    }
+  ],
+  "caracteristicas_de_classe": [
+    {
+      "nivel": 1,
+      "nome": "Druídico",
+      "descricao": "Você conhece o Druídico, o idioma secreto dos druidas. Você pode falar esse idioma e usá-lo para deixar mensagens escondidas que apenas outros que o conheçam notam automaticamente."
+    },
+    {
+      "nivel": 1,
+      "nome": "Conjuração",
+      "descricao": "Baseado na essência divina da própria natureza, você pode conjurar magias para moldar sua essência a sua vontade. Você prepara diariamente as magias a partir da lista de druida."
+    },
+    {
+      "nivel": 2,
+      "nome": "Forma Selvagem",
+      "descricao": "Você pode usar sua ação para assumir magicamente a forma de uma besta que você já tenha visto antes, limitadas por um Nível de Desafio e deslocamento que avançam de acordo com o seu nível. Você tem 2 usos por descanso curto ou longo."
+    },
+    {
+      "nivel": 2,
+      "nome": "Círculo Druídico",
+      "descricao": "Você escolhe se identificar com um círculo de druidas: o Círculo da Terra ou o Círculo da Lua, recebendo características especiais em níveis predeterminados."
+    },
+    {
+      "nivel": 4,
+      "nome": "Aprimoramento de Forma Selvagem",
+      "descricao": "Aumenta o Nível de Desafio máximo das feras nas quais você pode se transformar (ND 1/2 no nível 4 e ND 1 no nível 8), removendo progressivamente restrições de natação e voo."
+    },
+    {
+      "nivel": 18,
+      "nome": "Corpo Atemporal",
+      "descricao": "A magia primordial que você controla faz com que você envelheça mais lentamente. Para cada 10 anos que passarem, seu corpo envelhece apenas 1."
+    },
+    {
+      "nivel": 18,
+      "nome": "Magias da Besta",
+      "descricao": "Você pode conjurar muitas das suas magias em qualquer forma que assumir usando a Forma Selvagem, realizando normalmente os componentes somáticos e verbais de druida."
+    },
+    {
+      "nivel": 20,
+      "nome": "Arquidruida",
+      "descricao": "Você pode usar sua Forma Selvagem um número ilimitado de vezes e ignora os componentes verbais e somáticos de magias que não consumam materiais."
+    }
+  ],
+  "conjuracao": {
+    "possui_magia": true,
+    "atributo_conjuracao": "Sabedoria",
+    "tipo_conjuracao": "Magias Preparadas",
+    "truques_iniciais": 2,
+    "magias_iniciais": 0
+  },
+  "recursos_exclusivos": [],
+  "subclasses": [
+    {
+      "id": "circulo_da_terra",
+      "nome": "Círculo da Terra",
+      "descricao": "Místicos e sábios que salvaguardam conhecimento e ritos antigos através de uma vasta tradição oral, reunindo-se em monólitos e árvores sagradas.",
+      "magias_de_subclasse": {
+        "possui": false,
+        "tipo": null,
+        "lista_por_nivel": {}
+      },
+      "caracteristicas": [
+        {
+          "nivel": 2,
+          "nome": "Truque Adicional",
+          "descricao": "Você aprende um truque de druida adicional, à sua escolha."
+        },
+        {
+          "nivel": 2,
+          "nome": "Recuperação Natural",
+          "descricao": "Você pode recuperar espaços de magia (com nível somado máximo igual à metade do seu nível de druida) parando para fazer uma meditação durante um descanso curto."
+        },
+        {
+          "nivel": 3,
+          "nome": "Magias de Círculo",
+          "descricao": "Sua conexão mística concede magias bônus e sempre preparadas com base no seu terreno de iniciação (Ártico, Costa, Deserto, Floresta, Montanha, Pântano, Planície ou Subterrâneo)."
+        },
+        {
+          "nivel": 6,
+          "nome": "Caminho da Floresta",
+          "descricao": "Mover-se através de terreno difícil não-mágico não custa movimento extra, e você passa através de plantas não-mágicas perigosas sem sofrer dano. Vantagem em testes contra plantas mágicas que impedem o movimento."
+        },
+        {
+          "nivel": 10,
+          "nome": "Proteção Natural",
+          "descricao": "Você não pode ser enfeitiçado ou amedrontado por elementais ou fadas e se torna imune a venenos e doenças."
+        },
+        {
+          "nivel": 14,
+          "nome": "Santuário Natural",
+          "descricao": "Quando uma besta ou planta atacar você, ela deve fazer um teste de Sabedoria. Se falhar, deverá escolher outro alvo ou o ataque erra automaticamente."
+        }
+      ]
+    },
+    {
+      "id": "circulo_da_lua",
+      "nome": "Círculo da Lua",
+      "descricao": "Ferrenhos guardiões da natureza que dominam as formas animais mais mortais, mergulhando na selvageria e protegendo áreas profundas das florestas.",
+      "magias_de_subclasse": {
+        "possui": false,
+        "tipo": null,
+        "lista_por_nivel": {}
+      },
+      "caracteristicas": [
+        {
+          "nivel": 2,
+          "nome": "Forma Selvagem de Combate",
+          "descricao": "Você pode usar sua Forma Selvagem no seu turno com uma ação bônus. Enquanto transformado, pode usar ação bônus para gastar espaço de magia e curar 1d8 PV por nível do espaço."
+        },
+        {
+          "nivel": 2,
+          "nome": "Formas de Círculo",
+          "descricao": "Permite se transformar em uma besta com Nível de Desafio de até 1. A partir do nível 6, transforma-se em feras de ND igual ao seu nível de druida dividido por 3."
+        },
+        {
+          "nivel": 6,
+          "nome": "Ataque Primordial",
+          "descricao": "Seus ataques na forma de besta contam como mágicos para os propósitos de ultrapassar resistência e imunidade a ataques não-mágicos."
+        },
+        {
+          "nivel": 10,
+          "nome": "Forma Selvagem de Elemental",
+          "descricao": "Você pode gastar dois usos da sua Forma Selvagem ao mesmo tempo para se transformar em um elemental da água, ar, fogo ou terra."
+        },
+        {
+          "nivel": 14,
+          "nome": "Mil Formas",
+          "descricao": "Você aprende a alterar sua forma física de formas sutis, podendo conjurar a magia 'alterar-se' à vontade."
+        }
+      ]
+    }
+  ]
+}

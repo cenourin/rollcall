@@ -1,0 +1,255 @@
+{
+  "id": "feiticeiro",
+  "nome": "Feiticeiro",
+  "fonte": "Livro do Jogador",
+  "descricao": "Usuários de magia bruta que carregam um patrimônio mágico conferido a eles por uma linhagem exótica, influência de outro mundo ou exposição a forças cósmicas desconhecidas.",
+  "dado_de_vida": 6,
+  "habilidades_primarias": [
+    "Carisma"
+  ],
+  "testes_de_resistencia": [
+    "Constituição",
+    "Carisma"
+  ],
+  "proficiencias": {
+    "armaduras": [],
+    "armas": [
+      "Adagas",
+      "dardos",
+      "fundas",
+      "bordões",
+      "bestas leves"
+    ],
+    "ferramentas": [],
+    "pericias": {
+      "escolhas": 2,
+      "opcoes": [
+        "Arcanismo",
+        "Enganação",
+        "Intimidação",
+        "Intuição",
+        "Persuasão",
+        "Religião"
+      ]
+    }
+  },
+  "equipamento_inicial": [
+    {
+      "grupo": 1,
+      "escolha": true,
+      "opcoes": [
+        {
+          "letra": "a",
+          "descricao": "uma besta leve e 20 virotes"
+        },
+        {
+          "letra": "b",
+          "descricao": "qualquer arma simples"
+        }
+      ]
+    },
+    {
+      "grupo": 2,
+      "escolha": true,
+      "opcoes": [
+        {
+          "letra": "a",
+          "descricao": "uma bolsa de componentes"
+        },
+        {
+          "letra": "b",
+          "descricao": "um foco arcano"
+        }
+      ]
+    },
+    {
+      "grupo": 3,
+      "escolha": true,
+      "opcoes": [
+        {
+          "letra": "a",
+          "descricao": "um pacote de explorador"
+        },
+        {
+          "letra": "b",
+          "descricao": "um pacote de aventureiro"
+        }
+      ]
+    }
+  ],
+  "caracteristicas_de_classe": [
+    {
+      "nivel": 1,
+      "nome": "Conjuração",
+      "descricao": "Sua magia inata vem de um evento do passado ou de uma linhagem. Você não precisa preparar magias e usa seu Carisma para conjurar."
+    },
+    {
+      "nivel": 1,
+      "nome": "Origem de Feitiçaria",
+      "descricao": "Você escolhe a fonte do seu poder mágico inato, como a Linhagem Dracônica ou a Magia Selvagem, recebendo características nos níveis 1, 6, 14 e 18."
+    },
+    {
+      "nivel": 2,
+      "nome": "Fonte de Magia",
+      "descricao": "Você alcança uma profunda fonte de magia dentro de você, representada pelos Pontos de Feitiçaria. Você pode convertê-los em espaços de magia ou converter espaços de magia em pontos de feitiçaria (Conjuração Flexível)."
+    },
+    {
+      "nivel": 3,
+      "nome": "Metamágica",
+      "descricao": "Você adquire a habilidade de distorcer suas magias para se adequarem às suas necessidades. Escolha duas opções de Metamágica. Você adquire opções adicionais nos níveis 10 e 17."
+    },
+    {
+      "nivel": 20,
+      "nome": "Restauração Mística",
+      "descricao": "Você recupera 4 pontos de feitiçaria gastos sempre que você terminar um descanso curto."
+    }
+  ],
+  "conjuracao": {
+    "possui_magia": true,
+    "atributo_conjuracao": "Carisma",
+    "tipo_conjuracao": "Magias Conhecidas e Pontos de Feitiçaria",
+    "truques_iniciais": 4,
+    "magias_iniciais": 2
+  },
+  "recursos_exclusivos": [
+    {
+      "id_recurso": "opcoes_de_metamagica",
+      "nome": "Metamágica",
+      "descricao": "Formas de distorcer as magias do feiticeiro para se adequarem às suas necessidades, custeadas em pontos de feitiçaria.",
+      "opcoes": [
+        {
+          "id": null,
+          "nome": "Magia Acelerada",
+          "nivel_minimo": null,
+          "requisito_extra": null,
+          "descricao": "Gaste 2 pontos de feitiçaria para mudar o tempo de conjuração de uma magia de 1 ação para 1 ação bônus."
+        },
+        {
+          "id": null,
+          "nome": "Magia Aumentada",
+          "nivel_minimo": null,
+          "requisito_extra": null,
+          "descricao": "Gaste 3 pontos de feitiçaria para impor desvantagem no primeiro teste de resistência de um alvo contra sua magia."
+        },
+        {
+          "id": null,
+          "nome": "Magia Cuidadosa",
+          "nivel_minimo": null,
+          "requisito_extra": null,
+          "descricao": "Gaste 1 ponto de feitiçaria para proteger um número de criaturas (até o seu mod. de Carisma) da sua magia; elas passam automaticamente no teste de resistência."
+        },
+        {
+          "id": null,
+          "nome": "Magia Distante",
+          "nivel_minimo": null,
+          "requisito_extra": null,
+          "descricao": "Gaste 1 ponto de feitiçaria para dobrar o alcance de uma magia, ou aumentar o alcance de uma magia de toque para 9 metros."
+        },
+        {
+          "id": null,
+          "nome": "Magia Duplicada",
+          "nivel_minimo": null,
+          "requisito_extra": null,
+          "descricao": "Gaste pontos de feitiçaria iguais ao nível da magia para adicionar um segundo alvo a uma magia de alvo único."
+        },
+        {
+          "id": null,
+          "nome": "Magia Estendida",
+          "nivel_minimo": null,
+          "requisito_extra": null,
+          "descricao": "Gaste 1 ponto de feitiçaria para dobrar a duração de uma magia que dure pelo menos 1 minuto (até o máximo de 24 horas)."
+        },
+        {
+          "id": null,
+          "nome": "Magia Potencializada",
+          "nivel_minimo": null,
+          "requisito_extra": null,
+          "descricao": "Gaste 1 ponto de feitiçaria para rolar novamente um número de dados de dano até o seu modificador de Carisma. Pode ser usada junto com outra Metamágica."
+        },
+        {
+          "id": null,
+          "nome": "Magia Sutil",
+          "nivel_minimo": null,
+          "requisito_extra": null,
+          "descricao": "Gaste 1 ponto de feitiçaria para conjurar uma magia sem componentes somáticos ou verbais."
+        }
+      ]
+    }
+  ],
+  "subclasses": [
+    {
+      "id": "linhagem_draconica",
+      "nome": "Linhagem Dracônica",
+      "descricao": "Magia inata que vem de magia dracônica misturada ao seu sangue, concedendo resiliência e poder elemental correspondente ao seu ancestral.",
+      "magias_de_subclasse": {
+        "possui": false,
+        "tipo": null,
+        "lista_por_nivel": {}
+      },
+      "caracteristicas": [
+        {
+          "nivel": 1,
+          "nome": "Ancestral Dracônico",
+          "descricao": "Escolha um tipo de dragão. Você ganha afinidade ao tipo de dano dele, sabe falar Dracônico e tem o dobro da proficiência em interações com dragões."
+        },
+        {
+          "nivel": 1,
+          "nome": "Resiliência Dracônica",
+          "descricao": "Seu máximo de pontos de vida aumenta em 1 por nível de feiticeiro. Sem armadura, sua CA é 13 + seu modificador de Destreza, devido a escamas dracônicas."
+        },
+        {
+          "nivel": 6,
+          "nome": "Afinidade Elemental",
+          "descricao": "Adiciona o modificador de Carisma a uma rolagem de dano de magias do elemento do seu ancestral. Pode gastar 1 ponto de feitiçaria para ganhar resistência a esse dano por 1 hora."
+        },
+        {
+          "nivel": 14,
+          "nome": "Asas de Dragão",
+          "descricao": "Pode brotar asas dracônicas das costas como ação bônus, ganhando deslocamento de voo igual ao seu deslocamento atual."
+        },
+        {
+          "nivel": 18,
+          "nome": "Presença Dracônica",
+          "descricao": "Gaste 5 pontos de feitiçaria como uma ação para exalar uma aura de 18 metros que enfeitiça (admiração) ou amedronta inimigos que falharem num teste de Sabedoria por 1 minuto."
+        }
+      ]
+    },
+    {
+      "id": "magia_selvagem",
+      "nome": "Magia Selvagem",
+      "descricao": "Sua magia inata vem das forças selvagens do caos, de fontes inexplicáveis, manifestando-se de maneiras vastamente imprevisíveis.",
+      "magias_de_subclasse": {
+        "possui": false,
+        "tipo": null,
+        "lista_por_nivel": {}
+      },
+      "caracteristicas": [
+        {
+          "nivel": 1,
+          "nome": "Surto de Magia Selvagem",
+          "descricao": "Sua conjuração pode gerar surtos. Imediatamente após conjurar uma magia de 1º nível ou superior, o Mestre pode pedir um d20. Se cair 1, você rola na tabela de Surto de Magia Selvagem."
+        },
+        {
+          "nivel": 1,
+          "nome": "Marés de Caos",
+          "descricao": "Ganhe vantagem em uma jogada de ataque, teste de habilidade ou de resistência. Recarrega com descanso longo ou se o Mestre acionar um Surto de Magia Selvagem ao você conjurar uma magia."
+        },
+        {
+          "nivel": 6,
+          "nome": "Dobrar a Sorte",
+          "descricao": "Use sua reação e 2 pontos de feitiçaria para rolar 1d4 e aplicar como bônus ou penalidade na rolagem de ataque, habilidade ou resistência de outra criatura."
+        },
+        {
+          "nivel": 14,
+          "nome": "Caos Controlado",
+          "descricao": "Ao rolar na tabela de Surto de Magia Selvagem, role duas vezes e use o resultado que preferir."
+        },
+        {
+          "nivel": 18,
+          "nome": "Bombardeio de Magia",
+          "descricao": "Ao rolar o dano de uma magia e tirar o valor máximo em algum dado, você pode rolar um desses dados novamente e adicionar ao dano total (uma vez por rodada)."
+        }
+      ]
+    }
+  ]
+}

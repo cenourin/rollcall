@@ -1,0 +1,286 @@
+{
+  "id": "ladino",
+  "nome": "Ladino",
+  "fonte": "Livro do Jogador",
+  "descricao": "Ladinos contam com sua perícia, furtividade e as vulnerabilidades de seus inimigos para obter vantagem em qualquer situação. Eles possuem uma habilidade especial para encontrar a solução para praticamente qualquer problema, demonstrando desenvoltura e versatilidade, a chave de qualquer grupo aventureiro de sucesso.",
+  "dado_de_vida": 8,
+  "habilidades_primarias": [
+    "Destreza"
+  ],
+  "testes_de_resistencia": [
+    "Destreza",
+    "Inteligência"
+  ],
+  "proficiencias": {
+    "armaduras": [
+      "Armaduras leves"
+    ],
+    "armas": [
+      "Armas simples",
+      "Bestas de mão",
+      "Espadas longas",
+      "Rapieiras",
+      "Espadas curtas"
+    ],
+    "ferramentas": [
+      "Ferramentas de ladrão"
+    ],
+    "pericias": {
+      "escolhas": 4,
+      "opcoes": [
+        "Acrobacia",
+        "Atletismo",
+        "Atuação",
+        "Enganação",
+        "Furtividade",
+        "Intimidação",
+        "Intuição",
+        "Investigação",
+        "Percepção",
+        "Persuasão",
+        "Prestidigitação"
+      ]
+    }
+  },
+  "equipamento_inicial": [
+    {
+      "grupo": 1,
+      "escolha": true,
+      "opcoes": [
+        {
+          "letra": "a",
+          "descricao": "uma rapieira"
+        },
+        {
+          "letra": "b",
+          "descricao": "uma espada longa"
+        }
+      ]
+    },
+    {
+      "grupo": 2,
+      "escolha": true,
+      "opcoes": [
+        {
+          "letra": "a",
+          "descricao": "um arco curto e uma aljava com 20 flechas"
+        },
+        {
+          "letra": "b",
+          "descricao": "uma espada curta"
+        }
+      ]
+    },
+    {
+      "grupo": 3,
+      "escolha": true,
+      "opcoes": [
+        {
+          "letra": "a",
+          "descricao": "um pacote de assaltante"
+        },
+        {
+          "letra": "b",
+          "descricao": "um pacote de aventureiro"
+        },
+        {
+          "letra": "c",
+          "descricao": "um pacote de explorador"
+        }
+      ]
+    },
+    {
+      "grupo": 4,
+      "escolha": false,
+      "opcoes": [
+        {
+          "letra": null,
+          "descricao": "Armadura de couro, duas adagas e ferramentas de ladrão"
+        }
+      ]
+    }
+  ],
+  "caracteristicas_de_classe": [
+    {
+      "nivel": 1,
+      "nome": "Especialização",
+      "descricao": "No 1º nível, você escolhe duas de suas perícias que seja proficiente, ou uma perícia que seja proficiente e ferramentas de ladrão. Seu bônus de proficiência é dobrado em qualquer teste de habilidade que fizer com elas. No 6º nível, você pode escolher outras duas de suas proficiências para ganhar esse benefício."
+    },
+    {
+      "nivel": 1,
+      "nome": "Ataque Furtivo",
+      "descricao": "A partir do 1º nível, você sabe como atacar sutilmente e explorar a distração de seus inimigos. Uma vez por turno, você pode adicionar 1d6 nas jogadas de dano contra qualquer criatura que acertar, desde que tenha vantagem nas jogadas de ataque e a arma seja de acuidade ou à distância. Você não precisa ter vantagem se outro inimigo do seu alvo estiver a 1,5 metro de distância dele, não estiver incapacitado e você não tiver desvantagem."
+    },
+    {
+      "nivel": 1,
+      "nome": "Gíria de Ladrão",
+      "descricao": "Você aprendeu as gírias de ladrão, um misto de dialeto, jargão e códigos secretos que permitem passar mensagens em conversas normais. Você também entende sinais secretos usados para transmitir mensagens curtas e simples."
+    },
+    {
+      "nivel": 2,
+      "nome": "Ação Ardilosa",
+      "descricao": "Seu pensamento rápido e agilidade faz você se mover e agir rapidamente. Você pode usar uma ação bônus durante cada um de seus turnos em combate para realizar Disparada, Desengajar ou Esconder."
+    },
+    {
+      "nivel": 3,
+      "nome": "Arquétipo de Ladino",
+      "descricao": "No 3º nível, você escolhe um arquétipo que se esforçará para se equiparar através de exercícios de suas habilidades: Assassino, Ladrão ou Trapaceiro Arcano."
+    },
+    {
+      "nivel": 5,
+      "nome": "Esquiva Sobrenatural",
+      "descricao": "A partir do 5º nível, quando um inimigo que você possa ver o acerta com um ataque, você pode usar sua reação para reduzir pela metade o dano sofrido."
+    },
+    {
+      "nivel": 7,
+      "nome": "Evasão",
+      "descricao": "A partir do 7º nível, quando você for alvo de um efeito que exige um teste de resistência de Destreza para sofrer metade do dano, você não sofre dano algum se passar, e somente metade do dano se falhar."
+    },
+    {
+      "nivel": 11,
+      "nome": "Talento Confiável",
+      "descricao": "No 11º nível, toda vez que você fizer um teste de habilidade no qual possa adicionar seu bônus de proficiência, você trata um resultado no d20 de 9 ou menor como um 10."
+    },
+    {
+      "nivel": 14,
+      "nome": "Sentido Cego",
+      "descricao": "No 14º nível, se você for capaz de ouvir, você está ciente da localização de qualquer criatura escondida ou invisível a até 3 metros de você."
+    },
+    {
+      "nivel": 15,
+      "nome": "Mente Escorregadia",
+      "descricao": "No 15º nível, você adquire uma grande força de vontade, adquirindo proficiência nos testes de resistência de Sabedoria."
+    },
+    {
+      "nivel": 18,
+      "nome": "Elusivo",
+      "descricao": "A partir do 18º nível, nenhuma jogada de ataque tem vantagem contra você, desde que você não esteja incapacitado."
+    },
+    {
+      "nivel": 20,
+      "nome": "Golpe de Sorte",
+      "descricao": "No 20º nível, se um ataque seu falhar contra um alvo ao seu alcance, você pode transformar essa falha em um acerto. Ou se falhar em um teste qualquer, você pode tratar a jogada desse mesmo teste como 20 natural (um uso por descanso curto ou longo)."
+    }
+  ],
+  "conjuracao": {
+    "possui_magia": false,
+    "atributo_conjuracao": null,
+    "tipo_conjuracao": null,
+    "truques_iniciais": 0,
+    "magias_iniciais": 0
+  },
+  "recursos_exclusivos": [],
+  "subclasses": [
+    {
+      "id": "assassino",
+      "nome": "Assassino",
+      "descricao": "Focou seu treinamento na macabra arte da morte, utilizando subterfúgio, veneno e disfarces para eliminar oponentes com eficiência mortífera.",
+      "magias_de_subclasse": {
+        "possui": false,
+        "tipo": null,
+        "lista_por_nivel": {}
+      },
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Proficiência Adicional",
+          "descricao": "Você ganha proficiência com kit de disfarce e kit de venenos."
+        },
+        {
+          "nivel": 3,
+          "nome": "Assassinar",
+          "descricao": "Você tem vantagem nas jogadas de ataque contra qualquer criatura que ainda não tenha chegado ao turno dela no combate. Além disso, qualquer ataque que você fizer contra essa criatura que está surpresa, será um ataque crítico."
+        },
+        {
+          "nivel": 9,
+          "nome": "Especialização em Infiltração",
+          "descricao": "Você pode infalivelmente criar identidades falsas para si mesmo gastando sete dias e 25 po. Posteriormente, outras criaturas acreditarão no seu disfarce até terem um motivo óbvio para pensar o contrário."
+        },
+        {
+          "nivel": 13,
+          "nome": "Impostor",
+          "descricao": "Você adquire a habilidade de imitar a fala, escrita e comportamento de outra pessoa infalivelmente, após três horas de estudo. Se uma criatura desconfiar, você tem vantagem no teste de Carisma (Enganação) para evitar ser detectado."
+        },
+        {
+          "nivel": 17,
+          "nome": "Golpe Letal",
+          "descricao": "Quando você atacar e atingir uma criatura que esteja surpresa, ela deve realizar um teste de resistência de Constituição. Se ela falhar, dobre o dano do seu ataque contra a criatura."
+        }
+      ]
+    },
+    {
+      "id": "ladrao",
+      "nome": "Ladrão",
+      "descricao": "Aprimorou suas habilidades na arte do furto e desbravamento, adquirindo agilidade e perícias úteis para explorar ruínas antigas e usar itens mágicos incomuns.",
+      "magias_de_subclasse": {
+        "possui": false,
+        "tipo": null,
+        "lista_por_nivel": {}
+      },
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Mãos Rápidas",
+          "descricao": "Você pode usar a sua ação bônus concedida pela Ação Ardilosa para fazer um teste de Destreza (Prestidigitação), usar suas ferramentas de ladrão para desarmar armadilhas ou abrir fechaduras, ou realizar a ação de Usar um Objeto."
+        },
+        {
+          "nivel": 3,
+          "nome": "Andarilho de Telhados",
+          "descricao": "Escalar agora não possui custo adicional de movimento para você. Além disso, quando você fizer um salto com corrida, o alcance que pode saltar aumenta um número de metros igual a 0,3 vezes o seu modificador de Destreza."
+        },
+        {
+          "nivel": 9,
+          "nome": "Furtividade Suprema",
+          "descricao": "Você tem vantagem no teste de Destreza (Furtividade) se você não mover-se mais do que a metade de seu deslocamento em um turno."
+        },
+        {
+          "nivel": 13,
+          "nome": "Usar Instrumento Mágico",
+          "descricao": "Você ignora todos os requisitos de classes, raças e níveis para uso de qualquer item mágico."
+        },
+        {
+          "nivel": 17,
+          "nome": "Reflexos de Ladrão",
+          "descricao": "Você pode realizar dois turnos durante o primeiro turno de cada combate, um na sua iniciativa e outro na ordem de sua iniciativa menos 10. Você não pode usar essa característica se estiver surpreso."
+        }
+      ]
+    },
+    {
+      "id": "trapaceiro_arcano",
+      "nome": "Trapaceiro Arcano",
+      "descricao": "Aprimoram suas finas perícias de furtividade e agilidade com magia, aprendendo truques de encantamento e ilusão.",
+      "magias_de_subclasse": {
+        "possui": true,
+        "tipo": null,
+        "lista_por_nivel": {}
+      },
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Conjuração",
+          "descricao": "Você adquire a habilidade de conjurar magias da lista de magias de mago, focando nas escolas de encantamento e ilusão. Sua habilidade de conjuração é a Inteligência."
+        },
+        {
+          "nivel": 3,
+          "nome": "Mãos Mágicas Malabaristas",
+          "descricao": "Quando conjura mãos mágicas, a mão espectral pode ficar invisível. Você pode guardar e recuperar objetos de criaturas imperceptivelmente, e usar ferramentas de ladrão à distância (controlada pela ação bônus da Ação Ardilosa)."
+        },
+        {
+          "nivel": 9,
+          "nome": "Emboscada Mágica",
+          "descricao": "Se você estiver escondido de uma criatura quando conjurar uma magia nela, a criatura terá desvantagem em qualquer teste de resistência que fizer contra a magia nesse turno."
+        },
+        {
+          "nivel": 13,
+          "nome": "Trapaceiro Versátil",
+          "descricao": "Com uma ação bônus, você pode designar uma criatura a até 1,5 metro da mão espectral para distraí-la. Isso concede a você vantagem nas jogadas de ataque contra essa criatura até o final do turno."
+        },
+        {
+          "nivel": 17,
+          "nome": "Ladrão de Magia",
+          "descricao": "Imediatamente depois de uma criatura conjurar uma magia focada em você ou na sua área, você usa reação para forçar um teste de resistência de conjuração. Se falhar, a magia falha contra você e você rouba o conhecimento para conjurá-la pelas próximas 8 horas (1 uso por descanso longo)."
+        }
+      ]
+    }
+  ]
+}
