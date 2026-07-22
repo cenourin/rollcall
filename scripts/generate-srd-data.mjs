@@ -211,6 +211,19 @@ function lookupInvocation(name) {
   return found
 }
 
+let spellKeyByName
+function lookupSpellKey(name) {
+  if (!spellKeyByName) {
+    const files = fs.readdirSync(JSON_DIR).filter((f) => /^magias_descricoes_[a-z]\.json$/.test(f))
+    const merged = {}
+    for (const f of files) Object.assign(merged, readJSON(f))
+    spellKeyByName = new Map(Object.entries(merged).map(([slug, v]) => [slugify(v.nome), slug]))
+  }
+  const found = spellKeyByName.get(slugify(name))
+  if (!found) throw new Error(`Unknown spell name: ${name}`)
+  return found
+}
+
 function buildClass(raw) {
   const key = raw.id
   const rawSkillOptions = raw.proficiencias.pericias.opcoes
@@ -274,6 +287,12 @@ function buildClass(raw) {
   const subclasses = raw.subclasses.map((s) => ({
     key: s.id,
     hasSpellcasting: s.magias_de_subclasse.possui,
+    grantedSpellsByLevel: Object.fromEntries(
+      Object.entries(s.magias_de_subclasse.lista_por_nivel ?? {}).map(([level, names]) => [
+        level,
+        names.map(lookupSpellKey),
+      ]),
+    ),
     features: (() => {
       const seen = new Set()
       return s.caracteristicas.map((f) => ({ key: uniqueKey(f.nome, f.nivel, seen), level: f.nivel }))

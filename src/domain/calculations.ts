@@ -6,7 +6,12 @@ import {
   type AbilityScores,
   type SkillKey,
 } from '../types/character'
-import type { ClassDefinition, RaceDefinition, BackgroundDefinition } from '../types/character'
+import type {
+  ClassDefinition,
+  RaceDefinition,
+  BackgroundDefinition,
+  SubclassDefinition,
+} from '../types/character'
 
 /** Pure D&D 5e level-1 derived-stat rules. No UI or i18n concerns belong here. */
 
@@ -92,4 +97,28 @@ export function computeAllSkillProficiencies(
     ...classChosenSkills,
   ])
   return [...granted]
+}
+
+/**
+ * Spell keys granted automatically by the chosen subclass at character level
+ * (e.g. a Cleric domain's bonus cantrip and always-prepared domain spells).
+ * These may fall outside the class's normal spell list and don't count
+ * against its known/prepared limits.
+ */
+export function computeGrantedSpellKeys(
+  subclass: SubclassDefinition | null,
+  level = 1,
+): string[] {
+  return subclass?.grantedSpellsByLevel[level] ?? []
+}
+
+/**
+ * Merges the player-chosen spells with the ones granted automatically by the
+ * subclass, for display on the final character sheet.
+ */
+export function computeKnownSpellKeys(
+  selectedSpells: string[],
+  subclass: SubclassDefinition | null,
+): string[] {
+  return [...new Set([...selectedSpells, ...computeGrantedSpellKeys(subclass)])]
 }

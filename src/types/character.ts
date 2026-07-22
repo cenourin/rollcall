@@ -73,6 +73,10 @@ export interface SubclassDefinition {
   key: string
   hasSpellcasting: boolean
   features: ClassFeature[]
+  /** spell keys (into SPELLS) granted automatically at the given class level — always
+   * known/prepared, don't count against the class's normal spell limits, and may fall
+   * outside the class's normal spell list (e.g. a Cleric domain granting a Wizard spell) */
+  grantedSpellsByLevel: Record<number, string[]>
 }
 
 /**
