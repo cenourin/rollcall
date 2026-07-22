@@ -1,0 +1,343 @@
+{
+  "app": {
+    "name": "RollCall"
+  },
+  "common": {
+    "close": "Close"
+  },
+  "language": {
+    "pt-BR": "Português (Brasil)",
+    "en": "English"
+  },
+  "ability": {
+    "str": "Strength",
+    "dex": "Dexterity",
+    "con": "Constitution",
+    "int": "Intelligence",
+    "wis": "Wisdom",
+    "cha": "Charisma"
+  },
+  "abilityHint": {
+    "str": "Melee attacks, Athletics",
+    "dex": "AC, initiative, ranged attacks, Stealth",
+    "con": "Hit points",
+    "int": "Investigation, Arcana, Wizard spells",
+    "wis": "Perception, Insight, Cleric and Druid spells",
+    "cha": "Persuasion, Intimidation, Bard, Warlock and Sorcerer spells"
+  },
+  "size": {
+    "small": "Small",
+    "medium": "Medium"
+  },
+  "skill": {
+    "acrobatics": "Acrobatics",
+    "animalHandling": "Animal Handling",
+    "arcana": "Arcana",
+    "athletics": "Athletics",
+    "deception": "Deception",
+    "history": "History",
+    "insight": "Insight",
+    "intimidation": "Intimidation",
+    "investigation": "Investigation",
+    "medicine": "Medicine",
+    "nature": "Nature",
+    "perception": "Perception",
+    "performance": "Performance",
+    "persuasion": "Persuasion",
+    "religion": "Religion",
+    "sleightOfHand": "Sleight of Hand",
+    "stealth": "Stealth",
+    "survival": "Survival"
+  },
+  "race": {
+    "human": {
+      "name": "Human",
+      "traits": ["Versatility: +1 to every ability score"],
+      "languages": ["Common", "One language of your choice"]
+    },
+    "elf": {
+      "name": "Elf",
+      "traits": [
+        "Darkvision (60 ft.)",
+        "Fey Ancestry: advantage against being charmed, immune to magical sleep",
+        "Trance: rests 4 hours instead of 8"
+      ],
+      "languages": ["Common", "Elvish"]
+    },
+    "dwarf": {
+      "name": "Dwarf",
+      "traits": [
+        "Darkvision (60 ft.)",
+        "Dwarven Resilience: advantage against poison, resistance to poison damage",
+        "Dwarven Combat Training: proficiency with battleaxe, handaxe, light hammer, and warhammer",
+        "Stonecunning"
+      ],
+      "languages": ["Common", "Dwarvish"]
+    },
+    "halfling": {
+      "name": "Halfling",
+      "traits": [
+        "Lucky: reroll 1s on a d20",
+        "Brave: advantage against being frightened",
+        "Halfling Nimbleness: can move through the space of a larger creature"
+      ],
+      "languages": ["Common", "Halfling"]
+    }
+  },
+  "class": {
+    "fighter": {
+      "name": "Fighter",
+      "features": ["Fighting Style", "Second Wind"],
+      "armorProficiencies": ["All armor", "Shields"],
+      "weaponProficiencies": ["Simple weapons", "Martial weapons"],
+      "toolProficiencies": [],
+      "equipment": {
+        "a": {
+          "label": "Chain mail + longsword and shield",
+          "items": ["Chain mail", "Longsword", "Shield", "Explorer's pack"]
+        },
+        "b": {
+          "label": "Leather armor + longbow",
+          "items": ["Leather armor", "Longbow", "20 arrows", "Explorer's pack"]
+        }
+      }
+    },
+    "cleric": {
+      "name": "Cleric",
+      "features": ["Spellcasting", "Divine Domain"],
+      "armorProficiencies": ["Light armor", "Medium armor", "Shields"],
+      "weaponProficiencies": ["Simple weapons"],
+      "toolProficiencies": [],
+      "equipment": {
+        "a": {
+          "label": "Mace + chain mail",
+          "items": ["Mace", "Chain mail", "Shield", "Holy symbol"]
+        },
+        "b": {
+          "label": "Longsword + leather armor",
+          "items": ["Longsword", "Leather armor", "Shield", "Holy symbol"]
+        }
+      }
+    },
+    "rogue": {
+      "name": "Rogue",
+      "features": ["Sneak Attack", "Expertise", "Thieves' Cant"],
+      "armorProficiencies": ["Light armor"],
+      "weaponProficiencies": ["Simple weapons", "Hand crossbows", "Longswords", "Rapiers", "Shortswords"],
+      "toolProficiencies": ["Thieves' tools"],
+      "equipment": {
+        "a": {
+          "label": "Rapier + shortbow",
+          "items": ["Rapier", "Shortbow", "20 arrows", "Thieves' tools", "Burglar's pack"]
+        },
+        "b": {
+          "label": "Shortsword + shortsword",
+          "items": ["Shortsword", "Shortsword", "Thieves' tools", "Burglar's pack"]
+        }
+      }
+    },
+    "wizard": {
+      "name": "Wizard",
+      "features": ["Spellcasting", "Arcane Recovery"],
+      "armorProficiencies": [],
+      "weaponProficiencies": ["Dagger", "Dart", "Sling", "Quarterstaff", "Light crossbow"],
+      "toolProficiencies": [],
+      "equipment": {
+        "a": {
+          "label": "Quarterstaff + spellbook",
+          "items": ["Quarterstaff", "Spellbook", "Arcane component pouch"]
+        },
+        "b": {
+          "label": "Dagger + spellbook",
+          "items": ["Dagger", "Spellbook", "Arcane component pouch"]
+        }
+      }
+    }
+  },
+  "background": {
+    "acolyte": {
+      "name": "Acolyte",
+      "toolProficiencies": [],
+      "equipment": [
+        "Holy symbol",
+        "Prayer book",
+        "Incense (5)",
+        "Vestments",
+        "Common clothes",
+        "Pouch with 15 gp"
+      ],
+      "feature": {
+        "name": "Shelter of the Faithful",
+        "description": "You and your companions can receive free healing and care at temples, shrines, and other establishments of your faith."
+      }
+    },
+    "criminal": {
+      "name": "Criminal",
+      "toolProficiencies": ["Thieves' tools", "One gaming set of your choice"],
+      "equipment": ["Crowbar", "Dark common clothes with hood", "Pouch with 15 gp"],
+      "feature": {
+        "name": "Criminal Contact",
+        "description": "You have a reliable contact who acts as your liaison to a network of other criminals."
+      }
+    },
+    "sage": {
+      "name": "Sage",
+      "toolProficiencies": [],
+      "equipment": [
+        "Bottle of black ink",
+        "Quill",
+        "Small knife",
+        "Letter from a dead colleague",
+        "Common clothes",
+        "Pouch with 10 gp"
+      ],
+      "feature": {
+        "name": "Researcher",
+        "description": "When you attempt to learn something, you often know where and from whom you can obtain it, even if you don't already know the answer."
+      }
+    },
+    "soldier": {
+      "name": "Soldier",
+      "toolProficiencies": ["One gaming set of your choice", "Land vehicles"],
+      "equipment": [
+        "Insignia of rank",
+        "Trophy from a fallen enemy",
+        "Set of bone dice or deck of cards",
+        "Common clothes",
+        "Pouch with 10 gp"
+      ],
+      "feature": {
+        "name": "Military Rank",
+        "description": "You have a military rank recognized by soldiers and veterans of similar forces."
+      }
+    }
+  },
+  "spell": {
+    "guidance": { "name": "Guidance", "description": "Touch a willing creature and grant 1d4 to one ability check of its choice before the spell ends." },
+    "light": { "name": "Light", "description": "A touched object sheds bright light in a 20-foot radius for 1 hour." },
+    "sacredFlame": { "name": "Sacred Flame", "description": "Flame-like radiance descends on a creature you can see, dealing radiant damage; the target gains no benefit from cover." },
+    "spareTheDying": { "name": "Spare the Dying", "description": "Touch a creature with 0 hit points to stabilize it." },
+    "thaumaturgy": { "name": "Thaumaturgy", "description": "You manifest a minor wonder, a sign of supernatural power, such as booming your voice or rattling nearby doors." },
+    "bless": { "name": "Bless", "description": "Up to three creatures of your choice add 1d4 to attack rolls and saving throws for the duration." },
+    "cureWounds": { "name": "Cure Wounds", "description": "A creature you touch regains hit points equal to 1d8 + your spellcasting ability modifier." },
+    "guidingBolt": { "name": "Guiding Bolt", "description": "A flash of light streaks toward a creature, dealing radiant damage and granting advantage on the next attack against it." },
+    "healingWord": { "name": "Healing Word", "description": "A creature of your choice within range regains hit points equal to 1d4 + your spellcasting ability modifier." },
+    "sanctuary": { "name": "Sanctuary", "description": "A protected creature forces attackers to make a Wisdom saving throw before targeting it directly." },
+    "shieldOfFaith": { "name": "Shield of Faith", "description": "A shimmering field grants +2 AC to a creature of your choice." },
+    "fireBolt": { "name": "Fire Bolt", "description": "You hurl a mote of fire at a creature or object, dealing fire damage." },
+    "mageHand": { "name": "Mage Hand", "description": "A spectral hand appears and can manipulate light objects at range." },
+    "minorIllusion": { "name": "Minor Illusion", "description": "You create a sound or an illusory image of an object that lasts for 1 minute." },
+    "prestidigitation": { "name": "Prestidigitation", "description": "A minor magical trick: light a candle, clean a small object, or create a harmless sensory effect." },
+    "rayOfFrost": { "name": "Ray of Frost", "description": "A ray of blue-white light streaks toward a creature, dealing cold damage and reducing its speed." },
+    "burningHands": { "name": "Burning Hands", "description": "A cone of flame sweeps out from your hands, dealing fire damage to all creatures in the area." },
+    "charmPerson": { "name": "Charm Person", "description": "You attempt to charm a humanoid you can see, making it friendly toward you." },
+    "detectMagic": { "name": "Detect Magic", "description": "You sense the presence of magic within 30 feet of you for the duration." },
+    "magicMissile": { "name": "Magic Missile", "description": "Three darts of magical force strike creatures of your choice, each dealing force damage." },
+    "shield": { "name": "Shield", "description": "An invisible barrier grants +5 AC until the start of your next turn, including against the triggering attack." },
+    "sleep": { "name": "Sleep", "description": "This spell sends creatures into a magical slumber, starting with the one with the fewest hit points." },
+    "mageArmor": { "name": "Mage Armor", "description": "A protective magical force surrounds a willing, unarmored creature, granting AC equal to 13 + its Dexterity modifier." }
+  },
+  "wizard": {
+    "characterName": "Character Name",
+    "stepperNav": "Wizard steps",
+    "race": {
+      "size": "Size"
+    },
+    "steps": {
+      "race": "Race",
+      "class": "Class",
+      "subclass": "Subclass",
+      "background": "Background",
+      "abilityScores": "Ability Scores",
+      "skills": "Skills",
+      "equipment": "Equipment",
+      "spells": "Spells",
+      "finalSheet": "Final Sheet"
+    },
+    "nav": {
+      "back": "Back",
+      "next": "Next",
+      "finish": "Finish",
+      "save": "Save and generate link",
+      "saving": "Saving...",
+      "saveError": "Could not save. Please try again."
+    },
+    "classDetails": {
+      "viewDetails": "View details",
+      "hitDie": "Hit die",
+      "savingThrows": "Saving throws",
+      "armorProficiencies": "Armor",
+      "weaponProficiencies": "Weapons",
+      "toolProficiencies": "Tools",
+      "skillChoices": "Skills (choose {{count}})",
+      "features": "Features",
+      "level": "Level {{level}}",
+      "resources": "Exclusive resources",
+      "minLevel": "min. level {{level}}",
+      "subclasses": "Subclasses"
+    },
+    "backgroundDetails": {
+      "languages": "+{{count}} languages of your choice"
+    },
+    "subclass": {
+      "instructions": "Choose a subclass of {{className}}. It only comes into play at higher levels, but you can plan your character ahead of time.",
+      "spellcasting": "Grants spellcasting",
+      "classSectionLabel": "Class"
+    },
+    "abilityScores": {
+      "instructions": "Click a value, then click the ability you want to assign it to. Click a filled ability again to release its value."
+    },
+    "skills": {
+      "instructions": "Choose {{count}} skills from {{className}}.",
+      "selected": "{{selected}}/{{limit}} selected",
+      "grantedByRace": "Granted by race",
+      "grantedByBackground": "Granted by background"
+    },
+    "equipment": {
+      "classEquipment": "Class equipment",
+      "backgroundEquipment": "Background equipment",
+      "gold": "Gold",
+      "choice": "{{n}}. Choice",
+      "granted": "Automatically included"
+    },
+    "spells": {
+      "cantrips": "Cantrips",
+      "level1": "1st-Level Spells",
+      "chooseCantrips": "Choose {{count}} cantrips",
+      "chooseLevel1": "Choose {{count}} 1st-level spells",
+      "selected": "{{selected}}/{{limit}} selected",
+      "limitReached": "Limit reached",
+      "grantedBySubclass": "Granted by {{subclass}}",
+      "ritual": "Ritual",
+      "concentration": "Concentration"
+    },
+    "finalSheet": {
+      "level": "Level",
+      "hp": "HP",
+      "ac": "AC",
+      "initiative": "Initiative",
+      "speed": "Speed",
+      "proficiencyBonus": "Proficiency Bonus",
+      "passivePerception": "Passive Perception",
+      "savingThrows": "Saving Throws",
+      "skills": "Skills",
+      "equipment": "Equipment",
+      "traits": "Traits",
+      "features": "Features",
+      "spells": "Spells",
+      "spellSaveDc": "Spell Save DC",
+      "spellAttackBonus": "Spell Attack Bonus",
+      "background": "Background",
+      "proficient": "Proficient"
+    }
+  },
+  "characterPage": {
+    "loading": "Loading character...",
+    "notFound": "Character not found. Check the link.",
+    "error": "Could not load the character.",
+    "currentHp": "Current HP",
+    "saving": "Saving...",
+    "saved": "Saved",
+    "saveError": "Error saving"
+  }
+}
