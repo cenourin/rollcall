@@ -1,0 +1,119 @@
+.character-sheet__header {
+  border-bottom: 2px solid var(--color-primary);
+  padding-bottom: 1rem;
+}
+
+.character-sheet__header h2 {
+  color: var(--color-text);
+}
+
+.character-sheet__stats,
+.character-sheet__abilities {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 0.75rem;
+}
+
+.stat-tile {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.stat-tile__icon {
+  color: var(--color-primary);
+}
+
+.stat-tile__label {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.stat-tile__value {
+  /* stats/attributes are explicitly excluded from the display font in identidade-visual.md */
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: var(--color-primary);
+}
+
+.character-sheet__columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.character-sheet__columns h3,
+.character-sheet section h3 {
+  color: var(--color-text);
+  font-size: 1.1rem;
+}
+
+/* magical/narrative content per identidade-visual.md — lighter text variant for contrast */
+.character-sheet__spells h3 {
+  color: var(--color-magical-text);
+}
+
+.character-sheet__spell-group + .character-sheet__spell-group {
+  margin-top: 1rem;
+}
+
+.proficiency-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.proficiency-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.3rem 0.5rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+}
+
+.proficiency-row--proficient {
+  background: color-mix(in srgb, var(--color-primary) 12%, transparent);
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.proficiency-row__name {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.proficiency-row__icon-slot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  flex-shrink: 0;
+  color: var(--color-primary);
+}
+
+.proficiency-row__value {
+  font-variant-numeric: tabular-nums;
+}
+
+.spell-option--static {
+  cursor: default;
+}
+
+.spell-option--static:hover {
+  border-color: var(--color-border);
+}

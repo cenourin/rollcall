@@ -1,0 +1,177 @@
+.wizard-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  max-width: 960px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 1.5rem;
+}
+
+.wizard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.wizard-brand {
+  font-size: 1.75rem;
+  color: var(--color-primary);
+  margin: 0;
+}
+
+.language-switcher {
+  border-radius: 6px;
+  padding: 0.4rem 0.6rem;
+}
+
+.wizard-timeline {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem;
+}
+
+.wizard-timeline__item {
+  position: relative;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  transition: opacity 0.2s ease;
+}
+
+.wizard-timeline__item:not(.wizard-timeline__item--active):not(.wizard-timeline__item--done) {
+  opacity: 0.55;
+}
+
+.wizard-timeline__item::before {
+  content: '';
+  position: absolute;
+  top: 15px;
+  left: -50%;
+  width: 100%;
+  height: 2px;
+  background: var(--color-border);
+  z-index: 0;
+}
+
+.wizard-timeline__item:first-child::before {
+  content: none;
+}
+
+.wizard-timeline__item--done::before,
+.wizard-timeline__item--active::before {
+  background: var(--color-primary);
+}
+
+.wizard-timeline__button {
+  position: relative;
+  z-index: 1;
+  background: transparent;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0;
+  color: var(--color-text-muted);
+}
+
+.wizard-timeline__circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-surface);
+  border: 2px solid var(--color-border);
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.wizard-timeline__item--done .wizard-timeline__circle {
+  background: var(--color-success);
+  border-color: var(--color-success);
+  color: var(--color-primary-ink);
+}
+
+.wizard-timeline__item--active .wizard-timeline__circle {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  box-shadow:
+    0 0 0 4px color-mix(in srgb, var(--color-primary) 25%, transparent),
+    0 0 16px 2px color-mix(in srgb, var(--color-primary) 55%, transparent);
+}
+
+.wizard-timeline__label {
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+.wizard-timeline__item--active .wizard-timeline__label {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.wizard-timeline__button:not(:disabled) {
+  cursor: pointer;
+}
+
+.wizard-timeline__button:not(:disabled):hover .wizard-timeline__circle {
+  border-color: var(--color-primary);
+}
+
+.wizard-timeline__button:disabled {
+  cursor: not-allowed;
+}
+
+.wizard-content {
+  flex: 1;
+}
+
+.wizard-nav {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 1.5rem;
+  margin-top: 1.5rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  border: none;
+  border-radius: 8px;
+  padding: 0.65rem 1.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.btn--primary {
+  background: var(--color-primary);
+  color: var(--color-primary-ink);
+}
+
+.btn--secondary {
+  background: transparent;
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+}
+
+.btn--danger {
+  background: var(--color-danger);
+  color: var(--color-text);
+}

@@ -1,0 +1,157 @@
+import { useTranslation } from 'react-i18next'
+import { CLASSES } from '../../data/classes'
+import { RACES } from '../../data/races'
+import { SPELLS } from '../../data/spells'
+import {
+  computeFinalAbilityScores,
+  computeGrantedSpellKeys,
+  computePreparedSpellCount,
+} from '../../domain/calculations'
+import { useWizard } from '../WizardContext'
+import './steps.css'
+
+export function SpellsStep() {
+  const { t } = useTranslation()
+  const { character, dispatch } = useWizard()
+  const classDef = CLASSES.find((c) => c.key === character.classKey)
+  const race = RACES.find((r) => r.key === character.raceKey)
+  const subclass = classDef?.subclasses.find((s) => s.key === character.subclassKey) ?? null
+  const spellcasting = classDef?.spellcasting
+
+  if (!classDef || !spellcasting) return null
+
+  const grantedKeys = new Set(computeGrantedSpellKeys(subclass))
+  const grantedSpellName = subclass
+    ? t(`class.${classDef.key}.subclasses.${subclass.key}.name`)
+    : ''
+
+  const cantrips = SPELLS.filter(
+    (s) => s.level === 0 && (s.classes.includes(classDef.key) || grantedKeys.has(s.key)),
+  )
+  const level1Spells = SPELLS.filter(
+    (s) => s.level === 1 && (s.classes.includes(classDef.key) || grantedKeys.has(s.key)),
+  )
+  const selectedCantrips = character.selectedSpells.filter((key) =>
+    cantrips.some((c) => c.key === key),
+  )
+  const selectedLevel1 = character.selectedSpells.filter((key) =>
+    level1Spells.some((s) => s.key === key),
+  )
+
+  const level1Limit =
+    spellcasting.spellSelectionMode === 'preparedFromFull'
+      ? computePreparedSpellCount(
+          computeFinalAbilityScores(character.abilityScores, race?.abilityBonuses ?? {})[
+            spellcasting.ability
+          ],
+          1,
+        )
+      : spellcasting.spellsKnownOrPreparedCount!
+
+  function toggle(spellKey: string, group: 'cantrip' | 'level1') {
+    const isSelected = character.selectedSpells.includes(spellKey)
+    if (isSelected) {
+      dispatch({ type: 'TOGGLE_SPELL', spellKey })
+      return
+    }
+    const limit = group === 'cantrip' ? spellcasting!.cantripsKnown : level1Limit
+    const currentCount = group === 'cantrip' ? selectedCantrips.length : selectedLevel1.length
+    if (currentCount >= limit) return
+    dispatch({ type: 'TOGGLE_SPELL', spellKey })
+  }
+
+  function renderSpellGroup(
+    spells: typeof cantrips,
+    group: 'cantrip' | 'level1',
+    titleKey: string,
+    instructionsKey: string,
+    limit: number,
+    selectedCount: number,
+  ) {
+    const limitReached = selectedCount >= limit
+    return (
+      <div>
+        <div className="spell-group__header">
+          <h3>{t(titleKey)}</h3>
+          <span
+            className={'spell-count-badge' + (limitReached ? ' spell-count-badge--full' : '')}
+          >
+            {t('wizard.spells.selected', { selected: selectedCount, limit })}
+          </span>
+        </div>
+        <p className="helper-text">{t(instructionsKey, { count: limit })}</p>
+        <div className="spell-list">
+          {spells.map((spell) => {
+            const granted = grantedKeys.has(spell.key)
+            const selected = granted || character.selectedSpells.includes(spell.key)
+            const disabled = granted || (!selected && limitReached)
+            const metaParts = [
+              t(`spellSchool.${spell.school}`),
+              t(`spell.${spell.key}.castingTime`),
+              t(`spell.${spell.key}.range`),
+            ].filter(Boolean)
+            return (
+              <label
+                key={spell.key}
+                className={
+                  'spell-option' +
+                  (selected ? ' spell-option--selected' : '') +
+                  (disabled ? ' spell-option--disabled' : '')
+                }
+              >
+                <input
+                  type="checkbox"
+                  checked={selected}
+                  disabled={disabled}
+                  onChange={() => toggle(spell.key, group)}
+                />
+                <span className="spell-option__body">
+                  <span className="spell-option__title">
+                    <strong>{t(`spell.${spell.key}.name`)}</strong>
+                    {granted && (
+                      <span className="spell-tag">
+                        {t('wizard.spells.grantedBySubclass', { subclass: grantedSpellName })}
+                      </span>
+                    )}
+                    {spell.ritual && <span className="spell-tag">{t('wizard.spells.ritual')}</span>}
+                    {spell.concentration && (
+                      <span className="spell-tag">{t('wizard.spells.concentration')}</span>
+                    )}
+                  </span>
+                  <span className="spell-option__meta">{metaParts.join(' · ')}</span>
+                  <span className="spell-option__description">
+                    {t(`spell.${spell.key}.description`)}
+                  </span>
+                </span>
+              </label>
+            )
+          })}
+        </div>
+      </div>
+    )
+  }
+
+  return (
+    <div className="step">
+      <h2>{t('wizard.steps.spells')}</h2>
+
+      {renderSpellGroup(
+        cantrips,
+        'cantrip',
+        'wizard.spells.cantrips',
+        'wizard.spells.chooseCantrips',
+        spellcasting.cantripsKnown,
+        selectedCantrips.length,
+      )}
+
+      {renderSpellGroup(
+        level1Spells,
+        'level1',
+        'wizard.spells.level1',
+        'wizard.spells.chooseLevel1',
+        level1Limit,
+        selectedLevel1.length,
+      )}
+    </div>
+  )
+}
