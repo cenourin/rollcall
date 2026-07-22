@@ -6,17 +6,18 @@ Essa identidade combina com uma UI de fantasia medieval contemporânea: atmosfer
 
 Use uma interface predominantemente escura:
 
-- Fundo geral: #1C1A1A
-- Superfícies e cards: #3D393C
-- Texto principal: #F3EFE6
-- Texto secundário: cinza-claro
-- Laranja #D3793C: ações principais, progresso e destaques
-- Magenta #B23F6E: elementos mágicos, narrativos ou sociais
-- Roxo #3F0F3C: campanhas, mistério e áreas especiais
-- Vermelho #991A1A: perigo, dano, exclusão e alertas
-- Verde-claro #96D4C6: cura, sucesso, disponibilidade e status positivos
+- Fundo geral (Ink Black): #051414
+- Superfícies e cards (Carbon Black): #10201C
+- Borda (Hunter Green): #4C5F45
+- Texto principal (Lemon Chiffon): #E5E7BC
+- Texto secundário (Tan): #D9B384
+- Muted Olive #91B874: ações principais, progresso e destaques
+- Azul-safira #2E5FA3 (fundo) / #6FA0E0 (texto): elementos mágicos, narrativos ou sociais
+- Pine Teal #304F3D: campanhas, mistério e áreas especiais
+- Reddish Brown #8C5039: perigo, dano, exclusão e alertas
+- Muted Olive #AAB16D: cura, sucesso, disponibilidade e status positivos
 
-O laranja deve ser o CTA principal. O vermelho não deve ser usado como cor comum de botão, porque o usuário o interpreta como erro ou ação destrutiva.
+O Muted Olive (#91B874) deve ser o CTA principal. O Reddish Brown não deve ser usado como cor comum de botão, porque o usuário o interpreta como erro ou ação destrutiva. O azul-safira tem duas variantes propositais: o tom mais escuro (#2E5FA3) funciona como fundo de badge/chip, mas falha contraste como texto — para texto sobre fundo escuro, use a variante clara (#6FA0E0). Não há cor azul/roxa entre os tons naturais desta paleta; o azul-safira foi mantido de propósito para diferenciar o acento "mágico" do verde usado como cor de ação.
 
 ### Tipografia
 
