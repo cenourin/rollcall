@@ -1,0 +1,23 @@
+.character-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.character-page__status {
+  padding: 2rem;
+  text-align: center;
+}
+
+.character-page__hp-editor {
+  flex-direction: row;
+  align-items: center;
+  max-width: none;
+}
+
+.character-page__save-status {
+  min-height: 1.2em;
+}
