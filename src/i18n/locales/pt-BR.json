@@ -50,51 +50,193 @@
     "survival": "Sobrevivência"
   },
   "race": {
-    "human": {
-      "name": "Humano",
+    "anao_da_colina": {
+      "name": "Anão da Colina",
       "traits": [
-        "Versatilidade: +1 em todos os atributos"
-      ],
-      "languages": [
-        "Comum",
-        "Um idioma à sua escolha"
-      ]
-    },
-    "elf": {
-      "name": "Elfo",
-      "traits": [
-        "Visão no Escuro (18m)",
-        "Ancestralidade Feérica: vantagem contra ser enfeitiçado, imune a sono mágico",
-        "Transe: descansa 4 horas em vez de 8"
-      ],
-      "languages": [
-        "Comum",
-        "Élfico"
-      ]
-    },
-    "dwarf": {
-      "name": "Anão",
-      "traits": [
-        "Visão no Escuro (18m)",
-        "Resiliência Anã: vantagem contra veneno, resistência a dano de veneno",
-        "Treinamento de Combate Anão: proficiência com machado de batalha, machadinha, martelo leve e maço de guerra",
-        "Conhecimento da Pedra"
+        "Visão no Escuro: Acostumado à vida subterrânea, você tem uma visão superior no escuro e na penumbra.",
+        "Resiliência Anã: Você possui vantagem em testes de resistência contra venenos e resistência contra dano de veneno.",
+        "Treinamento Anão em Combate: Você tem proficiência com machados de batalha, machadinhas, martelos leves e martelos de guerra.",
+        "Proficiência com Ferramentas: Você tem proficiência em uma ferramenta de artesão à sua escolha entre: ferramentas de ferreiro, suprimentos de cervejeiro ou ferramentas de pedreiro.",
+        "Especialização em Rochas: Sempre que você realizar um teste de Inteligência (História) relacionado à origem de um trabalho em pedra, você é considerado proficiente na perícia História e adiciona o dobro do seu bônus de proficiência ao teste, ao invés do seu bônus de proficiência normal.",
+        "Tenacidade Anã: Seu máximo de pontos de vida aumenta em 1, e cada vez que o anão da colina sobe um nível, ele recebe 1 ponto de vida adicional."
       ],
       "languages": [
         "Comum",
         "Anão"
       ]
     },
-    "halfling": {
-      "name": "Halfling",
+    "anao_da_montanha": {
+      "name": "Anão da Montanha",
       "traits": [
-        "Sortudo: rerrola 1s em testes de d20",
-        "Bravura: vantagem contra amedrontado",
-        "Agilidade Halfling: pode se mover através do espaço de criaturas maiores"
+        "Visão no Escuro: Acostumado à vida subterrânea, você tem uma visão superior no escuro e na penumbra.",
+        "Resiliência Anã: Você possui vantagem em testes de resistência contra venenos e resistência contra dano de veneno.",
+        "Treinamento Anão em Combate: Você tem proficiência com machados de batalha, machadinhas, martelos leves e martelos de guerra.",
+        "Proficiência com Ferramentas: Você tem proficiência em uma ferramenta de artesão à sua escolha entre: ferramentas de ferreiro, suprimentos de cervejeiro ou ferramentas de pedreiro.",
+        "Especialização em Rochas: Sempre que você realizar um teste de Inteligência (História) relacionado à origem de um trabalho em pedra, você é considerado proficiente na perícia História e adiciona o dobro do seu bônus de proficiência ao teste, ao invés do seu bônus de proficiência normal.",
+        "Treinamento Anão com Armaduras: Você adquire proficiência em armaduras leves e médias."
+      ],
+      "languages": [
+        "Comum",
+        "Anão"
+      ]
+    },
+    "alto_elfo": {
+      "name": "Alto Elfo",
+      "traits": [
+        "Visão no Escuro: Acostumado às florestas crepusculares e ao céu noturno, você possui uma visão superior em condições de escuridão e na penumbra.",
+        "Sentidos Aguçados: Você tem proficiência na perícia Percepção.",
+        "Ancestral Feérico: Você tem vantagem nos testes de resistência para resistir a ser enfeitiçado e magias não podem colocá-lo para dormir.",
+        "Transe: Elfos não precisam dormir.",
+        "Treinamento Élfico com Armas: Você possui proficiência com espadas longas, espadas curtas, arcos longos e arcos curtos.",
+        "Truque: Você conhece um truque, à sua escolha, da lista de truques do mago.",
+        "Idioma Adicional: Você pode falar, ler e escrever um idioma adicional à sua escolha."
+      ],
+      "languages": [
+        "Comum",
+        "Élfico"
+      ]
+    },
+    "elfo_da_floresta": {
+      "name": "Elfo da Floresta",
+      "traits": [
+        "Visão no Escuro: Acostumado às florestas crepusculares e ao céu noturno, você possui uma visão superior em condições de escuridão e na penumbra.",
+        "Sentidos Aguçados: Você tem proficiência na perícia Percepção.",
+        "Ancestral Feérico: Você tem vantagem nos testes de resistência para resistir a ser enfeitiçado e magias não podem colocá-lo para dormir.",
+        "Transe: Elfos não precisam dormir.",
+        "Treinamento Élfico com Armas: Você possui proficiência com espadas longas, espadas curtas, arcos longos e arcos curtos.",
+        "Pés Ligeiros: Seu deslocamento base de caminhada aumenta para 10,5 metros.",
+        "Máscara da Natureza: Você pode tentar se esconder mesmo quando você está apenas levemente obscurecido por folhagem, chuva forte, neve caindo, névoa ou outro fenômeno natural."
+      ],
+      "languages": [
+        "Comum",
+        "Élfico"
+      ]
+    },
+    "elfo_negro": {
+      "name": "Elfo Negro (Drow)",
+      "traits": [
+        "Visão no Escuro: Acostumado às florestas crepusculares e ao céu noturno, você possui uma visão superior em condições de escuridão e na penumbra.",
+        "Sentidos Aguçados: Você tem proficiência na perícia Percepção.",
+        "Ancestral Feérico: Você tem vantagem nos testes de resistência para resistir a ser enfeitiçado e magias não podem colocá-lo para dormir.",
+        "Transe: Elfos não precisam dormir.",
+        "Visão no Escuro Superior: Sua visão no escuro tem alcance de 36 metros de raio.",
+        "Sensibilidade à Luz Solar: Você possui desvantagem nas jogadas de ataque e testes de Sabedoria (Percepção) relacionados a visão quando você, o alvo do seu ataque, ou qualquer coisa que você está tentando perceber, esteja sob luz solar direta.",
+        "Magia Drow: Você possui o truque globos de luz.",
+        "Treinamento Drow com Armas: Você possui proficiência com rapieiras, espadas curtas e bestas de mão."
+      ],
+      "languages": [
+        "Comum",
+        "Élfico"
+      ]
+    },
+    "halfling_pes_leves": {
+      "name": "Halfling Pés-Leves",
+      "traits": [
+        "Sortudo: Quando você obtiver um 1 natural em uma jogada de ataque, teste de habilidade ou teste de resistência, você pode jogar de novo o dado e deve utilizar o novo resultado.",
+        "Bravura: Você tem vantagem em testes de resistência contra ficar amedrontado.",
+        "Agilidade Halfling: Você pode mover-se através do espaço de qualquer criatura que for de um tamanho maior que o seu.",
+        "Furtividade Natural: Você pode tentar se esconder mesmo quando possuir apenas a cobertura de uma criatura que for no mínimo um tamanho maior que o seu."
       ],
       "languages": [
         "Comum",
         "Halfling"
+      ]
+    },
+    "halfling_robusto": {
+      "name": "Halfling Robusto",
+      "traits": [
+        "Sortudo: Quando você obtiver um 1 natural em uma jogada de ataque, teste de habilidade ou teste de resistência, você pode jogar de novo o dado e deve utilizar o novo resultado.",
+        "Bravura: Você tem vantagem em testes de resistência contra ficar amedrontado.",
+        "Agilidade Halfling: Você pode mover-se através do espaço de qualquer criatura que for de um tamanho maior que o seu.",
+        "Resiliência dos Robustos: Você tem vantagem em testes de resistência contra veneno e tem resistência contra dano de veneno."
+      ],
+      "languages": [
+        "Comum",
+        "Halfling"
+      ]
+    },
+    "humano": {
+      "name": "Humano",
+      "traits": [],
+      "languages": [
+        "Comum",
+        "Um idioma adicional à sua escolha"
+      ]
+    },
+    "draconato": {
+      "name": "Draconato",
+      "traits": [
+        "Ancestral Dracônico: Você possui um ancestral dracônico.",
+        "Arma de Sopro: Você pode usar uma ação para exalar energia destrutiva, cujo tamanho, formato e tipo de dano são determinados pelo seu ancestral dracônico.",
+        "Resistência a Dano: Você possui resistência ao tipo de dano associado ao seu ancestral dracônico."
+      ],
+      "languages": [
+        "Comum",
+        "Dracônico"
+      ]
+    },
+    "gnomo_da_floresta": {
+      "name": "Gnomo da Floresta",
+      "traits": [
+        "Visão no Escuro: Acostumado à vida subterrânea, você tem uma visão superior no escuro e na penumbra.",
+        "Esperteza Gnômica: Você possui vantagem em todos os testes de resistência de Inteligência, Sabedoria e Carisma contra magia.",
+        "Ilusionista Nato: Você conhece o truque ilusão menor.",
+        "Falar com Bestas Pequenas: Através de sons e gestos, você pode comunicar ideias simples para Bestas pequenas ou menores."
+      ],
+      "languages": [
+        "Comum",
+        "Gnômico"
+      ]
+    },
+    "gnomo_das_rochas": {
+      "name": "Gnomo das Rochas",
+      "traits": [
+        "Visão no Escuro: Acostumado à vida subterrânea, você tem uma visão superior no escuro e na penumbra.",
+        "Esperteza Gnômica: Você possui vantagem em todos os testes de resistência de Inteligência, Sabedoria e Carisma contra magia.",
+        "Conhecimento de Artífice: Toda vez que você fizer um teste de Inteligência (História) relacionado a itens mágicos, objetos alquímicos ou mecanismos tecnológicos, você pode adicionar o dobro do seu bônus de proficiência, ao invés de qualquer bônus de proficiência que você normalmente use.",
+        "Engenhoqueiro: Você possui proficiência com ferramentas de engenhoqueiro."
+      ],
+      "languages": [
+        "Comum",
+        "Gnômico"
+      ]
+    },
+    "tiefling": {
+      "name": "Tiefling",
+      "traits": [
+        "Visão no Escuro: Graças a sua herança infernal, você tem uma visão superior no escuro e na penumbra.",
+        "Resistência Infernal: Você possui resistência a dano de fogo.",
+        "Legado Infernal: Você conhece o truque taumaturgia."
+      ],
+      "languages": [
+        "Comum",
+        "Infernal"
+      ]
+    },
+    "meio_elfo": {
+      "name": "Meio-Elfo",
+      "traits": [
+        "Visão no Escuro: Graças ao seu sangue élfico, você tem uma visão superior no escuro e na penumbra.",
+        "Ancestral Feérico: Você possui vantagem em testes de resistência contra encantamento e magia não pode colocar você pra dormir.",
+        "Versatilidade em Perícia: Você ganha proficiência em duas perícias, à sua escolha."
+      ],
+      "languages": [
+        "Comum",
+        "Élfico",
+        "Um idioma adicional à sua escolha"
+      ]
+    },
+    "meio_orc": {
+      "name": "Meio-Orc",
+      "traits": [
+        "Visão no Escuro: Graças ao seu sangue orc, você tem uma visão superior no escuro e na penumbra.",
+        "Ameaçador: Você adquire proficiência na perícia Intimidação.",
+        "Resistência Implacável: Quando você é reduzido a 0 pontos de vida mas não é completamente morto, você pode voltar para 1 ponto de vida.",
+        "Ataques Selvagens: Quando você atinge um ataque crítico com uma arma corpo-a-corpo, você pode rolar um dos dados de dano da arma mais uma vez e adicioná-lo ao dano extra causado pelo acerto crítico."
+      ],
+      "languages": [
+        "Comum",
+        "Orc"
       ]
     }
   },
@@ -5812,6 +5954,12 @@
     "classDetails": {
       "viewDetails": "Ver detalhes",
       "hitDie": "Dado de vida",
+      "primaryAbilities": "Habilidades primárias",
+      "armorAndWeapons": "Armas e armaduras",
+      "joiner": {
+        "and": "e",
+        "or": "ou"
+      },
       "savingThrows": "Testes de resistência",
       "armorProficiencies": "Armaduras",
       "weaponProficiencies": "Armas",
@@ -5855,6 +6003,7 @@
       "selected": "{{selected}}/{{limit}} selecionados",
       "limitReached": "Limite atingido",
       "grantedBySubclass": "Concedido por {{subclass}}",
+      "availableFromLevel": "{{subclass}} só ganha conjuração a partir do nível {{level}} — escolha aqui é planejamento, não uso imediato.",
       "ritual": "Ritual",
       "concentration": "Concentração"
     },

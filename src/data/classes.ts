@@ -5,6 +5,10 @@ export const CLASSES: ClassDefinition[] = [
   {
     "key": "barbaro",
     "hitDie": 12,
+    "primaryAbilities": [
+      "str",
+      "con"
+    ],
     "savingThrows": [
       "str",
       "con"
@@ -149,6 +153,10 @@ export const CLASSES: ClassDefinition[] = [
   {
     "key": "bardo",
     "hitDie": 8,
+    "primaryAbilities": [
+      "cha",
+      "dex"
+    ],
     "savingThrows": [
       "dex",
       "cha"
@@ -304,6 +312,9 @@ export const CLASSES: ClassDefinition[] = [
   {
     "key": "bruxo",
     "hitDie": 8,
+    "primaryAbilities": [
+      "cha"
+    ],
     "savingThrows": [
       "wis",
       "cha"
@@ -672,6 +683,9 @@ export const CLASSES: ClassDefinition[] = [
   {
     "key": "clerigo",
     "hitDie": 8,
+    "primaryAbilities": [
+      "wis"
+    ],
     "savingThrows": [
       "wis",
       "cha"
@@ -1119,6 +1133,9 @@ export const CLASSES: ClassDefinition[] = [
   {
     "key": "druida",
     "hitDie": 8,
+    "primaryAbilities": [
+      "wis"
+    ],
     "savingThrows": [
       "int",
       "wis"
@@ -1270,6 +1287,9 @@ export const CLASSES: ClassDefinition[] = [
   {
     "key": "feiticeiro",
     "hitDie": 6,
+    "primaryAbilities": [
+      "cha"
+    ],
     "savingThrows": [
       "con",
       "cha"
@@ -1436,6 +1456,10 @@ export const CLASSES: ClassDefinition[] = [
   {
     "key": "guerreiro",
     "hitDie": 10,
+    "primaryAbilities": [
+      "str",
+      "dex"
+    ],
     "savingThrows": [
       "str",
       "con"
@@ -1640,6 +1664,19 @@ export const CLASSES: ClassDefinition[] = [
       {
         "key": "cavaleiro_arcano",
         "hasSpellcasting": true,
+        "spellcasting": {
+          "ability": "int",
+          "grantedAtLevel": 3,
+          "cantripsKnown": 2,
+          "spellSlotsLevel1": 2,
+          "spellSelectionMode": "known",
+          "spellsKnownOrPreparedCount": 3,
+          "spellListClassKey": "mago",
+          "restrictedSchools": [
+            "abjuration",
+            "evocation"
+          ]
+        },
         "grantedSpellsByLevel": {},
         "features": [
           {
@@ -1700,6 +1737,9 @@ export const CLASSES: ClassDefinition[] = [
   {
     "key": "ladino",
     "hitDie": 8,
+    "primaryAbilities": [
+      "dex"
+    ],
     "savingThrows": [
       "dex",
       "int"
@@ -1859,6 +1899,19 @@ export const CLASSES: ClassDefinition[] = [
       {
         "key": "trapaceiro_arcano",
         "hasSpellcasting": true,
+        "spellcasting": {
+          "ability": "int",
+          "grantedAtLevel": 3,
+          "cantripsKnown": 3,
+          "spellSlotsLevel1": 2,
+          "spellSelectionMode": "known",
+          "spellsKnownOrPreparedCount": 3,
+          "spellListClassKey": "mago",
+          "restrictedSchools": [
+            "enchantment",
+            "illusion"
+          ]
+        },
         "grantedSpellsByLevel": {},
         "features": [
           {
@@ -1888,6 +1941,9 @@ export const CLASSES: ClassDefinition[] = [
   {
     "key": "mago",
     "hitDie": 6,
+    "primaryAbilities": [
+      "int"
+    ],
     "savingThrows": [
       "int",
       "wis"
@@ -2184,6 +2240,10 @@ export const CLASSES: ClassDefinition[] = [
   {
     "key": "monge",
     "hitDie": 8,
+    "primaryAbilities": [
+      "dex",
+      "wis"
+    ],
     "savingThrows": [
       "str",
       "dex"
@@ -2433,6 +2493,10 @@ export const CLASSES: ClassDefinition[] = [
   {
     "key": "paladino",
     "hitDie": 10,
+    "primaryAbilities": [
+      "str",
+      "cha"
+    ],
     "savingThrows": [
       "wis",
       "cha"
@@ -2700,6 +2764,10 @@ export const CLASSES: ClassDefinition[] = [
   {
     "key": "patrulheiro",
     "hitDie": 10,
+    "primaryAbilities": [
+      "dex",
+      "wis"
+    ],
     "savingThrows": [
       "str",
       "dex"

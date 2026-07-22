@@ -68,10 +68,26 @@ export interface ExclusiveResource {
   options: ExclusiveResourceOption[]
 }
 
+/**
+ * spellcasting granted by a "third-caster" subclass (Eldritch Knight, Arcane
+ * Trickster) rather than by the base class itself. RollCall lets these be
+ * planned from level 1 even though `grantedAtLevel` (3 in the SRD) means they
+ * aren't actually usable yet — see `isStepComplete` in wizard/validation.ts,
+ * which treats this spell selection as optional rather than required.
+ */
+export interface SubclassSpellcasting extends ClassSpellcasting {
+  grantedAtLevel: number
+  /** class whose spell list this subclass draws from, e.g. 'mago' for Eldritch Knight */
+  spellListClassKey: string
+  /** restricts the level 1+ spell list to these schools; cantrips are unrestricted per SRD */
+  restrictedSchools: SpellSchoolKey[]
+}
+
 /** text lives at class.<classKey>.subclasses.<key>.{name,description} and ...features.<featureKey>.* */
 export interface SubclassDefinition {
   key: string
   hasSpellcasting: boolean
+  spellcasting?: SubclassSpellcasting
   features: ClassFeature[]
   /** spell keys (into SPELLS) granted automatically at the given class level — always
    * known/prepared, don't count against the class's normal spell limits, and may fall
@@ -91,6 +107,8 @@ export interface EquipmentChoiceGroup {
 export interface ClassDefinition {
   key: string
   hitDie: number
+  /** key ability score(s) recommended for this class (PHB class table) — distinct from savingThrows */
+  primaryAbilities: AbilityKey[]
   savingThrows: AbilityKey[]
   /** count of translated proficiency-list entries at class.<key>.armorProficiencies etc, for display only */
   skillChoices: {

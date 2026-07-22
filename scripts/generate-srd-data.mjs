@@ -74,6 +74,18 @@ const ARMOR_CATEGORY_MAP = {
   'Escudo': 'shield',
 }
 
+const RACE_SIZE_MAP = {
+  'Pequeno': 'small',
+  'Médio': 'medium',
+}
+
+// race traits that grant an unconditional skill proficiency (e.g. Elf's Keen
+// Senses); most traits are flavor/not mechanically tracked by this wizard yet.
+const RACE_SKILL_GRANTS = {
+  'Sentidos Aguçados': 'perception',
+  'Ameaçador': 'intimidation',
+}
+
 const PROPERTY_BASE_MAP = {
   'acuidade': 'finesse',
   'alcance': 'reach',
@@ -96,6 +108,22 @@ const CLASS_SPELL_SLOTS_LVL1 = {
 const CLASS_SPELL_SELECTION_MODE = {
   bardo: 'known', bruxo: 'known', feiticeiro: 'known', mago: 'known',
   clerigo: 'preparedFromFull', druida: 'preparedFromFull',
+}
+// "Third-caster" subclasses (Eldritch Knight, Arcane Trickster) grant spellcasting
+// starting at SRD level 3, drawn from the Wizard list and restricted to specific
+// schools. Not present structurally in the source JSON (prose only), so hardcoded
+// here the same way CLASS_SPELL_SLOTS_LVL1 is — numbers are the SRD level-3 baseline.
+const THIRD_CASTER_SUBCLASS_SPELLCASTING = {
+  cavaleiro_arcano: {
+    ability: 'int', grantedAtLevel: 3, cantripsKnown: 2, spellSlotsLevel1: 2,
+    spellSelectionMode: 'known', spellsKnownOrPreparedCount: 3,
+    spellListClassKey: 'mago', restrictedSchools: ['abjuration', 'evocation'],
+  },
+  trapaceiro_arcano: {
+    ability: 'int', grantedAtLevel: 3, cantripsKnown: 3, spellSlotsLevel1: 2,
+    spellSelectionMode: 'known', spellsKnownOrPreparedCount: 3,
+    spellListClassKey: 'mago', restrictedSchools: ['enchantment', 'illusion'],
+  },
 }
 const SPELL_CLASS_NAME_TO_KEY = {
   'Bárbaro': 'barbaro', 'Bardo': 'bardo', 'Bruxo': 'bruxo', 'Clérigo': 'clerigo',
@@ -287,6 +315,9 @@ function buildClass(raw) {
   const subclasses = raw.subclasses.map((s) => ({
     key: s.id,
     hasSpellcasting: s.magias_de_subclasse.possui,
+    ...(THIRD_CASTER_SUBCLASS_SPELLCASTING[s.id]
+      ? { spellcasting: THIRD_CASTER_SUBCLASS_SPELLCASTING[s.id] }
+      : {}),
     grantedSpellsByLevel: Object.fromEntries(
       Object.entries(s.magias_de_subclasse.lista_por_nivel ?? {}).map(([level, names]) => [
         level,
@@ -323,6 +354,7 @@ function buildClass(raw) {
   const classDef = {
     key,
     hitDie: raw.dado_de_vida,
+    primaryAbilities: raw.habilidades_primarias.map(mapAbility),
     savingThrows: raw.testes_de_resistencia.map(mapAbility),
     skillChoices: { count: raw.proficiencias.pericias.escolhas, options: skillOptions },
     startingEquipment,
@@ -456,6 +488,123 @@ function buildArmor() {
   return { armors, i18n }
 }
 
+function mapRaceSize(categoria) {
+  const key = RACE_SIZE_MAP[categoria]
+  if (!key) throw new Error(`Unknown race size category: ${categoria}`)
+  return key
+}
+
+// sums named ability increases into a bonus map; "Todos os atributos" (Human)
+// applies to every ability, and player-chosen entries (e.g. Half-Elf's "two
+// abilities of your choice") are left for the player to apply manually since
+// this wizard has no free-choice ability picker yet.
+function buildRaceAbilityBonuses(increases) {
+  const bonuses = {}
+  for (const inc of increases) {
+    if (inc.atributo === 'Todos os atributos') {
+      for (const key of Object.values(ABILITY_MAP)) bonuses[key] = (bonuses[key] ?? 0) + inc.valor
+      continue
+    }
+    const key = ABILITY_MAP[inc.atributo]
+    if (key) bonuses[key] = (bonuses[key] ?? 0) + inc.valor
+  }
+  return bonuses
+}
+
+function mergeAbilityBonuses(base, extra) {
+  const merged = { ...base }
+  for (const [key, value] of Object.entries(extra)) merged[key] = (merged[key] ?? 0) + value
+  return merged
+}
+
+function firstSentence(text) {
+  const m = text.match(/^.*?[.!?](?=\s|$)/)
+  return (m ? m[0] : text).trim()
+}
+
+function raceTraitLine(trait) {
+  return `${trait.nome}: ${firstSentence(trait.descricao)}`
+}
+
+function raceSkillGrants(tracos) {
+  return tracos.map((t) => RACE_SKILL_GRANTS[t.nome]).filter(Boolean)
+}
+
+function raceLanguages(raw) {
+  const langs = [...raw.idiomas.fala]
+  for (let i = 0; i < raw.idiomas.escolhas; i++) langs.push('Um idioma adicional à sua escolha')
+  return langs
+}
+
+// subrace names already read naturally on their own for most races ("Alto
+// Elfo", "Anão da Colina"); only Halfling's subrace names ("Pés-Leves") need
+// the race name prefixed to read as a full race name.
+function raceDisplayName(raceName, subraceName) {
+  return subraceName.toLowerCase().includes(raceName.toLowerCase())
+    ? subraceName
+    : `${raceName} ${subraceName}`
+}
+
+// most subrace ids already embed the race id (anao_da_colina, alto_elfo);
+// only Halfling's ("pes_leves", "robusto") need it prefixed to stay unique
+// and self-describing as a standalone key.
+function raceEntryKey(raceId, subraceId) {
+  return subraceId.includes(raceId) ? subraceId : `${raceId}_${subraceId}`
+}
+
+function buildRaces() {
+  const raw = readJSON('racas.json')
+  const races = []
+  const i18n = {}
+
+  for (const race of raw) {
+    const baseAbilityBonuses = buildRaceAbilityBonuses(race.aumento_valor_habilidade)
+    const size = mapRaceSize(race.tamanho.categoria)
+    const languages = raceLanguages(race)
+    const baseTraits = race.tracos_raciais.map(raceTraitLine)
+    const skillProficiencies = raceSkillGrants(race.tracos_raciais)
+
+    const entries =
+      race.subracas.length === 0
+        ? [
+            {
+              key: race.id,
+              name: race.nome,
+              abilityBonuses: baseAbilityBonuses,
+              speed: race.deslocamento,
+              traits: baseTraits,
+            },
+          ]
+        : race.subracas.map((sub) => {
+            const speedOverride = sub.tracos.find((t) => t.detalhes?.deslocamento)?.detalhes
+              ?.deslocamento
+            return {
+              key: raceEntryKey(race.id, sub.id),
+              name: raceDisplayName(race.nome, sub.nome),
+              abilityBonuses: mergeAbilityBonuses(
+                baseAbilityBonuses,
+                buildRaceAbilityBonuses(sub.aumento_valor_habilidade),
+              ),
+              speed: speedOverride ?? race.deslocamento,
+              traits: [...baseTraits, ...sub.tracos.map(raceTraitLine)],
+            }
+          })
+
+    for (const entry of entries) {
+      races.push({
+        key: entry.key,
+        abilityBonuses: entry.abilityBonuses,
+        speed: entry.speed,
+        size,
+        ...(skillProficiencies.length ? { skillProficiencies } : {}),
+      })
+      i18n[entry.key] = { name: entry.name, traits: entry.traits, languages }
+    }
+  }
+
+  return { races, i18n }
+}
+
 function writeDataFile(fileName, typeName, constName, data) {
   const body =
     `// Auto-generated from json-classes/ by scripts/generate-srd-data.mjs — do not hand-edit.\n` +
@@ -477,12 +626,14 @@ function main() {
   const { backgrounds, i18n: backgroundI18n } = buildBackgrounds()
   const { weapons, i18n: weaponI18n } = buildWeapons()
   const { armors, i18n: armorI18n } = buildArmor()
+  const { races, i18n: raceI18n } = buildRaces()
 
   writeDataFile('classes.ts', 'ClassDefinition', 'CLASSES', classes)
   writeDataFile('spells.ts', 'SpellDefinition', 'SPELLS', spells)
   writeDataFile('backgrounds.ts', 'BackgroundDefinition', 'BACKGROUNDS', backgrounds)
   writeDataFile('weapons.ts', 'WeaponDefinition', 'WEAPONS', weapons)
   writeDataFile('armor.ts', 'ArmorDefinition', 'ARMORS', armors)
+  writeDataFile('races.ts', 'RaceDefinition', 'RACES', races)
 
   const localePath = path.join(ROOT, 'src/i18n/locales/pt-BR.json')
   const locale = JSON.parse(fs.readFileSync(localePath, 'utf8'))
@@ -491,6 +642,7 @@ function main() {
   locale.spell = spellI18n
   locale.weapon = weaponI18n
   locale.armor = armorI18n
+  locale.race = raceI18n
   locale.spellSchool = {
     abjuration: 'Abjuração', conjuration: 'Conjuração', divination: 'Adivinhação',
     enchantment: 'Encantamento', evocation: 'Evocação', illusion: 'Ilusão',
@@ -512,7 +664,7 @@ function main() {
   locale.coin = { pc: 'peças de cobre', ps: 'peças de prata', pe: 'peças de electro', po: 'peças de ouro', pp: 'peças de platina' }
   fs.writeFileSync(localePath, JSON.stringify(locale, null, 2) + '\n')
 
-  console.log(`classes: ${classes.length}, spells: ${spells.length}, backgrounds: ${backgrounds.length}, weapons: ${weapons.length}, armor: ${armors.length}`)
+  console.log(`classes: ${classes.length}, spells: ${spells.length}, backgrounds: ${backgrounds.length}, weapons: ${weapons.length}, armor: ${armors.length}, races: ${races.length}`)
 }
 
 main()
