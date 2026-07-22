@@ -1,4 +1,4 @@
-import type { ClassDefinition } from '../types/character'
+import type { ClassDefinition, SubclassDefinition } from '../types/character'
 import { MULTI_PICK_RESOURCE_COUNTS, SINGLE_PICK_RESOURCE_KEYS } from './resourcePickConfig'
 
 export type WizardStep =
@@ -12,7 +12,10 @@ export type WizardStep =
   | 'spells'
   | 'finalSheet'
 
-export function buildStepList(selectedClass: ClassDefinition | null): WizardStep[] {
+export function buildStepList(
+  selectedClass: ClassDefinition | null,
+  selectedSubclass: SubclassDefinition | null,
+): WizardStep[] {
   const steps: WizardStep[] = ['race', 'class']
   const hasPickableResource = selectedClass?.exclusiveResources.some(
     (r) => SINGLE_PICK_RESOURCE_KEYS.includes(r.key) || r.key in MULTI_PICK_RESOURCE_COUNTS,
@@ -21,7 +24,7 @@ export function buildStepList(selectedClass: ClassDefinition | null): WizardStep
     steps.push('subclass')
   }
   steps.push('background', 'abilityScores', 'skills', 'equipment')
-  if (selectedClass?.spellcasting) {
+  if (selectedClass?.spellcasting || selectedSubclass?.spellcasting) {
     steps.push('spells')
   }
   steps.push('finalSheet')

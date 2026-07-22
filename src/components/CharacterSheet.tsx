@@ -66,7 +66,7 @@ export function CharacterSheet({ character }: { character: Character }) {
     returnObjects: true,
   }) as string[]
 
-  const spellcasting = classDef.spellcasting
+  const spellcasting = classDef.spellcasting ?? subclass?.spellcasting
   const knownSpellKeys = computeKnownSpellKeys(character.selectedSpells, subclass ?? null)
   const knownSpells = SPELLS.filter((s) => knownSpellKeys.includes(s.key))
   const knownCantrips = knownSpells.filter((s) => s.level === 0)

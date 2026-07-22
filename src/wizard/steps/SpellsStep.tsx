@@ -16,20 +16,30 @@ export function SpellsStep() {
   const classDef = CLASSES.find((c) => c.key === character.classKey)
   const race = RACES.find((r) => r.key === character.raceKey)
   const subclass = classDef?.subclasses.find((s) => s.key === character.subclassKey) ?? null
-  const spellcasting = classDef?.spellcasting
+  const spellcasting = classDef?.spellcasting ?? subclass?.spellcasting
+  const fromSubclass = !classDef?.spellcasting && !!subclass?.spellcasting
 
   if (!classDef || !spellcasting) return null
+
+  const spellListClassKey = fromSubclass ? subclass!.spellcasting!.spellListClassKey : classDef.key
+  const restrictedSchools = fromSubclass ? subclass!.spellcasting!.restrictedSchools : []
 
   const grantedKeys = new Set(computeGrantedSpellKeys(subclass))
   const grantedSpellName = subclass
     ? t(`class.${classDef.key}.subclasses.${subclass.key}.name`)
     : ''
 
+  // per SRD, third-caster subclasses (Eldritch Knight, Arcane Trickster) restrict which
+  // schools their known LEVELED spells can come from, but not their cantrips
   const cantrips = SPELLS.filter(
-    (s) => s.level === 0 && (s.classes.includes(classDef.key) || grantedKeys.has(s.key)),
+    (s) => s.level === 0 && (s.classes.includes(spellListClassKey) || grantedKeys.has(s.key)),
   )
   const level1Spells = SPELLS.filter(
-    (s) => s.level === 1 && (s.classes.includes(classDef.key) || grantedKeys.has(s.key)),
+    (s) =>
+      s.level === 1 &&
+      (grantedKeys.has(s.key) ||
+        (s.classes.includes(spellListClassKey) &&
+          (restrictedSchools.length === 0 || restrictedSchools.includes(s.school)))),
   )
   const selectedCantrips = character.selectedSpells.filter((key) =>
     cantrips.some((c) => c.key === key),
@@ -134,6 +144,15 @@ export function SpellsStep() {
   return (
     <div className="step">
       <h2>{t('wizard.steps.spells')}</h2>
+
+      {fromSubclass && (
+        <p className="helper-text">
+          {t('wizard.spells.availableFromLevel', {
+            level: subclass!.spellcasting!.grantedAtLevel,
+            subclass: grantedSpellName,
+          })}
+        </p>
+      )}
 
       {renderSpellGroup(
         cantrips,

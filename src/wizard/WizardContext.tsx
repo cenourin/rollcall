@@ -157,7 +157,14 @@ export function WizardProvider({ children }: { children: ReactNode }) {
     () => CLASSES.find((c) => c.key === state.character.classKey) ?? null,
     [state.character.classKey],
   )
-  const steps = useMemo(() => buildStepList(selectedClass), [selectedClass])
+  const selectedSubclass = useMemo(
+    () => selectedClass?.subclasses.find((s) => s.key === state.character.subclassKey) ?? null,
+    [selectedClass, state.character.subclassKey],
+  )
+  const steps = useMemo(
+    () => buildStepList(selectedClass, selectedSubclass),
+    [selectedClass, selectedSubclass],
+  )
   const currentStepIndex = Math.min(state.currentStepIndex, steps.length - 1)
 
   const value: WizardContextValue = {
