@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next'
 import {
   Axe,
   BookOpen,
+  Check,
   Info,
   Link,
   Shield,
@@ -104,13 +105,17 @@ export function SubclassStep() {
                 >
                   <Icon size={18} aria-hidden="true" className="equipment-option__icon" />
                   <span className="equipment-option__text">
-                    <strong>
+                    <span className="equipment-option__name">
                       {t(`class.${classDef.key}.resources.${resource.key}.options.${option.key}.name`)}
-                    </strong>
-                    {' — '}
-                    {t(
-                      `class.${classDef.key}.resources.${resource.key}.options.${option.key}.description`,
-                    )}
+                    </span>
+                    <span className="equipment-option__description">
+                      {t(
+                        `class.${classDef.key}.resources.${resource.key}.options.${option.key}.description`,
+                      )}
+                    </span>
+                  </span>
+                  <span className="equipment-option__check" aria-hidden="true">
+                    <Check size={14} strokeWidth={3} />
                   </span>
                 </button>
               )
@@ -161,15 +166,19 @@ export function SubclassStep() {
                     }
                   >
                     <span className="equipment-option__text">
-                      <strong>
+                      <span className="equipment-option__name">
                         {t(
                           `class.${classDef.key}.resources.${resource.key}.options.${option.key}.name`,
                         )}
-                      </strong>
-                      {' — '}
-                      {t(
-                        `class.${classDef.key}.resources.${resource.key}.options.${option.key}.description`,
-                      )}
+                      </span>
+                      <span className="equipment-option__description">
+                        {t(
+                          `class.${classDef.key}.resources.${resource.key}.options.${option.key}.description`,
+                        )}
+                      </span>
+                    </span>
+                    <span className="equipment-option__check" aria-hidden="true">
+                      <Check size={14} strokeWidth={3} />
                     </span>
                   </button>
                 )
