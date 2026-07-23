@@ -66,7 +66,7 @@ export function RaceStep() {
         )}
       </div>
 
-      {filteredRaces.length === 0 && <p className="helper-text">{t('wizard.filters.noResults')}</p>}
+      {filteredRaces.length === 0 && <p className="filter-no-results">{t('wizard.filters.noResults')}</p>}
 
       <div className="selection-grid">
         {filteredRaces.map((race) => {

@@ -44,7 +44,7 @@ export function ClassStep() {
         )}
       </div>
 
-      {filteredClasses.length === 0 && <p className="helper-text">{t('wizard.filters.noResults')}</p>}
+      {filteredClasses.length === 0 && <p className="filter-no-results">{t('wizard.filters.noResults')}</p>}
 
       <div className="selection-grid">
         {filteredClasses.map((classDef) => {
