@@ -108,7 +108,7 @@
     {
       "nivel": 1,
       "nome": "Conjuração",
-      "descricao": "Como um canalizador de poder divino, você pode conjurar magias de clérigo. Você prepara diariamente uma lista de magias baseada em seu modificador de Sabedoria + nível de clérigo."
+      "descricao": "Como um canalizador de poder divino, você pode conjurar magias de clérigo. Ao terminar um descanso longo, você prepara uma lista de magias com base em seu modificador de Sabedoria + nível de clérigo (mínimo de uma magia)."
     },
     {
       "nivel": 1,

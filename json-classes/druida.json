@@ -109,7 +109,7 @@
     {
       "nivel": 1,
       "nome": "Conjuração",
-      "descricao": "Baseado na essência divina da própria natureza, você pode conjurar magias para moldar sua essência a sua vontade. Você prepara diariamente as magias a partir da lista de druida."
+      "descricao": "Baseado na essência divina da própria natureza, você pode conjurar magias para moldar sua essência a sua vontade. Ao terminar um descanso longo, você prepara magias a partir da lista de druida com base em seu modificador de Sabedoria + nível de druida (mínimo de uma magia)."
     },
     {
       "nivel": 2,

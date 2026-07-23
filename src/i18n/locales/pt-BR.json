@@ -1173,7 +1173,7 @@
       "features": {
         "conjuracao": {
           "name": "Conjuração",
-          "description": "Como um canalizador de poder divino, você pode conjurar magias de clérigo. Você prepara diariamente uma lista de magias baseada em seu modificador de Sabedoria + nível de clérigo."
+          "description": "Como um canalizador de poder divino, você pode conjurar magias de clérigo. Ao terminar um descanso longo, você prepara uma lista de magias com base em seu modificador de Sabedoria + nível de clérigo (mínimo de uma magia)."
         },
         "dominio_divino": {
           "name": "Domínio Divino",
@@ -1499,7 +1499,7 @@
         },
         "conjuracao": {
           "name": "Conjuração",
-          "description": "Baseado na essência divina da própria natureza, você pode conjurar magias para moldar sua essência a sua vontade. Você prepara diariamente as magias a partir da lista de druida."
+          "description": "Baseado na essência divina da própria natureza, você pode conjurar magias para moldar sua essência a sua vontade. Ao terminar um descanso longo, você prepara magias a partir da lista de druida com base em seu modificador de Sabedoria + nível de druida (mínimo de uma magia)."
         },
         "forma_selvagem": {
           "name": "Forma Selvagem",
