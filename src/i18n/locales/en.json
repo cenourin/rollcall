@@ -1,6 +1,7 @@
 {
   "app": {
-    "name": "RollCall"
+    "name": "RollCall",
+    "betaBadge": "Beta"
   },
   "common": {
     "close": "Close"

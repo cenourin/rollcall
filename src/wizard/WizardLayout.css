@@ -18,9 +18,23 @@
 }
 
 .wizard-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
   font-size: 1.75rem;
   color: var(--color-primary);
   margin: 0;
+}
+
+.wizard-brand__badge {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-sm);
+  padding: 0.15rem 0.4rem;
 }
 
 .language-switcher {

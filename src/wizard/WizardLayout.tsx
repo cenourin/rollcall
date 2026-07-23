@@ -59,7 +59,10 @@ export function WizardLayout() {
   return (
     <div className="wizard-layout">
       <header className="wizard-header">
-        <h1 className="wizard-brand">{t('app.name')}</h1>
+        <h1 className="wizard-brand">
+          {t('app.name')}
+          <span className="wizard-brand__badge">{t('app.betaBadge')}</span>
+        </h1>
         <LanguageSwitcher />
       </header>
 
