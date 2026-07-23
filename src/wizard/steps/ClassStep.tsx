@@ -15,16 +15,46 @@ import './steps.css'
 // PHB-table-only facts are elsewhere in this layer.
 const PRIMARY_ABILITY_JOINERS: Record<string, string> = { guerreiro: 'or' }
 
+type WeaponProficiencyFilter = 'simple' | 'martial' | 'none'
+
+// SRD weapon proficiency is stored as a per-weapon display list (i18n only),
+// not a structured category, so classes that get the *entire* simple/martial
+// category (as opposed to a handful of named weapons) are hardcoded here —
+// same reasoning as PRIMARY_ABILITY_JOINERS above.
+const FULL_WEAPON_CATEGORIES: Record<string, Exclude<WeaponProficiencyFilter, 'none'>[]> = {
+  barbaro: ['simple', 'martial'],
+  bardo: ['simple'],
+  bruxo: ['simple'],
+  clerigo: ['simple'],
+  guerreiro: ['simple', 'martial'],
+  ladino: ['simple'],
+  monge: ['simple'],
+  paladino: ['simple', 'martial'],
+  patrulheiro: ['simple', 'martial'],
+}
+
 export function ClassStep() {
   const { t } = useTranslation()
   const { character, dispatch } = useWizard()
   const [detailsKey, setDetailsKey] = useState<string | null>(null)
   const [abilityFilter, setAbilityFilter] = useState<AbilityKey | null>(null)
+  const [weaponFilter, setWeaponFilter] = useState<WeaponProficiencyFilter | null>(null)
   const detailsClass = CLASSES.find((c) => c.key === detailsKey) ?? null
 
-  const filteredClasses = CLASSES.filter(
-    (classDef) => !abilityFilter || classDef.primaryAbilities.includes(abilityFilter),
-  )
+  const hasActiveFilters = abilityFilter !== null || weaponFilter !== null
+
+  const filteredClasses = CLASSES.filter((classDef) => {
+    const fullCategories = FULL_WEAPON_CATEGORIES[classDef.key] ?? []
+    const matchesWeaponFilter =
+      !weaponFilter ||
+      (weaponFilter === 'none' ? fullCategories.length === 0 : fullCategories.includes(weaponFilter))
+    return (!abilityFilter || classDef.primaryAbilities.includes(abilityFilter)) && matchesWeaponFilter
+  })
+
+  function clearFilters() {
+    setAbilityFilter(null)
+    setWeaponFilter(null)
+  }
 
   return (
     <div className="step">
@@ -37,8 +67,18 @@ export function ClassStep() {
           onChange={setAbilityFilter}
           options={ABILITY_KEYS.map((key) => ({ key, label: t(`ability.${key}`) }))}
         />
-        {abilityFilter && (
-          <button type="button" className="filter-bar__clear" onClick={() => setAbilityFilter(null)}>
+        <FilterChipGroup
+          label={t('wizard.class.filterByWeaponProficiency')}
+          value={weaponFilter}
+          onChange={setWeaponFilter}
+          options={[
+            { key: 'simple', label: t('wizard.class.weaponFilter.simple') },
+            { key: 'martial', label: t('wizard.class.weaponFilter.martial') },
+            { key: 'none', label: t('wizard.class.weaponFilter.none') },
+          ]}
+        />
+        {hasActiveFilters && (
+          <button type="button" className="filter-bar__clear" onClick={clearFilters}>
             {t('wizard.filters.clear')}
           </button>
         )}
