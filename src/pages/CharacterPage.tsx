@@ -26,7 +26,17 @@ export function CharacterPage() {
     loadCharacter(id)
       .then((loaded) => {
         if (cancelled) return
-        setCharacter(loaded)
+        // characters saved before these counters existed have them undefined in
+        // the stored JSON — default so the number inputs below stay controlled
+        setCharacter(
+          loaded && {
+            ...loaded,
+            tempHp: loaded.tempHp ?? 0,
+            spellSlotsUsedLevel1: loaded.spellSlotsUsedLevel1 ?? 0,
+            ragesUsed: loaded.ragesUsed ?? 0,
+            hpGains: loaded.hpGains ?? [],
+          },
+        )
         setLoadState(loaded ? 'ready' : 'notFound')
       })
       .catch(() => {
@@ -50,9 +60,23 @@ export function CharacterPage() {
         .catch(() => setSaveStatus('error'))
     }, 600)
     return () => clearTimeout(timeout)
-    // only current HP is editable post-save (PRD Fase 1, P0)
+    // only name and these session counters are editable post-save (PRD Fase 1, P0/P1) —
+    // race/class/equipment/spells stay read-only, changing those goes through the wizard
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [character?.currentHp])
+  }, [
+    character?.name,
+    character?.currentHp,
+    character?.tempHp,
+    character?.spellSlotsUsedLevel1,
+    character?.ragesUsed,
+    character?.hpGains,
+  ])
+
+  useEffect(() => {
+    if (saveStatus !== 'saved') return
+    const timeout = setTimeout(() => setSaveStatus('idle'), 2000)
+    return () => clearTimeout(timeout)
+  }, [saveStatus])
 
   if (loadState === 'loading') {
     return <p className="helper-text character-page__status">{t('characterPage.loading')}</p>
@@ -66,23 +90,12 @@ export function CharacterPage() {
 
   return (
     <div className="character-page">
-      <CharacterSheet character={character} />
-      <div className="character-page__hp-editor field-group">
-        <label htmlFor="current-hp">{t('characterPage.currentHp')}</label>
-        <input
-          id="current-hp"
-          type="number"
-          value={character.currentHp ?? 0}
-          onChange={(e) =>
-            setCharacter({ ...character, currentHp: e.target.valueAsNumber || 0 })
-          }
-        />
-        <span className="helper-text character-page__save-status">
-          {saveStatus === 'saving' && t('characterPage.saving')}
-          {saveStatus === 'saved' && t('characterPage.saved')}
-          {saveStatus === 'error' && t('characterPage.saveError')}
-        </span>
-      </div>
+      <CharacterSheet
+        character={character}
+        editable
+        onFieldChange={(patch) => setCharacter({ ...character, ...patch })}
+        saveStatus={saveStatus}
+      />
     </div>
   )
 }

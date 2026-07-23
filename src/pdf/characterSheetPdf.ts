@@ -132,7 +132,7 @@ export async function buildCharacterSheetPdf(character: Character): Promise<Uint
   const hp = computeHitPoints(classDef.hitDie, finalScores.con)
   const ac = computeArmorClass(finalScores.dex)
   const initiative = computeInitiative(finalScores.dex)
-  const passivePerception = computePassivePerception(finalScores, allSkills)
+  const passivePerception = computePassivePerception(finalScores, allSkills, PROFICIENCY_BONUS_LEVEL_1)
 
   const templateBytes = await fetch(TEMPLATE_URL).then((res) => res.arrayBuffer())
   const pdfDoc = await PDFDocument.load(templateBytes)
@@ -163,7 +163,7 @@ export async function buildCharacterSheetPdf(character: Character): Promise<Uint
     setText(
       form,
       SAVE_TEXT_FIELDS[ability],
-      formatModifier(computeSavingThrowBonus(ability, finalScores, classDef)),
+      formatModifier(computeSavingThrowBonus(ability, finalScores, classDef, PROFICIENCY_BONUS_LEVEL_1)),
     )
     if (classDef.savingThrows.includes(ability)) {
       form.getCheckBox(SAVE_CHECKBOX_FIELDS[ability]).check()
@@ -174,7 +174,7 @@ export async function buildCharacterSheetPdf(character: Character): Promise<Uint
     setText(
       form,
       SKILL_TEXT_FIELDS[skill.key],
-      formatModifier(computeSkillBonus(skill.key, finalScores, allSkills)),
+      formatModifier(computeSkillBonus(skill.key, finalScores, allSkills, PROFICIENCY_BONUS_LEVEL_1)),
     )
     if (allSkills.includes(skill.key)) {
       form.getCheckBox(SKILL_CHECKBOX_FIELDS[skill.key]).check()
@@ -250,8 +250,8 @@ export async function buildCharacterSheetPdf(character: Character): Promise<Uint
     const knownSpellKeys = computeKnownSpellKeys(character.selectedSpells, subclass ?? null)
     const spellNames = knownSpellKeys.map((key) => t(`spell.${key}.name`))
     const spellSummary = [
-      `${t('wizard.finalSheet.spellSaveDc')}: ${computeSpellSaveDc(finalScores[spellcasting.ability])}`,
-      `${t('wizard.finalSheet.spellAttackBonus')}: ${formatModifier(computeSpellAttackBonus(finalScores[spellcasting.ability]))}`,
+      `${t('wizard.finalSheet.spellSaveDc')}: ${computeSpellSaveDc(finalScores[spellcasting.ability], PROFICIENCY_BONUS_LEVEL_1)}`,
+      `${t('wizard.finalSheet.spellAttackBonus')}: ${formatModifier(computeSpellAttackBonus(finalScores[spellcasting.ability], PROFICIENCY_BONUS_LEVEL_1))}`,
       `${t('wizard.finalSheet.spells')}: ${spellNames.join(', ')}`,
     ]
     setText(form, 'AttacksSpellcasting', spellSummary.join('\n'))

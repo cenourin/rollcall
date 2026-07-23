@@ -2,7 +2,14 @@ import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { CLASSES } from '../../data/classes'
 import { RACES } from '../../data/races'
-import { ABILITY_KEYS, abilityModifier, formatModifier, type AbilityKey } from '../../types/character'
+import {
+  ABILITY_KEYS,
+  PROFICIENCY_BONUS_LEVEL_1,
+  abilityModifier,
+  formatModifier,
+  type AbilityKey,
+  type ClassDefinition,
+} from '../../types/character'
 import {
   computeFinalAbilityScores,
   computeSpellAttackBonus,
@@ -11,6 +18,28 @@ import {
 import { useWizard } from '../WizardContext'
 import { STANDARD_ARRAY } from '../validation'
 import './steps.css'
+
+/**
+ * Ranks abilities by relevance to the class so the standard array's highest
+ * values land where they matter most: primary ability(ies) first, then the
+ * spellcasting ability, then save-proficient abilities, then CON (HP), then
+ * whatever's left in default order.
+ */
+function rankAbilitiesForClass(
+  classDef: ClassDefinition | null,
+  spellcastingAbility: AbilityKey | null,
+): AbilityKey[] {
+  const order: AbilityKey[] = []
+  const add = (key: AbilityKey) => {
+    if (!order.includes(key)) order.push(key)
+  }
+  classDef?.primaryAbilities.forEach(add)
+  if (spellcastingAbility) add(spellcastingAbility)
+  classDef?.savingThrows.forEach(add)
+  add('con')
+  ABILITY_KEYS.forEach(add)
+  return order
+}
 
 export function AbilityScoresStep() {
   const { t } = useTranslation()
@@ -45,10 +74,22 @@ export function AbilityScoresStep() {
     }
   }
 
+  function handleAutoFill() {
+    const order = rankAbilitiesForClass(classDef, spellcasting?.ability ?? null)
+    order.forEach((ability, i) => {
+      dispatch({ type: 'SET_ABILITY_SCORE', ability, value: STANDARD_ARRAY[i] })
+    })
+    setArmedValue(null)
+  }
+
   return (
     <div className="step">
       <h2>{t('wizard.steps.abilityScores')}</h2>
       <p className="helper-text">{t('wizard.abilityScores.instructions')}</p>
+
+      <button type="button" className="btn btn--secondary" onClick={handleAutoFill}>
+        {t('wizard.abilityScores.autoFill')}
+      </button>
 
       {spellcasting && (
         <div className="spellcasting-summary">
@@ -63,7 +104,9 @@ export function AbilityScoresStep() {
           <span className="spellcasting-summary__item">
             <span className="spellcasting-summary__label">{t('wizard.finalSheet.spellSaveDc')}</span>
             <span className="spellcasting-summary__value">
-              {spellcastingAssigned ? computeSpellSaveDc(finalScores[spellcasting.ability]) : '—'}
+              {spellcastingAssigned
+                ? computeSpellSaveDc(finalScores[spellcasting.ability], PROFICIENCY_BONUS_LEVEL_1)
+                : '—'}
             </span>
           </span>
           <span className="spellcasting-summary__item">
@@ -72,7 +115,9 @@ export function AbilityScoresStep() {
             </span>
             <span className="spellcasting-summary__value">
               {spellcastingAssigned
-                ? formatModifier(computeSpellAttackBonus(finalScores[spellcasting.ability]))
+                ? formatModifier(
+                    computeSpellAttackBonus(finalScores[spellcasting.ability], PROFICIENCY_BONUS_LEVEL_1),
+                  )
                 : '—'}
             </span>
           </span>

@@ -225,6 +225,16 @@ export interface WeaponDefinition {
   properties: WeaponProperty[]
 }
 
+/** every creature is proficient with its own unarmed strikes (PHB rule) — not SRD equipment, so it lives here rather than in the generated WEAPONS list */
+export const UNARMED_STRIKE_WEAPON: WeaponDefinition = {
+  key: 'ataque_desarmado',
+  category: 'simpleMelee',
+  cost: { value: 0, coin: 'pc' },
+  damage: { dice: '1', type: 'bludgeoning' },
+  weightKg: 0,
+  properties: [],
+}
+
 export type ArmorCategoryKey = 'light' | 'medium' | 'heavy' | 'shield'
 
 export interface ArmorDefinition {
@@ -269,6 +279,12 @@ export interface Character {
   resourceChoices: Record<string, string[]>
   selectedSpells: string[]
   currentHp: number | null
+  /** session-tracked counters, editable post-save on the shared character page */
+  tempHp: number
+  spellSlotsUsedLevel1: number
+  ragesUsed: number
+  /** hit-die value gained at each level above 1 (rolled or averaged, player's choice at level-up) — character level is derived as hpGains.length + 1 */
+  hpGains: number[]
 }
 
 export const ABILITY_KEYS: AbilityKey[] = ['str', 'dex', 'con', 'int', 'wis', 'cha']

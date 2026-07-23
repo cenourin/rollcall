@@ -3,7 +3,7 @@ import { Check } from 'lucide-react'
 import { CLASSES } from '../../data/classes'
 import { RACES } from '../../data/races'
 import { BACKGROUNDS } from '../../data/backgrounds'
-import { SKILLS, formatModifier, type SkillKey } from '../../types/character'
+import { PROFICIENCY_BONUS_LEVEL_1, SKILLS, formatModifier, type SkillKey } from '../../types/character'
 import { computeAllSkillProficiencies, computeFinalAbilityScores, computeSkillBonus } from '../../domain/calculations'
 import { useWizard } from '../WizardContext'
 import './steps.css'
@@ -79,7 +79,7 @@ export function SkillsStep() {
           // pickable-but-unavailable right now because the choice limit is full — never dim
           // ones already granted, so "what you have" always reads at full brightness
           const dimmed = !selected && (!isPickable || limitReached)
-          const bonus = computeSkillBonus(skill, finalScores, allProficiencies)
+          const bonus = computeSkillBonus(skill, finalScores, allProficiencies, PROFICIENCY_BONUS_LEVEL_1)
           return (
             <label
               key={skill}

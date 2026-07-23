@@ -11,13 +11,3 @@
   padding: 2rem;
   text-align: center;
 }
-
-.character-page__hp-editor {
-  flex-direction: row;
-  align-items: center;
-  max-width: none;
-}
-
-.character-page__save-status {
-  min-height: 1.2em;
-}

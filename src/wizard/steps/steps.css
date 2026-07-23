@@ -404,6 +404,9 @@
 }
 
 .tag-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-sm);
@@ -414,6 +417,12 @@
 
 .tag-list li::first-letter {
   text-transform: uppercase;
+}
+
+.tag-list li.tag-list__item--unresolved {
+  background: color-mix(in srgb, var(--color-danger) 18%, transparent);
+  border-color: var(--color-danger);
+  color: var(--color-text);
 }
 
 .gold-badge {

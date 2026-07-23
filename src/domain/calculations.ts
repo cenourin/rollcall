@@ -1,5 +1,4 @@
 import {
-  PROFICIENCY_BONUS_LEVEL_1,
   SKILLS,
   abilityModifier,
   type AbilityKey,
@@ -11,6 +10,7 @@ import type {
   RaceDefinition,
   BackgroundDefinition,
   SubclassDefinition,
+  WeaponDefinition,
 } from '../types/character'
 
 /** Pure D&D 5e level-1 derived-stat rules. No UI or i18n concerns belong here. */
@@ -30,6 +30,20 @@ export function computeHitPoints(hitDie: number, conScore: number): number {
   return hitDie + abilityModifier(conScore)
 }
 
+/**
+ * Total max HP through the character's current level: the level-1 max plus,
+ * for each level gained above 1, a hit-die value (rolled or averaged — chosen
+ * by the player at level-up time and stored in `hpGains`) plus CON mod.
+ */
+export function computeMaxHitPointsForLevel(
+  hitDie: number,
+  conScore: number,
+  hpGains: number[],
+): number {
+  const conMod = abilityModifier(conScore)
+  return computeHitPoints(hitDie, conScore) + hpGains.reduce((sum, gain) => sum + gain + conMod, 0)
+}
+
 export function computeArmorClass(dexScore: number): number {
   return 10 + abilityModifier(dexScore)
 }
@@ -42,37 +56,40 @@ export function computeSkillBonus(
   skillKey: SkillKey,
   abilityScores: AbilityScores,
   proficientSkills: SkillKey[],
+  proficiencyBonus: number,
 ): number {
   const skill = SKILLS.find((s) => s.key === skillKey)
   if (!skill) return 0
   const base = abilityModifier(abilityScores[skill.ability])
   const isProficient = proficientSkills.includes(skillKey)
-  return isProficient ? base + PROFICIENCY_BONUS_LEVEL_1 : base
+  return isProficient ? base + proficiencyBonus : base
 }
 
 export function computePassivePerception(
   abilityScores: AbilityScores,
   proficientSkills: SkillKey[],
+  proficiencyBonus: number,
 ): number {
-  return 10 + computeSkillBonus('perception', abilityScores, proficientSkills)
+  return 10 + computeSkillBonus('perception', abilityScores, proficientSkills, proficiencyBonus)
 }
 
 export function computeSavingThrowBonus(
   ability: AbilityKey,
   abilityScores: AbilityScores,
   classDefinition: ClassDefinition | null,
+  proficiencyBonus: number,
 ): number {
   const base = abilityModifier(abilityScores[ability])
   const isProficient = classDefinition?.savingThrows.includes(ability) ?? false
-  return isProficient ? base + PROFICIENCY_BONUS_LEVEL_1 : base
+  return isProficient ? base + proficiencyBonus : base
 }
 
-export function computeSpellSaveDc(spellcastingAbilityScore: number): number {
-  return 8 + PROFICIENCY_BONUS_LEVEL_1 + abilityModifier(spellcastingAbilityScore)
+export function computeSpellSaveDc(spellcastingAbilityScore: number, proficiencyBonus: number): number {
+  return 8 + proficiencyBonus + abilityModifier(spellcastingAbilityScore)
 }
 
-export function computeSpellAttackBonus(spellcastingAbilityScore: number): number {
-  return PROFICIENCY_BONUS_LEVEL_1 + abilityModifier(spellcastingAbilityScore)
+export function computeSpellAttackBonus(spellcastingAbilityScore: number, proficiencyBonus: number): number {
+  return proficiencyBonus + abilityModifier(spellcastingAbilityScore)
 }
 
 /** prepared-spell count for 'preparedFromFull' casters (cleric, druid): ability mod + level, minimum 1 */
@@ -132,4 +149,31 @@ export function computeKnownSpellKeys(
 /** universal 5e proficiency bonus progression — same formula for every class */
 export function computeProficiencyBonusForLevel(level: number): number {
   return 2 + Math.floor((level - 1) / 4)
+}
+
+/**
+ * STR for melee, DEX for ranged, higher of the two for finesse weapons.
+ * Weapon proficiency is assumed: starting equipment only ever offers weapons
+ * a class is already proficient with, so every equipped weapon gets the
+ * proficiency bonus in computeWeaponAttackBonus below.
+ */
+function resolveWeaponAbilityModifier(weapon: WeaponDefinition, abilityScores: AbilityScores): number {
+  const strMod = abilityModifier(abilityScores.str)
+  const dexMod = abilityModifier(abilityScores.dex)
+  const isRanged = weapon.category === 'simpleRanged' || weapon.category === 'martialRanged'
+  if (isRanged) return dexMod
+  const hasFinesse = weapon.properties.some((p) => p.key === 'finesse')
+  return hasFinesse ? Math.max(strMod, dexMod) : strMod
+}
+
+export function computeWeaponAttackBonus(
+  weapon: WeaponDefinition,
+  abilityScores: AbilityScores,
+  proficiencyBonus: number,
+): number {
+  return proficiencyBonus + resolveWeaponAbilityModifier(weapon, abilityScores)
+}
+
+export function computeWeaponDamageModifier(weapon: WeaponDefinition, abilityScores: AbilityScores): number {
+  return resolveWeaponAbilityModifier(weapon, abilityScores)
 }
