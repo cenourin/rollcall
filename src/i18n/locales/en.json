@@ -53,84 +53,210 @@
     "anao_da_colina": {
       "name": "Hill Dwarf",
       "traits": [
-        "Darkvision: Accustomed to life underground, you have superior vision in dark and dim conditions.",
-        "Dwarven Resilience: You have advantage on saving throws against poison, and resistance against poison damage.",
-        "Dwarven Combat Training: You have proficiency with battleaxes, handaxes, light hammers, and warhammers.",
-        "Tool Proficiency: You gain proficiency with the artisan's tools of your choice: smith's tools, brewer's supplies, or mason's tools.",
-        "Stonecunning: Whenever you make an Intelligence (History) check related to the origin of stonework, you are considered proficient in the History skill and add double your proficiency bonus to the check, instead of your normal proficiency bonus.",
-        "Dwarven Toughness: Your hit point maximum increases by 1, and it increases by 1 every time you gain a level."
+        {
+          "name": "Darkvision",
+          "description": "Accustomed to life underground, you have superior vision in dark and dim conditions."
+        },
+        {
+          "name": "Dwarven Resilience",
+          "description": "You have advantage on saving throws against poison, and resistance against poison damage."
+        },
+        {
+          "name": "Dwarven Combat Training",
+          "description": "You have proficiency with battleaxes, handaxes, light hammers, and warhammers."
+        },
+        {
+          "name": "Tool Proficiency",
+          "description": "You gain proficiency with the artisan's tools of your choice: smith's tools, brewer's supplies, or mason's tools."
+        },
+        {
+          "name": "Stonecunning",
+          "description": "Whenever you make an Intelligence (History) check related to the origin of stonework, you are considered proficient in the History skill and add double your proficiency bonus to the check, instead of your normal proficiency bonus."
+        },
+        {
+          "name": "Dwarven Toughness",
+          "description": "Your hit point maximum increases by 1, and it increases by 1 every time you gain a level."
+        }
       ],
       "languages": ["Common", "Dwarvish"]
     },
     "anao_da_montanha": {
       "name": "Mountain Dwarf",
       "traits": [
-        "Darkvision: Accustomed to life underground, you have superior vision in dark and dim conditions.",
-        "Dwarven Resilience: You have advantage on saving throws against poison, and resistance against poison damage.",
-        "Dwarven Combat Training: You have proficiency with battleaxes, handaxes, light hammers, and warhammers.",
-        "Tool Proficiency: You gain proficiency with the artisan's tools of your choice: smith's tools, brewer's supplies, or mason's tools.",
-        "Stonecunning: Whenever you make an Intelligence (History) check related to the origin of stonework, you are considered proficient in the History skill and add double your proficiency bonus to the check, instead of your normal proficiency bonus.",
-        "Dwarven Armor Training: You gain proficiency with light and medium armor."
+        {
+          "name": "Darkvision",
+          "description": "Accustomed to life underground, you have superior vision in dark and dim conditions."
+        },
+        {
+          "name": "Dwarven Resilience",
+          "description": "You have advantage on saving throws against poison, and resistance against poison damage."
+        },
+        {
+          "name": "Dwarven Combat Training",
+          "description": "You have proficiency with battleaxes, handaxes, light hammers, and warhammers."
+        },
+        {
+          "name": "Tool Proficiency",
+          "description": "You gain proficiency with the artisan's tools of your choice: smith's tools, brewer's supplies, or mason's tools."
+        },
+        {
+          "name": "Stonecunning",
+          "description": "Whenever you make an Intelligence (History) check related to the origin of stonework, you are considered proficient in the History skill and add double your proficiency bonus to the check, instead of your normal proficiency bonus."
+        },
+        {
+          "name": "Dwarven Armor Training",
+          "description": "You gain proficiency with light and medium armor."
+        }
       ],
       "languages": ["Common", "Dwarvish"]
     },
     "alto_elfo": {
       "name": "High Elf",
       "traits": [
-        "Darkvision: Accustomed to twilight forests and the night sky, you have superior vision in dark and dim conditions.",
-        "Keen Senses: You have proficiency in the Perception skill.",
-        "Fey Ancestry: You have advantage on saving throws against being charmed, and magic can't put you to sleep.",
-        "Trance: Elves don't need to sleep.",
-        "Elf Weapon Training: You have proficiency with longswords, shortswords, shortbows, and longbows.",
-        "Cantrip: You know one cantrip of your choice from the wizard spell list.",
-        "Extra Language: You can speak, read, and write one extra language of your choice."
+        {
+          "name": "Darkvision",
+          "description": "Accustomed to twilight forests and the night sky, you have superior vision in dark and dim conditions."
+        },
+        {
+          "name": "Keen Senses",
+          "description": "You have proficiency in the Perception skill."
+        },
+        {
+          "name": "Fey Ancestry",
+          "description": "You have advantage on saving throws against being charmed, and magic can't put you to sleep."
+        },
+        {
+          "name": "Trance",
+          "description": "Elves don't need to sleep."
+        },
+        {
+          "name": "Elf Weapon Training",
+          "description": "You have proficiency with longswords, shortswords, shortbows, and longbows."
+        },
+        {
+          "name": "Cantrip",
+          "description": "You know one cantrip of your choice from the wizard spell list."
+        },
+        {
+          "name": "Extra Language",
+          "description": "You can speak, read, and write one extra language of your choice."
+        }
       ],
       "languages": ["Common", "Elvish"]
     },
     "elfo_da_floresta": {
       "name": "Wood Elf",
       "traits": [
-        "Darkvision: Accustomed to twilight forests and the night sky, you have superior vision in dark and dim conditions.",
-        "Keen Senses: You have proficiency in the Perception skill.",
-        "Fey Ancestry: You have advantage on saving throws against being charmed, and magic can't put you to sleep.",
-        "Trance: Elves don't need to sleep.",
-        "Elf Weapon Training: You have proficiency with longswords, shortswords, shortbows, and longbows.",
-        "Fleet of Foot: Your base walking speed increases to 35 feet.",
-        "Mask of the Wild: You can attempt to hide even when you are only lightly obscured by foliage, heavy rain, falling snow, mist, and other natural phenomena."
+        {
+          "name": "Darkvision",
+          "description": "Accustomed to twilight forests and the night sky, you have superior vision in dark and dim conditions."
+        },
+        {
+          "name": "Keen Senses",
+          "description": "You have proficiency in the Perception skill."
+        },
+        {
+          "name": "Fey Ancestry",
+          "description": "You have advantage on saving throws against being charmed, and magic can't put you to sleep."
+        },
+        {
+          "name": "Trance",
+          "description": "Elves don't need to sleep."
+        },
+        {
+          "name": "Elf Weapon Training",
+          "description": "You have proficiency with longswords, shortswords, shortbows, and longbows."
+        },
+        {
+          "name": "Fleet of Foot",
+          "description": "Your base walking speed increases to 35 feet."
+        },
+        {
+          "name": "Mask of the Wild",
+          "description": "You can attempt to hide even when you are only lightly obscured by foliage, heavy rain, falling snow, mist, and other natural phenomena."
+        }
       ],
       "languages": ["Common", "Elvish"]
     },
     "elfo_negro": {
       "name": "Dark Elf (Drow)",
       "traits": [
-        "Darkvision: Accustomed to twilight forests and the night sky, you have superior vision in dark and dim conditions.",
-        "Keen Senses: You have proficiency in the Perception skill.",
-        "Fey Ancestry: You have advantage on saving throws against being charmed, and magic can't put you to sleep.",
-        "Trance: Elves don't need to sleep.",
-        "Superior Darkvision: Your darkvision has a radius of 120 feet.",
-        "Sunlight Sensitivity: You have disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight when you, the target of your attack, or whatever you are trying to perceive is in direct sunlight.",
-        "Drow Magic: You know the light cantrip.",
-        "Drow Weapon Training: You have proficiency with rapiers, shortswords, and hand crossbows."
+        {
+          "name": "Darkvision",
+          "description": "Accustomed to twilight forests and the night sky, you have superior vision in dark and dim conditions."
+        },
+        {
+          "name": "Keen Senses",
+          "description": "You have proficiency in the Perception skill."
+        },
+        {
+          "name": "Fey Ancestry",
+          "description": "You have advantage on saving throws against being charmed, and magic can't put you to sleep."
+        },
+        {
+          "name": "Trance",
+          "description": "Elves don't need to sleep."
+        },
+        {
+          "name": "Superior Darkvision",
+          "description": "Your darkvision has a radius of 120 feet."
+        },
+        {
+          "name": "Sunlight Sensitivity",
+          "description": "You have disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight when you, the target of your attack, or whatever you are trying to perceive is in direct sunlight."
+        },
+        {
+          "name": "Drow Magic",
+          "description": "You know the light cantrip."
+        },
+        {
+          "name": "Drow Weapon Training",
+          "description": "You have proficiency with rapiers, shortswords, and hand crossbows."
+        }
       ],
       "languages": ["Common", "Elvish"]
     },
     "halfling_pes_leves": {
       "name": "Lightfoot Halfling",
       "traits": [
-        "Lucky: When you roll a 1 on the d20 for an attack roll, ability check, or saving throw, you can reroll the die and must use the new roll.",
-        "Brave: You have advantage on saving throws against being frightened.",
-        "Halfling Nimbleness: You can move through the space of any creature that is of a size larger than yours.",
-        "Naturally Stealthy: You can attempt to hide even when you are obscured only by a creature that is at least one size larger than you."
+        {
+          "name": "Lucky",
+          "description": "When you roll a 1 on the d20 for an attack roll, ability check, or saving throw, you can reroll the die and must use the new roll."
+        },
+        {
+          "name": "Brave",
+          "description": "You have advantage on saving throws against being frightened."
+        },
+        {
+          "name": "Halfling Nimbleness",
+          "description": "You can move through the space of any creature that is of a size larger than yours."
+        },
+        {
+          "name": "Naturally Stealthy",
+          "description": "You can attempt to hide even when you are obscured only by a creature that is at least one size larger than you."
+        }
       ],
       "languages": ["Common", "Halfling"]
     },
     "halfling_robusto": {
       "name": "Stout Halfling",
       "traits": [
-        "Lucky: When you roll a 1 on the d20 for an attack roll, ability check, or saving throw, you can reroll the die and must use the new roll.",
-        "Brave: You have advantage on saving throws against being frightened.",
-        "Halfling Nimbleness: You can move through the space of any creature that is of a size larger than yours.",
-        "Stout Resilience: You have advantage on saving throws against poison, and you have resistance against poison damage."
+        {
+          "name": "Lucky",
+          "description": "When you roll a 1 on the d20 for an attack roll, ability check, or saving throw, you can reroll the die and must use the new roll."
+        },
+        {
+          "name": "Brave",
+          "description": "You have advantage on saving throws against being frightened."
+        },
+        {
+          "name": "Halfling Nimbleness",
+          "description": "You can move through the space of any creature that is of a size larger than yours."
+        },
+        {
+          "name": "Stout Resilience",
+          "description": "You have advantage on saving throws against poison, and you have resistance against poison damage."
+        }
       ],
       "languages": ["Common", "Halfling"]
     },
@@ -142,57 +268,120 @@
     "draconato": {
       "name": "Dragonborn",
       "traits": [
-        "Draconic Ancestry: You have a draconic ancestry.",
-        "Breath Weapon: You can use your action to exhale destructive energy, whose size, shape, and damage type are determined by your draconic ancestry.",
-        "Damage Resistance: You have resistance to the damage type associated with your draconic ancestry."
+        {
+          "name": "Draconic Ancestry",
+          "description": "You have a draconic ancestry."
+        },
+        {
+          "name": "Breath Weapon",
+          "description": "You can use your action to exhale destructive energy, whose size, shape, and damage type are determined by your draconic ancestry."
+        },
+        {
+          "name": "Damage Resistance",
+          "description": "You have resistance to the damage type associated with your draconic ancestry."
+        }
       ],
       "languages": ["Common", "Draconic"]
     },
     "gnomo_da_floresta": {
       "name": "Forest Gnome",
       "traits": [
-        "Darkvision: Accustomed to life underground, you have superior vision in dark and dim conditions.",
-        "Gnome Cunning: You have advantage on all Intelligence, Wisdom, and Charisma saving throws against magic.",
-        "Natural Illusionist: You know the minor illusion cantrip.",
-        "Speak with Small Beasts: Through sounds and gestures, you can communicate simple ideas with Small or smaller beasts."
+        {
+          "name": "Darkvision",
+          "description": "Accustomed to life underground, you have superior vision in dark and dim conditions."
+        },
+        {
+          "name": "Gnome Cunning",
+          "description": "You have advantage on all Intelligence, Wisdom, and Charisma saving throws against magic."
+        },
+        {
+          "name": "Natural Illusionist",
+          "description": "You know the minor illusion cantrip."
+        },
+        {
+          "name": "Speak with Small Beasts",
+          "description": "Through sounds and gestures, you can communicate simple ideas with Small or smaller beasts."
+        }
       ],
       "languages": ["Common", "Gnomish"]
     },
     "gnomo_das_rochas": {
       "name": "Rock Gnome",
       "traits": [
-        "Darkvision: Accustomed to life underground, you have superior vision in dark and dim conditions.",
-        "Gnome Cunning: You have advantage on all Intelligence, Wisdom, and Charisma saving throws against magic.",
-        "Artificer's Lore: Whenever you make an Intelligence (History) check related to magic items, alchemical objects, or technological devices, you can add double your proficiency bonus, instead of any proficiency bonus you normally apply.",
-        "Tinker: You have proficiency with tinker's tools."
+        {
+          "name": "Darkvision",
+          "description": "Accustomed to life underground, you have superior vision in dark and dim conditions."
+        },
+        {
+          "name": "Gnome Cunning",
+          "description": "You have advantage on all Intelligence, Wisdom, and Charisma saving throws against magic."
+        },
+        {
+          "name": "Artificer's Lore",
+          "description": "Whenever you make an Intelligence (History) check related to magic items, alchemical objects, or technological devices, you can add double your proficiency bonus, instead of any proficiency bonus you normally apply."
+        },
+        {
+          "name": "Tinker",
+          "description": "You have proficiency with tinker's tools."
+        }
       ],
       "languages": ["Common", "Gnomish"]
     },
     "tiefling": {
       "name": "Tiefling",
       "traits": [
-        "Darkvision: Thanks to your infernal heritage, you have superior vision in dark and dim conditions.",
-        "Hellish Resistance: You have resistance to fire damage.",
-        "Infernal Legacy: You know the thaumaturgy cantrip."
+        {
+          "name": "Darkvision",
+          "description": "Thanks to your infernal heritage, you have superior vision in dark and dim conditions."
+        },
+        {
+          "name": "Hellish Resistance",
+          "description": "You have resistance to fire damage."
+        },
+        {
+          "name": "Infernal Legacy",
+          "description": "You know the thaumaturgy cantrip."
+        }
       ],
       "languages": ["Common", "Infernal"]
     },
     "meio_elfo": {
       "name": "Half-Elf",
       "traits": [
-        "Darkvision: Thanks to your elf blood, you have superior vision in dark and dim conditions.",
-        "Fey Ancestry: You have advantage on saving throws against being charmed, and magic can't put you to sleep.",
-        "Skill Versatility: You gain proficiency in two skills of your choice."
+        {
+          "name": "Darkvision",
+          "description": "Thanks to your elf blood, you have superior vision in dark and dim conditions."
+        },
+        {
+          "name": "Fey Ancestry",
+          "description": "You have advantage on saving throws against being charmed, and magic can't put you to sleep."
+        },
+        {
+          "name": "Skill Versatility",
+          "description": "You gain proficiency in two skills of your choice."
+        }
       ],
       "languages": ["Common", "Elvish", "One extra language of your choice"]
     },
     "meio_orc": {
       "name": "Half-Orc",
       "traits": [
-        "Darkvision: Thanks to your orc blood, you have superior vision in dark and dim conditions.",
-        "Menacing: You gain proficiency in the Intimidation skill.",
-        "Relentless Endurance: When you are reduced to 0 hit points but not killed outright, you can drop to 1 hit point instead.",
-        "Savage Attacks: When you score a critical hit with a melee weapon attack, you can roll one of the weapon's damage dice one additional time and add it to the extra damage of the critical hit."
+        {
+          "name": "Darkvision",
+          "description": "Thanks to your orc blood, you have superior vision in dark and dim conditions."
+        },
+        {
+          "name": "Menacing",
+          "description": "You gain proficiency in the Intimidation skill."
+        },
+        {
+          "name": "Relentless Endurance",
+          "description": "When you are reduced to 0 hit points but not killed outright, you can drop to 1 hit point instead."
+        },
+        {
+          "name": "Savage Attacks",
+          "description": "When you score a critical hit with a melee weapon attack, you can roll one of the weapon's damage dice one additional time and add it to the extra damage of the critical hit."
+        }
       ],
       "languages": ["Common", "Orc"]
     }
@@ -354,7 +543,16 @@
     "characterName": "Character Name",
     "stepperNav": "Wizard steps",
     "race": {
-      "size": "Size"
+      "size": "Size",
+      "filterByAbility": "Ability bonus",
+      "filterBySize": "Size"
+    },
+    "class": {
+      "filterByPrimaryAbility": "Primary ability"
+    },
+    "filters": {
+      "clear": "Clear filters",
+      "noResults": "No results match these filters."
     },
     "steps": {
       "race": "Race",
@@ -388,12 +586,25 @@
       "armorProficiencies": "Armor",
       "weaponProficiencies": "Weapons",
       "toolProficiencies": "Tools",
+      "abilityBonuses": "Ability bonuses",
+      "skillProficiencies": "Skills",
+      "languages": "Languages",
+      "traits": "Racial traits",
       "skillChoices": "Skills (choose {{count}})",
       "features": "Features",
       "level": "Level {{level}}",
       "resources": "Exclusive resources",
       "minLevel": "min. level {{level}}",
-      "subclasses": "Subclasses"
+      "subclasses": "Subclasses",
+      "grantedSpells": "Granted spells",
+      "subclassCasterBadge": "Spellcaster (level {{level}})",
+      "subclassBonusBadge": "Bonus spells",
+      "subclassSpellcastingOwn": "Casts spells starting at level {{level}}, using the class's own progression.",
+      "subclassSpellcastingBorrowed": "Limited caster starting at level {{level}}, using {{spellList}}'s spell list.",
+      "subclassSpellcastingBonus": "Has no spellcasting of its own — grants bonus spells, always prepared, on top of the class's normal spells.",
+      "subclassSpellcastingFromClass": "Grants no extra spells — the class already casts spells normally, with or without this subclass.",
+      "subclassNoSpellcastingWithResource": "Doesn't cast spells — relies on the class's exclusive resources instead.",
+      "subclassNoSpellcasting": "Doesn't cast spells."
     },
     "backgroundDetails": {
       "languages": "+{{count}} languages of your choice"
@@ -401,7 +612,28 @@
     "subclass": {
       "instructions": "Choose a subclass of {{className}}. It only comes into play at higher levels, but you can plan your character ahead of time.",
       "spellcasting": "Grants spellcasting",
-      "classSectionLabel": "Class"
+      "classSectionLabel": "Class",
+      "grantedAtLevel1Label": "Gains at level 1:",
+      "cantripsBadge": "{{count}} cantrips",
+      "grantedCantripLabel": "Guaranteed cantrip:",
+      "remainingCantripsBadge": "+{{count}} cantrips of your choice from the {{className}} spell list"
+    },
+    "classProgression": {
+      "toggle": "Progression table (levels 1-20)",
+      "level": "Level",
+      "cantripsKnown": "Cantrips Known",
+      "spellsKnown": "Spells Known",
+      "circleAbbr": {
+        "1": "1st",
+        "2": "2nd",
+        "3": "3rd",
+        "4": "4th",
+        "5": "5th",
+        "6": "6th",
+        "7": "7th",
+        "8": "8th",
+        "9": "9th"
+      }
     },
     "abilityScores": {
       "instructions": "Click a value, then click the ability you want to assign it to. Click a filled ability again to release its value."
@@ -428,8 +660,15 @@
       "limitReached": "Limit reached",
       "grantedBySubclass": "Granted by {{subclass}}",
       "availableFromLevel": "{{subclass}} only gains spellcasting at level {{level}} — this is planning ahead, not immediate use.",
+      "preparedFormula": "Limit calculated as {{ability}} ({{modifier}}) + {{className}} level 1, minimum 1.",
+      "grantedNotice": "Spells tagged \"Granted by {{subclass}}\" are automatically prepared and don't count toward this limit.",
       "ritual": "Ritual",
-      "concentration": "Concentration"
+      "concentration": "Concentration",
+      "componentVerbal": "V",
+      "componentSomatic": "S",
+      "componentMaterial": "M",
+      "cantripBadge": "Cantrip",
+      "spellBadge": "Spell"
     },
     "finalSheet": {
       "level": "Level",
@@ -448,7 +687,10 @@
       "spellSaveDc": "Spell Save DC",
       "spellAttackBonus": "Spell Attack Bonus",
       "background": "Background",
-      "proficient": "Proficient"
+      "proficient": "Proficient",
+      "languages": "Languages",
+      "downloadPdf": "Download PDF",
+      "pdfError": "Couldn't generate the PDF. Please try again."
     }
   },
   "characterPage": {
