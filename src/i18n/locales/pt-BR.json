@@ -6548,6 +6548,7 @@
       "chooseLevel1": "Escolha {{count}} magias de 1º círculo",
       "filterBySchool": "Escola",
       "filterByCastingTime": "Tempo de Conjuração",
+      "filterByProperties": "Propriedades",
       "castingTimeCategory": {
         "action": "Ação",
         "bonusAction": "Ação Bônus",

@@ -665,6 +665,7 @@
       "chooseLevel1": "Choose {{count}} 1st-level spells",
       "filterBySchool": "School",
       "filterByCastingTime": "Casting Time",
+      "filterByProperties": "Properties",
       "castingTimeCategory": {
         "action": "Action",
         "bonusAction": "Bonus Action",

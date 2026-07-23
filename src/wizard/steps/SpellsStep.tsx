@@ -270,22 +270,25 @@ export function SpellsStep() {
             label: t(`wizard.spells.castingTimeCategory.${category}`),
           }))}
         />
-        <button
-          type="button"
-          className={'filter-chip' + (ritualOnly ? ' filter-chip--active' : '')}
-          aria-pressed={ritualOnly}
-          onClick={() => setRitualOnly((v) => !v)}
-        >
-          {t('wizard.spells.ritual')}
-        </button>
-        <button
-          type="button"
-          className={'filter-chip' + (concentrationOnly ? ' filter-chip--active' : '')}
-          aria-pressed={concentrationOnly}
-          onClick={() => setConcentrationOnly((v) => !v)}
-        >
-          {t('wizard.spells.concentration')}
-        </button>
+        <div className="filter-bar__group">
+          <span className="filter-bar__label">{t('wizard.spells.filterByProperties')}</span>
+          <button
+            type="button"
+            className={'filter-chip' + (ritualOnly ? ' filter-chip--active' : '')}
+            aria-pressed={ritualOnly}
+            onClick={() => setRitualOnly((v) => !v)}
+          >
+            {t('wizard.spells.ritual')}
+          </button>
+          <button
+            type="button"
+            className={'filter-chip' + (concentrationOnly ? ' filter-chip--active' : '')}
+            aria-pressed={concentrationOnly}
+            onClick={() => setConcentrationOnly((v) => !v)}
+          >
+            {t('wizard.spells.concentration')}
+          </button>
+        </div>
         {hasActiveFilters && (
           <button type="button" className="filter-bar__clear" onClick={clearFilters}>
             {t('wizard.filters.clear')}
