@@ -6309,6 +6309,13 @@
       "level1": "Magias de 1º Círculo",
       "chooseCantrips": "Escolha {{count}} truques",
       "chooseLevel1": "Escolha {{count}} magias de 1º círculo",
+      "filterBySchool": "Escola",
+      "filterByCastingTime": "Tempo de Conjuração",
+      "castingTimeCategory": {
+        "action": "Ação",
+        "bonusAction": "Ação Bônus",
+        "reaction": "Reação"
+      },
       "selected": "{{selected}}/{{limit}} selecionados",
       "limitReached": "Limite atingido",
       "grantedBySubclass": "Concedido por {{subclass}}",

@@ -658,6 +658,13 @@
       "level1": "1st-Level Spells",
       "chooseCantrips": "Choose {{count}} cantrips",
       "chooseLevel1": "Choose {{count}} 1st-level spells",
+      "filterBySchool": "School",
+      "filterByCastingTime": "Casting Time",
+      "castingTimeCategory": {
+        "action": "Action",
+        "bonusAction": "Bonus Action",
+        "reaction": "Reaction"
+      },
       "selected": "{{selected}}/{{limit}} selected",
       "limitReached": "Limit reached",
       "grantedBySubclass": "Granted by {{subclass}}",
