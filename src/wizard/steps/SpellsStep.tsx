@@ -7,6 +7,7 @@ import {
   computeGrantedSpellKeys,
   computePreparedSpellCount,
 } from '../../domain/calculations'
+import { abilityModifier, formatModifier } from '../../types/character'
 import { useWizard } from '../WizardContext'
 import './steps.css'
 
@@ -24,7 +25,10 @@ export function SpellsStep() {
   const spellListClassKey = fromSubclass ? subclass!.spellcasting!.spellListClassKey : classDef.key
   const restrictedSchools = fromSubclass ? subclass!.spellcasting!.restrictedSchools : []
 
-  const grantedKeys = new Set(computeGrantedSpellKeys(subclass))
+  const grantedKeys = new Set([
+    ...computeGrantedSpellKeys(subclass, 0),
+    ...computeGrantedSpellKeys(subclass, 1),
+  ])
   const grantedSpellName = subclass
     ? t(`class.${classDef.key}.subclasses.${subclass.key}.name`)
     : ''
@@ -48,15 +52,20 @@ export function SpellsStep() {
     level1Spells.some((s) => s.key === key),
   )
 
-  const level1Limit =
-    spellcasting.spellSelectionMode === 'preparedFromFull'
-      ? computePreparedSpellCount(
-          computeFinalAbilityScores(character.abilityScores, race?.abilityBonuses ?? {})[
-            spellcasting.ability
-          ],
-          1,
-        )
-      : spellcasting.spellsKnownOrPreparedCount!
+  const finalScores = computeFinalAbilityScores(character.abilityScores, race?.abilityBonuses ?? {})
+  const isPreparedFromFull = spellcasting.spellSelectionMode === 'preparedFromFull'
+
+  const level1Limit = isPreparedFromFull
+    ? computePreparedSpellCount(finalScores[spellcasting.ability], 1)
+    : spellcasting.spellsKnownOrPreparedCount!
+
+  const level1Formula = isPreparedFromFull
+    ? t('wizard.spells.preparedFormula', {
+        ability: t(`ability.${spellcasting.ability}`),
+        modifier: formatModifier(abilityModifier(finalScores[spellcasting.ability])),
+        className: t(`class.${classDef.key}.name`),
+      })
+    : undefined
 
   function toggle(spellKey: string, group: 'cantrip' | 'level1') {
     const isSelected = character.selectedSpells.includes(spellKey)
@@ -77,8 +86,10 @@ export function SpellsStep() {
     instructionsKey: string,
     limit: number,
     selectedCount: number,
+    formula?: string,
   ) {
     const limitReached = selectedCount >= limit
+    const hasGranted = spells.some((s) => grantedKeys.has(s.key))
     return (
       <div>
         <div className="spell-group__header">
@@ -90,6 +101,12 @@ export function SpellsStep() {
           </span>
         </div>
         <p className="helper-text">{t(instructionsKey, { count: limit })}</p>
+        {formula && <p className="helper-text">{formula}</p>}
+        {hasGranted && (
+          <p className="helper-text">
+            {t('wizard.spells.grantedNotice', { subclass: grantedSpellName })}
+          </p>
+        )}
         <div className="spell-list">
           {spells.map((spell) => {
             const granted = grantedKeys.has(spell.key)
@@ -126,6 +143,15 @@ export function SpellsStep() {
                     {spell.ritual && <span className="spell-tag">{t('wizard.spells.ritual')}</span>}
                     {spell.concentration && (
                       <span className="spell-tag">{t('wizard.spells.concentration')}</span>
+                    )}
+                    {spell.components.verbal && (
+                      <span className="spell-tag">{t('wizard.spells.componentVerbal')}</span>
+                    )}
+                    {spell.components.somatic && (
+                      <span className="spell-tag">{t('wizard.spells.componentSomatic')}</span>
+                    )}
+                    {spell.components.material && (
+                      <span className="spell-tag">{t('wizard.spells.componentMaterial')}</span>
                     )}
                   </span>
                   <span className="spell-option__meta">{metaParts.join(' · ')}</span>
@@ -170,6 +196,7 @@ export function SpellsStep() {
         'wizard.spells.chooseLevel1',
         level1Limit,
         selectedLevel1.length,
+        level1Formula,
       )}
     </div>
   )

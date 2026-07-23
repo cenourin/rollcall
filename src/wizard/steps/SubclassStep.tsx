@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next'
 import {
   Axe,
   BookOpen,
+  Info,
   Link,
   Shield,
   ShieldCheck,
@@ -14,8 +15,11 @@ import {
 } from 'lucide-react'
 import { CLASSES } from '../../data/classes'
 import { Modal } from '../../components/Modal'
+import { computeGrantedSpellKeys } from '../../domain/calculations'
 import { useWizard } from '../WizardContext'
 import { MULTI_PICK_RESOURCE_COUNTS, SINGLE_PICK_RESOURCE_KEYS } from '../resourcePickConfig'
+import { ClassProgressionTable } from './ClassProgressionTable'
+import { GrantedSpellList } from './GrantedSpellList'
 import { SubclassDetails } from './SubclassDetails'
 import './steps.css'
 
@@ -46,6 +50,13 @@ export function SubclassStep() {
   if (!classDef) return null
 
   const detailsSubclass = classDef.subclasses.find((s) => s.key === detailsKey) ?? null
+
+  const classFeaturesByLevel = new Map<number, string[]>()
+  for (const feature of classDef.features) {
+    const name = t(`class.${classDef.key}.features.${feature.key}.name`)
+    classFeaturesByLevel.set(feature.level, [...(classFeaturesByLevel.get(feature.level) ?? []), name])
+  }
+
   const singlePickResources = classDef.exclusiveResources.filter((r) =>
     SINGLE_PICK_RESOURCE_KEYS.includes(r.key),
   )
@@ -55,6 +66,13 @@ export function SubclassStep() {
   return (
     <div className="step">
       <h2>{t('wizard.steps.subclass')}</h2>
+
+      {classDef.spellcasting && (
+        <ClassProgressionTable
+          spellcasting={classDef.spellcasting}
+          featuresByLevel={classFeaturesByLevel}
+        />
+      )}
 
       {singlePickResources.map((resource) => (
         <div key={resource.key} className="equipment-group">
@@ -169,6 +187,8 @@ export function SubclassStep() {
           <div className="selection-grid">
             {classDef.subclasses.map((subclass) => {
               const selected = character.subclassKey === subclass.key
+              const grantedCantrips = computeGrantedSpellKeys(subclass, 0)
+              const grantedAtLevel1 = computeGrantedSpellKeys(subclass, 1)
               return (
                 <div
                   key={subclass.key}
@@ -185,15 +205,35 @@ export function SubclassStep() {
                     {subclass.hasSpellcasting && (
                       <span className="spell-tag">{t('wizard.subclass.spellcasting')}</span>
                     )}
+                    {subclass.spellcasting && (
+                      <span className="spell-tag">
+                        {t('wizard.subclass.cantripsBadge', {
+                          count: subclass.spellcasting.cantripsKnown,
+                        })}
+                      </span>
+                    )}
                     <p className="selection-card__description">
                       {t(`class.${classDef.key}.subclasses.${subclass.key}.description`)}
                     </p>
+                    {grantedCantrips.length > 0 && (
+                      <p className="helper-text">
+                        {t('wizard.subclass.grantedCantripLabel')}{' '}
+                        <GrantedSpellList spellKeys={grantedCantrips} />
+                      </p>
+                    )}
+                    {grantedAtLevel1.length > 0 && (
+                      <p className="helper-text">
+                        {t('wizard.subclass.grantedAtLevel1Label')}{' '}
+                        <GrantedSpellList spellKeys={grantedAtLevel1} />
+                      </p>
+                    )}
                   </button>
                   <button
                     type="button"
                     className="selection-card__details-btn"
                     onClick={() => setDetailsKey(subclass.key)}
                   >
+                    <Info size={14} aria-hidden="true" />
                     {t('wizard.classDetails.viewDetails')}
                   </button>
                 </div>

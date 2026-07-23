@@ -1,8 +1,10 @@
 import { useTranslation } from 'react-i18next'
 import type { ClassDefinition } from '../../types/character'
+import { useSubclassSpellcastingText } from '../useSubclassSpellcastingText'
 
 export function ClassDetails({ classDef }: { classDef: ClassDefinition }) {
   const { t } = useTranslation()
+  const subclassSpellcastingText = useSubclassSpellcastingText()
 
   const featuresByLevel = new Map<number, typeof classDef.features>()
   for (const feature of classDef.features) {
@@ -111,12 +113,18 @@ export function ClassDetails({ classDef }: { classDef: ClassDefinition }) {
         <section>
           <h3>{t('wizard.classDetails.subclasses')}</h3>
           <ul className="selection-card__list">
-            {classDef.subclasses.map((subclass) => (
-              <li key={subclass.key}>
-                <strong>{t(`class.${classDef.key}.subclasses.${subclass.key}.name`)}:</strong>{' '}
-                {t(`class.${classDef.key}.subclasses.${subclass.key}.description`)}
-              </li>
-            ))}
+            {classDef.subclasses.map((subclass) => {
+              const { badge, detail } = subclassSpellcastingText(classDef, subclass)
+              return (
+                <li key={subclass.key}>
+                  <strong>{t(`class.${classDef.key}.subclasses.${subclass.key}.name`)}:</strong>{' '}
+                  {badge && <span className="spell-tag">{badge}</span>}{' '}
+                  {t(`class.${classDef.key}.subclasses.${subclass.key}.description`)}
+                  <br />
+                  <span className="helper-text">{detail}</span>
+                </li>
+              )
+            })}
           </ul>
         </section>
       )}
