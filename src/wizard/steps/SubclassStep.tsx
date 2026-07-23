@@ -51,10 +51,13 @@ export function SubclassStep() {
 
   const detailsSubclass = classDef.subclasses.find((s) => s.key === detailsKey) ?? null
 
-  const classFeaturesByLevel = new Map<number, string[]>()
+  const classFeaturesByLevel = new Map<number, { key: string; name: string }[]>()
   for (const feature of classDef.features) {
     const name = t(`class.${classDef.key}.features.${feature.key}.name`)
-    classFeaturesByLevel.set(feature.level, [...(classFeaturesByLevel.get(feature.level) ?? []), name])
+    classFeaturesByLevel.set(feature.level, [
+      ...(classFeaturesByLevel.get(feature.level) ?? []),
+      { key: feature.key, name },
+    ])
   }
 
   const singlePickResources = classDef.exclusiveResources.filter((r) =>
