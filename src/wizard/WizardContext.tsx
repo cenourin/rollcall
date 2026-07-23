@@ -19,7 +19,6 @@ const initialCharacter: Character = {
   selectedSpells: [],
   currentHp: null,
   tempHp: 0,
-  spellSlotsUsedLevel1: 0,
   ragesUsed: 0,
   hpGains: [],
 }

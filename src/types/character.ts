@@ -281,7 +281,6 @@ export interface Character {
   currentHp: number | null
   /** session-tracked counters, editable post-save on the shared character page */
   tempHp: number
-  spellSlotsUsedLevel1: number
   ragesUsed: number
   /** hit-die value gained at each level above 1 (rolled or averaged, player's choice at level-up) — character level is derived as hpGains.length + 1 */
   hpGains: number[]

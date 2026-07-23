@@ -11,7 +11,6 @@ import {
   Heart,
   Pencil,
   Shield,
-  Sparkles,
   Star,
   TrendingUp,
   Zap,
@@ -229,7 +228,6 @@ export function CharacterSheet({
   const knownCantrips = knownSpells.filter((s) => s.level === 0)
   const knownLeveledSpells = knownSpells.filter((s) => s.level > 0)
 
-  const maxSpellSlotsLevel1 = classDef.spellcasting?.spellSlotsLevel1 ?? 0
   const level1Progression = classDef.levelProgression?.find((p) => p.level === 1)
   const maxRages = typeof level1Progression?.ragesPerDay === 'number' ? level1Progression.ragesPerDay : 0
 
@@ -336,7 +334,7 @@ export function CharacterSheet({
             )}
           </span>
         </div>
-        <p className="helper-text">
+        <p className="helper-text character-sheet__summary">
           {t(`race.${race.key}.name`)} · {t(`class.${classDef.key}.name`)}
           {subclass && ` (${t(`class.${classDef.key}.subclasses.${subclass.key}.name`)})`} ·{' '}
           {t(`background.${background.key}.name`)}
@@ -422,40 +420,6 @@ export function CharacterSheet({
           </span>
           <span className="stat-tile__value">{passivePerception}</span>
         </div>
-        {maxSpellSlotsLevel1 > 0 && (
-          <div className="stat-tile">
-            <Sparkles size={18} aria-hidden="true" className="stat-tile__icon" />
-            <span className="stat-tile__label">{t('characterPage.spellSlotsUsed')}</span>
-            <span className="stat-tile__value stat-tile__value--editable">
-              <span>
-                {character.spellSlotsUsedLevel1} / {maxSpellSlotsLevel1}
-              </span>
-              {editable && (
-                <Stepper
-                  value={character.spellSlotsUsedLevel1}
-                  min={0}
-                  max={maxSpellSlotsLevel1}
-                  decreaseLabel={t('characterPage.decrease', {
-                    field: t('characterPage.spellSlotsUsed'),
-                  })}
-                  increaseLabel={t('characterPage.increase', {
-                    field: t('characterPage.spellSlotsUsed'),
-                  })}
-                  onIncrement={() =>
-                    onFieldChange?.({
-                      spellSlotsUsedLevel1: clamp(character.spellSlotsUsedLevel1 + 1, maxSpellSlotsLevel1),
-                    })
-                  }
-                  onDecrement={() =>
-                    onFieldChange?.({
-                      spellSlotsUsedLevel1: clamp(character.spellSlotsUsedLevel1 - 1, maxSpellSlotsLevel1),
-                    })
-                  }
-                />
-              )}
-            </span>
-          </div>
-        )}
         {maxRages > 0 && (
           <div className="stat-tile">
             <Flame size={18} aria-hidden="true" className="stat-tile__icon" />
@@ -672,26 +636,6 @@ export function CharacterSheet({
       </section>
 
       <section>
-        <h3>{t('wizard.finalSheet.equipment')}</h3>
-        <ul className="tag-list">
-          {equipmentEntries.map(({ text: item, slots }) => {
-            const meta = describeEquipmentItem(item, t)
-            const unresolved = slots.some((slot) =>
-              slot.kind === 'weapon'
-                ? !character.weaponSlotChoices[slot.id]
-                : !character.toolSlotChoices[slot.id],
-            )
-            return (
-              <li key={item} className={unresolved ? 'tag-list__item--unresolved' : undefined}>
-                <span>{item}</span>
-                {meta && <span className="equipment-option__meta">{meta}</span>}
-              </li>
-            )
-          })}
-        </ul>
-      </section>
-
-      <section>
         <h3>{t('wizard.finalSheet.attacks')}</h3>
         <ul className="tag-list">
           {attacks.map((weapon) => {
@@ -708,6 +652,26 @@ export function CharacterSheet({
                     .filter(Boolean)
                     .join(' · ')}
                 </span>
+              </li>
+            )
+          })}
+        </ul>
+      </section>
+
+      <section>
+        <h3>{t('wizard.finalSheet.equipment')}</h3>
+        <ul className="tag-list">
+          {equipmentEntries.map(({ text: item, slots }) => {
+            const meta = describeEquipmentItem(item, t)
+            const unresolved = slots.some((slot) =>
+              slot.kind === 'weapon'
+                ? !character.weaponSlotChoices[slot.id]
+                : !character.toolSlotChoices[slot.id],
+            )
+            return (
+              <li key={item} className={unresolved ? 'tag-list__item--unresolved' : undefined}>
+                <span>{item}</span>
+                {meta && <span className="equipment-option__meta">{meta}</span>}
               </li>
             )
           })}

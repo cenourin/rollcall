@@ -32,7 +32,6 @@ export function CharacterPage() {
           loaded && {
             ...loaded,
             tempHp: loaded.tempHp ?? 0,
-            spellSlotsUsedLevel1: loaded.spellSlotsUsedLevel1 ?? 0,
             ragesUsed: loaded.ragesUsed ?? 0,
             hpGains: loaded.hpGains ?? [],
           },
@@ -67,7 +66,6 @@ export function CharacterPage() {
     character?.name,
     character?.currentHp,
     character?.tempHp,
-    character?.spellSlotsUsedLevel1,
     character?.ragesUsed,
     character?.hpGains,
   ])
