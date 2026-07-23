@@ -23,7 +23,16 @@
   /* 'Schmaltzy' is the brand display font but isn't freely licensed for web embedding;
      using Cinzel (Google Fonts, open license) as the working fallback until it's sourced. */
   --font-display: 'Schmaltzy', 'Cinzel', serif;
-  --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+
+  /* Continuous-corner radius scale (iOS-style rounding) and a spring-ish easing
+     curve, applied consistently across cards, sheets, buttons and chips. */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-full: 999px;
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-standard: cubic-bezier(0.25, 0.1, 0.25, 1);
 
   color-scheme: dark;
   font: 16px/1.5 var(--font-body);
@@ -66,6 +75,8 @@ p {
 button {
   font-family: var(--font-body);
   cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.15s var(--ease-spring), opacity 0.15s ease;
 }
 
 button:disabled {
@@ -73,12 +84,18 @@ button:disabled {
   opacity: 0.5;
 }
 
+button:not(:disabled):active {
+  transform: scale(0.97);
+}
+
 input,
 select {
   font-family: var(--font-body);
   color: var(--color-text);
-  background: var(--color-bg);
-  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  transition: border-color 0.15s ease, background-color 0.15s ease;
 }
 
 input:focus,

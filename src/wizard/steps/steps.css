@@ -19,7 +19,8 @@
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-top: 3px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: var(--radius-md);
+  transition: box-shadow 0.2s ease, transform 0.2s var(--ease-spring), border-color 0.2s ease;
   padding: 1rem;
   color: var(--color-text);
   display: flex;
@@ -33,6 +34,11 @@
   box-shadow:
     0 0 0 1px var(--color-primary),
     0 0 22px 2px color-mix(in srgb, var(--color-primary) 45%, transparent);
+}
+
+.selection-card:has(.selection-card__select-area:hover) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
 }
 
 .race-card__badges {
@@ -59,7 +65,8 @@
 }
 
 .race-card__stats,
-.class-card__stats {
+.class-card__stats,
+.background-card__stats {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -71,7 +78,8 @@
 }
 
 .race-card__stats li,
-.class-card__stats li {
+.class-card__stats li,
+.background-card__stats li {
   display: flex;
   align-items: flex-start;
   gap: 0.5rem;
@@ -79,7 +87,8 @@
 }
 
 .race-card__stats svg,
-.class-card__stats svg {
+.class-card__stats svg,
+.background-card__stats svg {
   flex-shrink: 0;
   margin-top: 0.15rem;
   color: var(--color-primary);
@@ -100,7 +109,7 @@
   padding: 0.2rem 0.65rem;
   border-radius: 999px;
   background: var(--color-magical);
-  color: var(--color-magical-text);
+  color: #ffffff;
   border: 1px solid var(--color-magical);
 }
 
@@ -146,20 +155,33 @@
 
 .selection-card__details-btn {
   align-self: flex-start;
-  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: color-mix(in srgb, var(--color-primary) 15%, transparent);
   border: none;
-  padding: 0;
+  border-radius: 999px;
+  padding: 0.3rem 0.75rem;
   margin-top: 0.25rem;
   color: var(--color-primary);
   font: inherit;
-  font-size: 0.8rem;
+  font-size: 0.75rem;
   font-weight: 600;
-  text-decoration: underline;
+  text-decoration: none;
   cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.selection-card__details-btn svg {
+  flex-shrink: 0;
 }
 
 .selection-card__details-btn:hover {
-  color: var(--color-text);
+  background: color-mix(in srgb, var(--color-primary) 25%, transparent);
+}
+
+.selection-card__details-btn:active {
+  transform: scale(0.96);
 }
 
 .field-group {
@@ -176,8 +198,8 @@
 
 .field-group input,
 .field-group select {
-  padding: 0.6rem;
-  border-radius: 6px;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-sm);
 }
 
 .checkbox-list {
@@ -206,7 +228,7 @@
 .equipment-group {
   background: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: var(--radius-md);
   padding: 0.9rem 1rem;
 }
 
@@ -233,7 +255,7 @@
   order: 2;
 }
 
-.equipment-group--fixed .equipment-option__text {
+.equipment-group--fixed .equipment-option__items {
   order: 1;
 }
 
@@ -250,7 +272,7 @@
   gap: 0.6rem;
   background: var(--color-bg);
   border: 1px solid var(--color-border);
-  border-radius: 6px;
+  border-radius: var(--radius-sm);
   padding: 0.7rem 0.8rem;
   color: inherit;
   font: inherit;
@@ -285,6 +307,18 @@
   color: var(--color-primary);
 }
 
+.equipment-option__items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.equipment-option__item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
 .equipment-option__text {
   font-size: 0.95rem;
   line-height: 1.4;
@@ -292,6 +326,13 @@
 
 .equipment-option__text::first-letter {
   text-transform: uppercase;
+}
+
+.equipment-option__meta {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--color-text-muted);
 }
 
 .tag-list {
@@ -306,7 +347,7 @@
 .tag-list li {
   background: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-radius: 6px;
+  border-radius: var(--radius-sm);
   padding: 0.35rem 0.7rem;
   font-size: 0.95rem;
   color: var(--color-text);
@@ -323,6 +364,10 @@
   margin-top: 0.75rem;
   font-weight: 600;
   color: var(--color-primary);
+}
+
+.gold-badge__highlight {
+  color: #ffffff;
 }
 
 .spell-group__header {
@@ -367,7 +412,7 @@
   gap: 0.75rem;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: var(--radius-md);
   padding: 0.75rem 0.9rem;
   cursor: pointer;
   transition: border-color 0.15s ease, background-color 0.15s ease;
@@ -397,8 +442,41 @@
   flex-shrink: 0;
 }
 
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 0.6rem;
+  margin-top: 0.75rem;
+}
+
+.skill-option {
+  align-items: center;
+  padding: 0.6rem 0.85rem;
+}
+
+.skill-option input[type='checkbox'] {
+  margin-top: 0;
+}
+
 .skill-option__body {
-  font-size: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  font-size: 0.95rem;
+  min-width: 0;
+}
+
+.skill-option__ability {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-text-muted);
+}
+
+.skill-option__reason {
+  font-size: 0.75rem;
+  color: var(--color-primary);
 }
 
 .spell-option__body {
@@ -424,6 +502,35 @@
   border-radius: 999px;
   background: var(--color-magical);
   color: var(--color-text);
+}
+
+.spell-tag--cantrip {
+  background: transparent;
+  border: 1px solid var(--color-border);
+  color: var(--color-text-muted, var(--color-text));
+}
+
+.granted-spell-list {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.spell-tag--note {
+  margin-left: 0.5rem;
+  text-transform: none;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: normal;
+  background: transparent;
+  border: 1px dashed var(--color-border);
+  color: var(--color-text-muted);
+}
+
+.granted-spell-list__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
 }
 
 .spell-option__meta {
@@ -456,9 +563,14 @@
 .class-details__meta {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 0.5rem 1.5rem;
   font-size: 0.95rem;
   color: var(--color-text);
+}
+
+.class-details__meta .gold-badge {
+  margin-top: 0;
 }
 
 .class-details__level + .class-details__level {
@@ -493,7 +605,7 @@
 .ability-chip {
   width: 3rem;
   height: 3rem;
-  border-radius: 8px;
+  border-radius: var(--radius-md);
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   color: var(--color-text);
@@ -525,7 +637,7 @@
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-top: 3px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: var(--radius-md);
   padding: 1rem;
   color: var(--color-text);
   display: flex;
@@ -566,4 +678,63 @@
 .ability-slot__hint {
   font-size: 0.75rem;
   color: var(--color-text-muted);
+}
+
+.class-progression {
+  margin-top: 0.5rem;
+}
+
+.class-progression__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: var(--color-primary);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.class-progression__toggle:hover {
+  color: var(--color-text);
+}
+
+.class-progression__scroll {
+  margin-top: 0.75rem;
+  overflow-x: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.class-progression__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.class-progression__table th,
+.class-progression__table td {
+  padding: 0.45rem 0.65rem;
+  text-align: center;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.class-progression__table th {
+  background: var(--color-surface);
+  color: var(--color-text-muted);
+  font-weight: 600;
+  white-space: normal;
+}
+
+.class-progression__table td:nth-child(3) {
+  text-align: left;
+  white-space: normal;
+}
+
+.class-progression__table tbody tr:last-child td {
+  border-bottom: none;
 }
