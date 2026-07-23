@@ -1,8 +1,13 @@
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { CLASSES } from '../../data/classes'
 import { RACES } from '../../data/races'
 import { ABILITY_KEYS, abilityModifier, formatModifier, type AbilityKey } from '../../types/character'
-import { computeFinalAbilityScores } from '../../domain/calculations'
+import {
+  computeFinalAbilityScores,
+  computeSpellAttackBonus,
+  computeSpellSaveDc,
+} from '../../domain/calculations'
 import { useWizard } from '../WizardContext'
 import { STANDARD_ARRAY } from '../validation'
 import './steps.css'
@@ -15,6 +20,13 @@ export function AbilityScoresStep() {
   const finalScores = race
     ? computeFinalAbilityScores(character.abilityScores, race.abilityBonuses)
     : character.abilityScores
+
+  const classDef = CLASSES.find((c) => c.key === character.classKey) ?? null
+  const subclass = classDef?.subclasses.find((s) => s.key === character.subclassKey) ?? null
+  const spellcasting = classDef?.spellcasting ?? subclass?.spellcasting ?? null
+  const spellcastingAssigned = spellcasting
+    ? character.abilityScores[spellcasting.ability] > 0
+    : false
 
   const usedValues = Object.values(character.abilityScores).filter((v) => v > 0)
 
@@ -37,6 +49,35 @@ export function AbilityScoresStep() {
     <div className="step">
       <h2>{t('wizard.steps.abilityScores')}</h2>
       <p className="helper-text">{t('wizard.abilityScores.instructions')}</p>
+
+      {spellcasting && (
+        <div className="spellcasting-summary">
+          <span className="spellcasting-summary__item">
+            <span className="spellcasting-summary__label">
+              {t('wizard.abilityScores.spellcastingAbility')}
+            </span>
+            <span className="spellcasting-summary__value">
+              {t(`ability.${spellcasting.ability}`)}
+            </span>
+          </span>
+          <span className="spellcasting-summary__item">
+            <span className="spellcasting-summary__label">{t('wizard.finalSheet.spellSaveDc')}</span>
+            <span className="spellcasting-summary__value">
+              {spellcastingAssigned ? computeSpellSaveDc(finalScores[spellcasting.ability]) : '—'}
+            </span>
+          </span>
+          <span className="spellcasting-summary__item">
+            <span className="spellcasting-summary__label">
+              {t('wizard.finalSheet.spellAttackBonus')}
+            </span>
+            <span className="spellcasting-summary__value">
+              {spellcastingAssigned
+                ? formatModifier(computeSpellAttackBonus(finalScores[spellcasting.ability]))
+                : '—'}
+            </span>
+          </span>
+        </div>
+      )}
 
       <div className="ability-pool">
         {STANDARD_ARRAY.map((value) => {
