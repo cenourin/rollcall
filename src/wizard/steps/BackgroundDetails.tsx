@@ -18,10 +18,15 @@ export function BackgroundDetails({ background }: { background: BackgroundDefini
       <div className="class-details__meta">
         <span className="gold-badge">
           {t('wizard.equipment.gold')}: {background.goldPieces} po
+          {background.languages > 0 && (
+            <>
+              ,{' '}
+              <span className="gold-badge__highlight">
+                {t('wizard.backgroundDetails.languages', { count: background.languages })}
+              </span>
+            </>
+          )}
         </span>
-        {background.languages > 0 && (
-          <span>{t('wizard.backgroundDetails.languages', { count: background.languages })}</span>
-        )}
       </div>
 
       <section>

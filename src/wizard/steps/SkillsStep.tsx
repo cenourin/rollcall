@@ -2,9 +2,11 @@ import { useTranslation } from 'react-i18next'
 import { CLASSES } from '../../data/classes'
 import { RACES } from '../../data/races'
 import { BACKGROUNDS } from '../../data/backgrounds'
-import type { SkillKey } from '../../types/character'
+import { SKILLS, type SkillKey } from '../../types/character'
 import { useWizard } from '../WizardContext'
 import './steps.css'
+
+const SKILL_ABILITY = new Map(SKILLS.map((s) => [s.key, s.ability]))
 
 export function SkillsStep() {
   const { t } = useTranslation()
@@ -61,16 +63,16 @@ export function SkillsStep() {
       </p>
 
       {ungrantedElsewhere.length > 0 && (
-        <ul className="selection-card__list">
+        <ul className="tag-list">
           {ungrantedElsewhere.map((s) => (
             <li key={s}>
-              {t(`skill.${s}`)} — {grantedReason(s)}
+              {t(`skill.${s}`)} · {grantedReason(s)}
             </li>
           ))}
         </ul>
       )}
 
-      <div className="spell-list">
+      <div className="skill-grid">
         {classDef.skillChoices.options.map((skill) => {
           const reason = grantedReason(skill)
           const alreadyHas = reason !== null
@@ -93,8 +95,9 @@ export function SkillsStep() {
                 onChange={() => toggleSkill(skill)}
               />
               <span className="skill-option__body">
-                {t(`skill.${skill}`)}
-                {reason && <span className="helper-text"> — {reason}</span>}
+                <span>{t(`skill.${skill}`)}</span>
+                <span className="skill-option__ability">{t(`ability.${SKILL_ABILITY.get(skill)}`)}</span>
+                {reason && <span className="skill-option__reason">{reason}</span>}
               </span>
             </label>
           )
