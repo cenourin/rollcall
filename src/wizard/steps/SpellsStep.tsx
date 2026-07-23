@@ -9,14 +9,26 @@ import {
   computeGrantedSpellKeys,
   computePreparedSpellCount,
 } from '../../domain/calculations'
-import { abilityModifier, formatModifier } from '../../types/character'
+import {
+  abilityModifier,
+  formatModifier,
+  type CastingTimeCategory,
+  type SpellSchoolKey,
+} from '../../types/character'
 import { useWizard } from '../WizardContext'
+import { FilterChipGroup } from '../../components/FilterChipGroup'
 import './steps.css'
+
+const FILTERABLE_CASTING_TIMES: CastingTimeCategory[] = ['action', 'bonusAction', 'reaction']
 
 export function SpellsStep() {
   const { t } = useTranslation()
   const { character, dispatch } = useWizard()
   const [expandedSpells, setExpandedSpells] = useState<Set<string>>(new Set())
+  const [schoolFilter, setSchoolFilter] = useState<SpellSchoolKey | null>(null)
+  const [castingTimeFilter, setCastingTimeFilter] = useState<CastingTimeCategory | null>(null)
+  const [ritualOnly, setRitualOnly] = useState(false)
+  const [concentrationOnly, setConcentrationOnly] = useState(false)
 
   function toggleExpanded(spellKey: string, event: React.MouseEvent) {
     event.preventDefault()
@@ -65,6 +77,32 @@ export function SpellsStep() {
   const selectedLevel1 = character.selectedSpells.filter((key) =>
     level1Spells.some((s) => s.key === key),
   )
+
+  const availableSchools = [...new Set([...cantrips, ...level1Spells].map((s) => s.school))].sort()
+  const availableCastingTimes = FILTERABLE_CASTING_TIMES.filter((category) =>
+    [...cantrips, ...level1Spells].some((s) => s.castingTimeCategory === category),
+  )
+  const hasActiveFilters =
+    schoolFilter !== null || castingTimeFilter !== null || ritualOnly || concentrationOnly
+
+  function matchesFilters(spell: (typeof cantrips)[number]) {
+    return (
+      (!schoolFilter || spell.school === schoolFilter) &&
+      (!castingTimeFilter || spell.castingTimeCategory === castingTimeFilter) &&
+      (!ritualOnly || spell.ritual) &&
+      (!concentrationOnly || spell.concentration)
+    )
+  }
+
+  const filteredCantrips = cantrips.filter((s) => grantedKeys.has(s.key) || matchesFilters(s))
+  const filteredLevel1Spells = level1Spells.filter((s) => grantedKeys.has(s.key) || matchesFilters(s))
+
+  function clearFilters() {
+    setSchoolFilter(null)
+    setCastingTimeFilter(null)
+    setRitualOnly(false)
+    setConcentrationOnly(false)
+  }
 
   const finalScores = computeFinalAbilityScores(character.abilityScores, race?.abilityBonuses ?? {})
   const isPreparedFromFull = spellcasting.spellSelectionMode === 'preparedFromFull'
@@ -121,6 +159,7 @@ export function SpellsStep() {
             {t('wizard.spells.grantedNotice', { subclass: grantedSpellName })}
           </p>
         )}
+        {spells.length === 0 && <p className="filter-no-results">{t('wizard.filters.noResults')}</p>}
         <div className="spell-list">
           {spells.map((spell) => {
             const granted = grantedKeys.has(spell.key)
@@ -212,8 +251,50 @@ export function SpellsStep() {
         </p>
       )}
 
+      <div className="filter-bar">
+        <FilterChipGroup
+          label={t('wizard.spells.filterBySchool')}
+          value={schoolFilter}
+          onChange={setSchoolFilter}
+          options={availableSchools.map((school) => ({
+            key: school,
+            label: t(`spellSchool.${school}`),
+          }))}
+        />
+        <FilterChipGroup
+          label={t('wizard.spells.filterByCastingTime')}
+          value={castingTimeFilter}
+          onChange={setCastingTimeFilter}
+          options={availableCastingTimes.map((category) => ({
+            key: category,
+            label: t(`wizard.spells.castingTimeCategory.${category}`),
+          }))}
+        />
+        <button
+          type="button"
+          className={'filter-chip' + (ritualOnly ? ' filter-chip--active' : '')}
+          aria-pressed={ritualOnly}
+          onClick={() => setRitualOnly((v) => !v)}
+        >
+          {t('wizard.spells.ritual')}
+        </button>
+        <button
+          type="button"
+          className={'filter-chip' + (concentrationOnly ? ' filter-chip--active' : '')}
+          aria-pressed={concentrationOnly}
+          onClick={() => setConcentrationOnly((v) => !v)}
+        >
+          {t('wizard.spells.concentration')}
+        </button>
+        {hasActiveFilters && (
+          <button type="button" className="filter-bar__clear" onClick={clearFilters}>
+            {t('wizard.filters.clear')}
+          </button>
+        )}
+      </div>
+
       {renderSpellGroup(
-        cantrips,
+        filteredCantrips,
         'cantrip',
         'wizard.spells.cantrips',
         'wizard.spells.chooseCantrips',
@@ -222,7 +303,7 @@ export function SpellsStep() {
       )}
 
       {renderSpellGroup(
-        level1Spells,
+        filteredLevel1Spells,
         'level1',
         'wizard.spells.level1',
         'wizard.spells.chooseLevel1',
