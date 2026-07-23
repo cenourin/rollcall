@@ -206,3 +206,32 @@
   background: var(--color-danger);
   color: var(--color-text);
 }
+
+@media (max-width: 600px) {
+  .wizard-layout {
+    padding: 1rem;
+  }
+
+  .wizard-timeline__circle {
+    width: 26px;
+    height: 26px;
+    font-size: 0.75rem;
+  }
+
+  .wizard-timeline__item::before {
+    top: 12px;
+  }
+
+  .wizard-timeline__label {
+    display: none;
+  }
+
+  .wizard-timeline__item--active .wizard-timeline__label {
+    display: block;
+    position: absolute;
+    top: 100%;
+    margin-top: 0.35rem;
+    font-size: 0.65rem;
+    white-space: nowrap;
+  }
+}
