@@ -165,6 +165,31 @@
       "nivel": 20,
       "nome": "Auto Aperfeiçoamento",
       "descricao": "Se você rolar iniciativa e não tiver nenhum ponto de chi, recupera 4 pontos de chi."
+    },
+    {
+      "nivel": 4,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 8,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 12,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 16,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 19,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
     }
   ],
   "conjuracao": {

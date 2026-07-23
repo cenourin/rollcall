@@ -135,6 +135,31 @@
       "nivel": 20,
       "nome": "Campeão Primitivo",
       "descricao": "Seus valores de Força e Constituição aumentam em 4. Seu máximo para esses valores agora é 24."
+    },
+    {
+      "nivel": 4,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 8,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 12,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 16,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 19,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
     }
   ],
   "conjuracao": {
@@ -144,6 +169,28 @@
     "truques_iniciais": 0,
     "magias_iniciais": 0
   },
+  "progressao_recursos": [
+    { "nivel": 1, "furias": 2, "dano_furia": 2 },
+    { "nivel": 2, "furias": 2, "dano_furia": 2 },
+    { "nivel": 3, "furias": 3, "dano_furia": 2 },
+    { "nivel": 4, "furias": 3, "dano_furia": 2 },
+    { "nivel": 5, "furias": 3, "dano_furia": 2 },
+    { "nivel": 6, "furias": 4, "dano_furia": 2 },
+    { "nivel": 7, "furias": 4, "dano_furia": 2 },
+    { "nivel": 8, "furias": 4, "dano_furia": 2 },
+    { "nivel": 9, "furias": 4, "dano_furia": 3 },
+    { "nivel": 10, "furias": 4, "dano_furia": 3 },
+    { "nivel": 11, "furias": 4, "dano_furia": 3 },
+    { "nivel": 12, "furias": 5, "dano_furia": 3 },
+    { "nivel": 13, "furias": 5, "dano_furia": 3 },
+    { "nivel": 14, "furias": 5, "dano_furia": 3 },
+    { "nivel": 15, "furias": 5, "dano_furia": 4 },
+    { "nivel": 16, "furias": 5, "dano_furia": 4 },
+    { "nivel": 17, "furias": 6, "dano_furia": 4 },
+    { "nivel": 18, "furias": 6, "dano_furia": 4 },
+    { "nivel": 19, "furias": 6, "dano_furia": 4 },
+    { "nivel": 20, "furias": "ilimitado", "dano_furia": 4 }
+  ],
   "recursos_exclusivos": [],
   "subclasses": [
     {

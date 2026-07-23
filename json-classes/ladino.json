@@ -160,6 +160,36 @@
       "nivel": 20,
       "nome": "Golpe de Sorte",
       "descricao": "No 20º nível, se um ataque seu falhar contra um alvo ao seu alcance, você pode transformar essa falha em um acerto. Ou se falhar em um teste qualquer, você pode tratar a jogada desse mesmo teste como 20 natural (um uso por descanso curto ou longo)."
+    },
+    {
+      "nivel": 4,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 10º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 8,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 10º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 10,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 10º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 12,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 10º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 16,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 10º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 19,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 10º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
     }
   ],
   "conjuracao": {

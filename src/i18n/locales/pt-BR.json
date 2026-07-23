@@ -572,6 +572,26 @@
         "campeao_primitivo": {
           "name": "Campeão Primitivo",
           "description": "Seus valores de Força e Constituição aumentam em 4. Seu máximo para esses valores agora é 24."
+        },
+        "incremento_no_valor_de_habilidade": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_8": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_12": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_16": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_19": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
         }
       },
       "resources": {},
@@ -729,6 +749,26 @@
         "inspiracao_superior": {
           "name": "Inspiração Superior",
           "description": "Ao rolar iniciativa sem ter usos restantes de Inspiração de Bardo, você recupera um uso."
+        },
+        "incremento_no_valor_de_habilidade": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_8": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_12": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_16": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_19": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
         }
       },
       "resources": {},
@@ -861,6 +901,26 @@
         "mestre_mistico": {
           "name": "Mestre Místico",
           "description": "Gaste 1 minuto suplicando ao seu patrono para recuperar todos os espaços de magia gastos da característica Magia de Pacto (1/descanso longo)."
+        },
+        "incremento_no_valor_de_habilidade": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_8": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_12": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_16": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_19": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
         }
       },
       "resources": {
@@ -1524,6 +1584,26 @@
         "arquidruida": {
           "name": "Arquidruida",
           "description": "Você pode usar sua Forma Selvagem um número ilimitado de vezes e ignora os componentes verbais e somáticos de magias que não consumam materiais."
+        },
+        "incremento_no_valor_de_habilidade": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_8": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_12": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_16": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_19": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
         }
       },
       "resources": {},
@@ -1657,44 +1737,64 @@
         "restauracao_mistica": {
           "name": "Restauração Mística",
           "description": "Você recupera 4 pontos de feitiçaria gastos sempre que você terminar um descanso curto."
+        },
+        "incremento_no_valor_de_habilidade": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_8": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_12": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_16": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_19": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
         }
       },
       "resources": {
         "opcoes_de_metamagica": {
           "name": "Metamágica",
-          "description": "Formas de distorcer as magias do feiticeiro para se adequarem às suas necessidades, custeadas em pontos de feitiçaria.",
+          "description": "No 3° nível, você adquire a habilidade de distorcer suas magias para se adequarem às suas necessidades. Você ganha duas das seguintes opções de Metamágica, à sua escolha. Você adquire outra no 10° e 17° nível. Você pode usar apenas uma opção de Metamágica em uma magia quando a conjura, a não ser que esteja descrito o contrário.",
           "options": {
             "magia_acelerada": {
               "name": "Magia Acelerada",
-              "description": "Gaste 2 pontos de feitiçaria para mudar o tempo de conjuração de uma magia de 1 ação para 1 ação bônus."
+              "description": "Quando você conjurar uma magia que tenha um tempo de conjuração de 1 ação, você pode gastar 2 pontos de feitiçaria para mudar o tempo de conjuração para 1 ação bônus para essa magia."
             },
             "magia_aumentada": {
               "name": "Magia Aumentada",
-              "description": "Gaste 3 pontos de feitiçaria para impor desvantagem no primeiro teste de resistência de um alvo contra sua magia."
+              "description": "Quando você conjura uma magia que obriga uma criatura a realizar um teste de resistência contra o seu efeito, você pode gastar 3 pontos de feitiçaria para dar desvantagem a um alvo da magia no primeiro teste de resistência feito contra ela."
             },
             "magia_cuidadosa": {
               "name": "Magia Cuidadosa",
-              "description": "Gaste 1 ponto de feitiçaria para proteger um número de criaturas (até o seu mod. de Carisma) da sua magia; elas passam automaticamente no teste de resistência."
+              "description": "Quando você conjurar uma magia que obriga outras criaturas a realizarem um teste de resistência, você pode proteger algumas dessas criaturas da força total da magia. Para tanto, você gasta 1 ponto de feitiçaria e escolhe um número dessas criaturas até o seu modificador de Carisma (mínimo de uma criatura). Uma criatura escolhida passa automaticamente no teste de resistência contra a magia."
             },
             "magia_distante": {
               "name": "Magia Distante",
-              "description": "Gaste 1 ponto de feitiçaria para dobrar o alcance de uma magia, ou aumentar o alcance de uma magia de toque para 9 metros."
+              "description": "Quando você conjurar uma magia que tenha distância de 1,5 metro ou maior, você pode gastar 1 ponto de feitiçaria para dobrar o alcance da magia. Quando você conjura uma magia com alcance de toque, você pode gastar 1 ponto de feitiçaria para mudar o alcance da magia para 9 metros."
             },
             "magia_duplicada": {
               "name": "Magia Duplicada",
-              "description": "Gaste pontos de feitiçaria iguais ao nível da magia para adicionar um segundo alvo a uma magia de alvo único."
+              "description": "Quando você conjurar uma magia que seja incapaz de ter mais de uma criatura como alvo no nível atual dela e não possua alcance pessoal, você pode gastar um número de pontos de feitiçaria igual ao nível da magia para ter uma segunda criatura, no alcance da magia, como alvo (1 ponto de feitiçaria se a magia for um truque)."
             },
             "magia_estendida": {
               "name": "Magia Estendida",
-              "description": "Gaste 1 ponto de feitiçaria para dobrar a duração de uma magia que dure pelo menos 1 minuto (até o máximo de 24 horas)."
+              "description": "Quando você conjurar uma magia que tenha duração de 1 minuto ou maior, você pode gastar 1 ponto de feitiçaria para dobrar sua duração, até uma duração máxima de 24 horas."
             },
             "magia_potencializada": {
               "name": "Magia Potencializada",
-              "description": "Gaste 1 ponto de feitiçaria para rolar novamente um número de dados de dano até o seu modificador de Carisma. Pode ser usada junto com outra Metamágica."
+              "description": "Quando você rola o dano de uma magia, você pode gastar 1 ponto de feitiçaria para jogar novamente um número de dados de dano, até seu modificador de Carisma (mínimo de um). Você deve usar a nova rolagem. Você pode usar Magia Potencializada mesmo que você já tenha usado uma opção diferente de Metamágica durante a conjuração da magia."
             },
             "magia_sutil": {
               "name": "Magia Sutil",
-              "description": "Gaste 1 ponto de feitiçaria para conjurar uma magia sem componentes somáticos ou verbais."
+              "description": "Quando você conjurar uma magia, você pode gastar 1 ponto de feitiçaria para fazê-lo sem qualquer componente somático ou verbal."
             }
           }
         }
@@ -1844,6 +1944,34 @@
         "indomavel": {
           "name": "Indomável",
           "description": "Você pode jogar de novo um teste de resistência que falhou (deve usar o novo valor). Requer descanso longo para usar novamente. Ganha usos adicionais nos níveis 13 e 17."
+        },
+        "incremento_no_valor_de_habilidade": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 6º, 8º, 12º, 14º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_6": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 6º, 8º, 12º, 14º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_8": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 6º, 8º, 12º, 14º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_12": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 6º, 8º, 12º, 14º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_14": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 6º, 8º, 12º, 14º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_16": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 6º, 8º, 12º, 14º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_19": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 6º, 8º, 12º, 14º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
         }
       },
       "resources": {
@@ -2170,6 +2298,30 @@
         "golpe_de_sorte": {
           "name": "Golpe de Sorte",
           "description": "No 20º nível, se um ataque seu falhar contra um alvo ao seu alcance, você pode transformar essa falha em um acerto. Ou se falhar em um teste qualquer, você pode tratar a jogada desse mesmo teste como 20 natural (um uso por descanso curto ou longo)."
+        },
+        "incremento_no_valor_de_habilidade": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 10º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_8": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 10º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_10": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 10º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_12": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 10º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_16": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 10º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_19": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 10º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
         }
       },
       "resources": {},
@@ -2335,6 +2487,26 @@
         "assinatura_magica": {
           "name": "Assinatura Mágica",
           "description": "Escolha duas magias de 3º nível do seu grimório. Elas estão sempre preparadas, não contam no seu limite de magias preparadas e você pode conjurar cada uma delas uma vez por dia sem gastar espaço de magia."
+        },
+        "incremento_no_valor_de_habilidade": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_8": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_12": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_16": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_19": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
         }
       },
       "resources": {},
@@ -2667,6 +2839,26 @@
         "auto_aperfeicoamento": {
           "name": "Auto Aperfeiçoamento",
           "description": "Se você rolar iniciativa e não tiver nenhum ponto de chi, recupera 4 pontos de chi."
+        },
+        "incremento_no_valor_de_habilidade": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_8": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_12": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_16": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_19": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
         }
       },
       "resources": {
@@ -2911,6 +3103,26 @@
         "toque_purificador": {
           "name": "Toque Purificador",
           "description": "Com uma ação, você pode terminar uma magia em si mesmo ou em uma criatura voluntária tocada (usos iguais ao modificador de Carisma por descanso longo)."
+        },
+        "incremento_no_valor_de_habilidade": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_8": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_12": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_16": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_19": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
         }
       },
       "resources": {
@@ -3125,6 +3337,26 @@
         "matador_de_inimigos": {
           "name": "Matador de Inimigos",
           "description": "Uma vez em cada um dos seus turnos, você pode adicionar seu modificador de Sabedoria na jogada de ataque ou de dano de um ataque."
+        },
+        "incremento_no_valor_de_habilidade": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_8": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_12": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_16": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+        },
+        "incremento_no_valor_de_habilidade_19": {
+          "name": "Incremento no Valor de Habilidade",
+          "description": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
         }
       },
       "resources": {
@@ -6274,6 +6506,11 @@
       "level": "Nível",
       "cantripsKnown": "Truques Conhecidos",
       "spellsKnown": "Magias Conhecidas",
+      "invocationsKnown": "Invocações Conhecidas",
+      "sorceryPoints": "Pontos de Feitiçaria",
+      "ragesPerDay": "Fúrias",
+      "rageDamageBonus": "Dano de Fúria",
+      "unlimited": "Ilimitado",
       "circleAbbr": {
         "1": "1º",
         "2": "2º",

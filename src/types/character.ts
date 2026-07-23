@@ -57,11 +57,20 @@ export interface ClassSpellcasting {
 
 export interface ClassLevelProgression {
   level: number
-  cantripsKnown: number
+  /** absent for non-caster classes (e.g. Fighter without a caster subclass), which only need level + features */
+  cantripsKnown?: number
   /** spell slots by spell level, index 0 = 1st circle through index 8 = 9th circle */
-  spellSlots: number[]
+  spellSlots?: number[]
   /** only present for 'known' casters, whose known-spell count varies per level (PHB table column); 'preparedFromFull' casters compute this instead */
   spellsKnown?: number
+  /** Warlock-only: Eldritch Invocations known at this level */
+  invocationsKnown?: number
+  /** Sorcerer-only: Sorcery Points available at this level */
+  sorceryPoints?: number
+  /** Barbarian-only: Rages available per day at this level; 'unlimited' at level 20 */
+  ragesPerDay?: number | 'unlimited'
+  /** Barbarian-only: bonus damage added while raging at this level */
+  rageDamageBonus?: number
 }
 
 /** level-gated feature reference; text lives at class.<classKey>.features.<key>.{name,description} */
@@ -132,6 +141,8 @@ export interface ClassDefinition {
   }
   startingEquipment: EquipmentChoiceGroup[]
   spellcasting?: ClassSpellcasting
+  /** per-level non-spellcasting resource progression (e.g. Barbarian's Rage count/damage); spellcasting classes use ClassSpellcasting.levelProgression instead */
+  levelProgression?: ClassLevelProgression[]
   features: ClassFeature[]
   exclusiveResources: ExclusiveResource[]
   subclasses: SubclassDefinition[]

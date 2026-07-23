@@ -102,6 +102,31 @@
       "nivel": 20,
       "nome": "Restauração Mística",
       "descricao": "Você recupera 4 pontos de feitiçaria gastos sempre que você terminar um descanso curto."
+    },
+    {
+      "nivel": 4,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 8,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 12,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 16,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 19,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
     }
   ],
   "conjuracao": {
@@ -109,69 +134,91 @@
     "atributo_conjuracao": "Carisma",
     "tipo_conjuracao": "Magias Conhecidas e Pontos de Feitiçaria",
     "truques_iniciais": 4,
-    "magias_iniciais": 2
+    "magias_iniciais": 2,
+    "progressao_por_nivel": [
+      { "nivel": 1, "truques": 4, "magias_conhecidas": 2, "espacos": [2, 0, 0, 0, 0, 0, 0, 0, 0] },
+      { "nivel": 2, "truques": 4, "magias_conhecidas": 3, "pontos_feiticaria": 2, "espacos": [3, 0, 0, 0, 0, 0, 0, 0, 0] },
+      { "nivel": 3, "truques": 4, "magias_conhecidas": 4, "pontos_feiticaria": 3, "espacos": [4, 2, 0, 0, 0, 0, 0, 0, 0] },
+      { "nivel": 4, "truques": 5, "magias_conhecidas": 5, "pontos_feiticaria": 4, "espacos": [4, 3, 0, 0, 0, 0, 0, 0, 0] },
+      { "nivel": 5, "truques": 5, "magias_conhecidas": 6, "pontos_feiticaria": 5, "espacos": [4, 3, 2, 0, 0, 0, 0, 0, 0] },
+      { "nivel": 6, "truques": 5, "magias_conhecidas": 7, "pontos_feiticaria": 6, "espacos": [4, 3, 3, 0, 0, 0, 0, 0, 0] },
+      { "nivel": 7, "truques": 5, "magias_conhecidas": 8, "pontos_feiticaria": 7, "espacos": [4, 3, 3, 1, 0, 0, 0, 0, 0] },
+      { "nivel": 8, "truques": 5, "magias_conhecidas": 9, "pontos_feiticaria": 8, "espacos": [4, 3, 3, 2, 0, 0, 0, 0, 0] },
+      { "nivel": 9, "truques": 5, "magias_conhecidas": 10, "pontos_feiticaria": 9, "espacos": [4, 3, 3, 3, 1, 0, 0, 0, 0] },
+      { "nivel": 10, "truques": 6, "magias_conhecidas": 11, "pontos_feiticaria": 10, "espacos": [4, 3, 3, 3, 2, 0, 0, 0, 0] },
+      { "nivel": 11, "truques": 6, "magias_conhecidas": 12, "pontos_feiticaria": 11, "espacos": [4, 3, 3, 3, 2, 1, 0, 0, 0] },
+      { "nivel": 12, "truques": 6, "magias_conhecidas": 12, "pontos_feiticaria": 12, "espacos": [4, 3, 3, 3, 2, 1, 0, 0, 0] },
+      { "nivel": 13, "truques": 6, "magias_conhecidas": 13, "pontos_feiticaria": 13, "espacos": [4, 3, 3, 3, 2, 1, 1, 0, 0] },
+      { "nivel": 14, "truques": 6, "magias_conhecidas": 13, "pontos_feiticaria": 14, "espacos": [4, 3, 3, 3, 2, 1, 1, 0, 0] },
+      { "nivel": 15, "truques": 6, "magias_conhecidas": 14, "pontos_feiticaria": 15, "espacos": [4, 3, 3, 3, 2, 1, 1, 1, 0] },
+      { "nivel": 16, "truques": 6, "magias_conhecidas": 14, "pontos_feiticaria": 16, "espacos": [4, 3, 3, 3, 2, 1, 1, 1, 0] },
+      { "nivel": 17, "truques": 6, "magias_conhecidas": 15, "pontos_feiticaria": 17, "espacos": [4, 3, 3, 3, 2, 1, 1, 1, 1] },
+      { "nivel": 18, "truques": 6, "magias_conhecidas": 15, "pontos_feiticaria": 18, "espacos": [4, 3, 3, 3, 3, 1, 1, 1, 1] },
+      { "nivel": 19, "truques": 6, "magias_conhecidas": 15, "pontos_feiticaria": 19, "espacos": [4, 3, 3, 3, 3, 2, 1, 1, 1] },
+      { "nivel": 20, "truques": 6, "magias_conhecidas": 15, "pontos_feiticaria": 20, "espacos": [4, 3, 3, 3, 3, 2, 2, 1, 1] }
+    ]
   },
   "recursos_exclusivos": [
     {
       "id_recurso": "opcoes_de_metamagica",
       "nome": "Metamágica",
-      "descricao": "Formas de distorcer as magias do feiticeiro para se adequarem às suas necessidades, custeadas em pontos de feitiçaria.",
+      "descricao": "No 3° nível, você adquire a habilidade de distorcer suas magias para se adequarem às suas necessidades. Você ganha duas das seguintes opções de Metamágica, à sua escolha. Você adquire outra no 10° e 17° nível. Você pode usar apenas uma opção de Metamágica em uma magia quando a conjura, a não ser que esteja descrito o contrário.",
       "opcoes": [
         {
           "id": null,
           "nome": "Magia Acelerada",
           "nivel_minimo": null,
           "requisito_extra": null,
-          "descricao": "Gaste 2 pontos de feitiçaria para mudar o tempo de conjuração de uma magia de 1 ação para 1 ação bônus."
+          "descricao": "Quando você conjurar uma magia que tenha um tempo de conjuração de 1 ação, você pode gastar 2 pontos de feitiçaria para mudar o tempo de conjuração para 1 ação bônus para essa magia."
         },
         {
           "id": null,
           "nome": "Magia Aumentada",
           "nivel_minimo": null,
           "requisito_extra": null,
-          "descricao": "Gaste 3 pontos de feitiçaria para impor desvantagem no primeiro teste de resistência de um alvo contra sua magia."
+          "descricao": "Quando você conjura uma magia que obriga uma criatura a realizar um teste de resistência contra o seu efeito, você pode gastar 3 pontos de feitiçaria para dar desvantagem a um alvo da magia no primeiro teste de resistência feito contra ela."
         },
         {
           "id": null,
           "nome": "Magia Cuidadosa",
           "nivel_minimo": null,
           "requisito_extra": null,
-          "descricao": "Gaste 1 ponto de feitiçaria para proteger um número de criaturas (até o seu mod. de Carisma) da sua magia; elas passam automaticamente no teste de resistência."
+          "descricao": "Quando você conjurar uma magia que obriga outras criaturas a realizarem um teste de resistência, você pode proteger algumas dessas criaturas da força total da magia. Para tanto, você gasta 1 ponto de feitiçaria e escolhe um número dessas criaturas até o seu modificador de Carisma (mínimo de uma criatura). Uma criatura escolhida passa automaticamente no teste de resistência contra a magia."
         },
         {
           "id": null,
           "nome": "Magia Distante",
           "nivel_minimo": null,
           "requisito_extra": null,
-          "descricao": "Gaste 1 ponto de feitiçaria para dobrar o alcance de uma magia, ou aumentar o alcance de uma magia de toque para 9 metros."
+          "descricao": "Quando você conjurar uma magia que tenha distância de 1,5 metro ou maior, você pode gastar 1 ponto de feitiçaria para dobrar o alcance da magia. Quando você conjura uma magia com alcance de toque, você pode gastar 1 ponto de feitiçaria para mudar o alcance da magia para 9 metros."
         },
         {
           "id": null,
           "nome": "Magia Duplicada",
           "nivel_minimo": null,
           "requisito_extra": null,
-          "descricao": "Gaste pontos de feitiçaria iguais ao nível da magia para adicionar um segundo alvo a uma magia de alvo único."
+          "descricao": "Quando você conjurar uma magia que seja incapaz de ter mais de uma criatura como alvo no nível atual dela e não possua alcance pessoal, você pode gastar um número de pontos de feitiçaria igual ao nível da magia para ter uma segunda criatura, no alcance da magia, como alvo (1 ponto de feitiçaria se a magia for um truque)."
         },
         {
           "id": null,
           "nome": "Magia Estendida",
           "nivel_minimo": null,
           "requisito_extra": null,
-          "descricao": "Gaste 1 ponto de feitiçaria para dobrar a duração de uma magia que dure pelo menos 1 minuto (até o máximo de 24 horas)."
+          "descricao": "Quando você conjurar uma magia que tenha duração de 1 minuto ou maior, você pode gastar 1 ponto de feitiçaria para dobrar sua duração, até uma duração máxima de 24 horas."
         },
         {
           "id": null,
           "nome": "Magia Potencializada",
           "nivel_minimo": null,
           "requisito_extra": null,
-          "descricao": "Gaste 1 ponto de feitiçaria para rolar novamente um número de dados de dano até o seu modificador de Carisma. Pode ser usada junto com outra Metamágica."
+          "descricao": "Quando você rola o dano de uma magia, você pode gastar 1 ponto de feitiçaria para jogar novamente um número de dados de dano, até seu modificador de Carisma (mínimo de um). Você deve usar a nova rolagem. Você pode usar Magia Potencializada mesmo que você já tenha usado uma opção diferente de Metamágica durante a conjuração da magia."
         },
         {
           "id": null,
           "nome": "Magia Sutil",
           "nivel_minimo": null,
           "requisito_extra": null,
-          "descricao": "Gaste 1 ponto de feitiçaria para conjurar uma magia sem componentes somáticos ou verbais."
+          "descricao": "Quando você conjurar uma magia, você pode gastar 1 ponto de feitiçaria para fazê-lo sem qualquer componente somático ou verbal."
         }
       ]
     }

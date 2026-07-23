@@ -136,6 +136,31 @@
       "nivel": 20,
       "nome": "Inspiração Superior",
       "descricao": "Ao rolar iniciativa sem ter usos restantes de Inspiração de Bardo, você recupera um uso."
+    },
+    {
+      "nivel": 4,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 8,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 12,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 16,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 19,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
     }
   ],
   "conjuracao": {
@@ -143,7 +168,29 @@
     "atributo_conjuracao": "Carisma",
     "tipo_conjuracao": null,
     "truques_iniciais": 2,
-    "magias_iniciais": 4
+    "magias_iniciais": 4,
+    "progressao_por_nivel": [
+      { "nivel": 1, "truques": 2, "magias_conhecidas": 4, "espacos": [2, 0, 0, 0, 0, 0, 0, 0, 0] },
+      { "nivel": 2, "truques": 2, "magias_conhecidas": 5, "espacos": [3, 0, 0, 0, 0, 0, 0, 0, 0] },
+      { "nivel": 3, "truques": 2, "magias_conhecidas": 6, "espacos": [4, 2, 0, 0, 0, 0, 0, 0, 0] },
+      { "nivel": 4, "truques": 3, "magias_conhecidas": 7, "espacos": [4, 3, 0, 0, 0, 0, 0, 0, 0] },
+      { "nivel": 5, "truques": 3, "magias_conhecidas": 8, "espacos": [4, 3, 2, 0, 0, 0, 0, 0, 0] },
+      { "nivel": 6, "truques": 3, "magias_conhecidas": 9, "espacos": [4, 3, 3, 0, 0, 0, 0, 0, 0] },
+      { "nivel": 7, "truques": 3, "magias_conhecidas": 10, "espacos": [4, 3, 3, 1, 0, 0, 0, 0, 0] },
+      { "nivel": 8, "truques": 3, "magias_conhecidas": 11, "espacos": [4, 3, 3, 2, 0, 0, 0, 0, 0] },
+      { "nivel": 9, "truques": 3, "magias_conhecidas": 12, "espacos": [4, 3, 3, 3, 1, 0, 0, 0, 0] },
+      { "nivel": 10, "truques": 4, "magias_conhecidas": 14, "espacos": [4, 3, 3, 3, 2, 0, 0, 0, 0] },
+      { "nivel": 11, "truques": 4, "magias_conhecidas": 15, "espacos": [4, 3, 3, 3, 2, 1, 0, 0, 0] },
+      { "nivel": 12, "truques": 4, "magias_conhecidas": 15, "espacos": [4, 3, 3, 3, 2, 1, 0, 0, 0] },
+      { "nivel": 13, "truques": 4, "magias_conhecidas": 16, "espacos": [4, 3, 3, 3, 2, 1, 1, 0, 0] },
+      { "nivel": 14, "truques": 4, "magias_conhecidas": 18, "espacos": [4, 3, 3, 3, 2, 1, 1, 0, 0] },
+      { "nivel": 15, "truques": 4, "magias_conhecidas": 19, "espacos": [4, 3, 3, 3, 2, 1, 1, 1, 0] },
+      { "nivel": 16, "truques": 4, "magias_conhecidas": 19, "espacos": [4, 3, 3, 3, 2, 1, 1, 1, 0] },
+      { "nivel": 17, "truques": 4, "magias_conhecidas": 20, "espacos": [4, 3, 3, 3, 2, 1, 1, 1, 1] },
+      { "nivel": 18, "truques": 4, "magias_conhecidas": 22, "espacos": [4, 3, 3, 3, 3, 1, 1, 1, 1] },
+      { "nivel": 19, "truques": 4, "magias_conhecidas": 22, "espacos": [4, 3, 3, 3, 3, 2, 1, 1, 1] },
+      { "nivel": 20, "truques": 4, "magias_conhecidas": 22, "espacos": [4, 3, 3, 3, 3, 2, 2, 1, 1] }
+    ]
   },
   "recursos_exclusivos": [],
   "subclasses": [

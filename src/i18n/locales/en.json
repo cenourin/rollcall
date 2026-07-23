@@ -623,6 +623,11 @@
       "level": "Level",
       "cantripsKnown": "Cantrips Known",
       "spellsKnown": "Spells Known",
+      "invocationsKnown": "Invocations Known",
+      "sorceryPoints": "Sorcery Points",
+      "ragesPerDay": "Rages",
+      "rageDamageBonus": "Rage Damage",
+      "unlimited": "Unlimited",
       "circleAbbr": {
         "1": "1st",
         "2": "2nd",

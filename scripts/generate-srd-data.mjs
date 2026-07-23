@@ -433,7 +433,15 @@ function buildClass(raw) {
     const levelProgression = raw.conjuracao.progressao_por_nivel?.map((row) => ({
       level: row.nivel,
       cantripsKnown: row.truques,
-      spellSlots: row.espacos,
+      // most casters give an "espacos" array (slots per circle, index 0 = 1st);
+      // Warlock's Pact Magic instead gives a single slot count at a single
+      // circle ("espacos_pacto"/"circulo_pacto"), so build the equivalent array
+      spellSlots:
+        row.espacos ??
+        Array.from({ length: 9 }, (_, i) => (i === row.circulo_pacto - 1 ? row.espacos_pacto : 0)),
+      ...(row.magias_conhecidas != null ? { spellsKnown: row.magias_conhecidas } : {}),
+      ...(row.invocacoes != null ? { invocationsKnown: row.invocacoes } : {}),
+      ...(row.pontos_feiticaria != null ? { sorceryPoints: row.pontos_feiticaria } : {}),
     }))
     spellcasting = {
       ability: mapAbility(raw.conjuracao.atributo_conjuracao),
@@ -445,6 +453,16 @@ function buildClass(raw) {
     }
   }
 
+  // non-caster per-level resource progression (currently just Barbarian's Rage
+  // count/damage), kept separate from `spellcasting` since these classes have none
+  const levelProgression = raw.progressao_recursos?.map((row) => ({
+    level: row.nivel,
+    ...(row.furias != null
+      ? { ragesPerDay: row.furias === 'ilimitado' ? 'unlimited' : row.furias }
+      : {}),
+    ...(row.dano_furia != null ? { rageDamageBonus: row.dano_furia } : {}),
+  }))
+
   const classDef = {
     key,
     hitDie: raw.dado_de_vida,
@@ -453,6 +471,7 @@ function buildClass(raw) {
     skillChoices: { count: raw.proficiencias.pericias.escolhas, options: skillOptions },
     startingEquipment,
     ...(spellcasting ? { spellcasting } : {}),
+    ...(levelProgression ? { levelProgression } : {}),
     features,
     exclusiveResources,
     subclasses,
