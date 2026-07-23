@@ -13,6 +13,8 @@ const initialCharacter: Character = {
   abilityScores: { str: 0, dex: 0, con: 0, int: 0, wis: 0, cha: 0 },
   skillProficiencies: [],
   equipmentChoices: {},
+  weaponSlotChoices: {},
+  toolSlotChoices: {},
   resourceChoices: {},
   selectedSpells: [],
   currentHp: null,
@@ -32,6 +34,8 @@ type WizardAction =
   | { type: 'SET_ABILITY_SCORE'; ability: AbilityKey; value: number }
   | { type: 'SET_CLASS_SKILLS'; skills: SkillKey[] }
   | { type: 'SET_EQUIPMENT_CHOICE'; groupKey: string; optionKey: string }
+  | { type: 'SET_WEAPON_SLOT_CHOICE'; slotId: string; weaponKey: string | null }
+  | { type: 'SET_TOOL_SLOT_CHOICE'; slotId: string; toolKey: string | null }
   | { type: 'SET_RESOURCE_CHOICE'; resourceKey: string; optionKey: string }
   | { type: 'TOGGLE_RESOURCE_CHOICE'; resourceKey: string; optionKey: string }
   | { type: 'TOGGLE_SPELL'; spellKey: string }
@@ -53,6 +57,8 @@ function reducer(state: WizardState, action: WizardAction): WizardState {
           classKey: action.classKey,
           subclassKey: null,
           equipmentChoices: {},
+          weaponSlotChoices: {},
+          toolSlotChoices: {},
           resourceChoices: {},
           selectedSpells: [],
         },
@@ -87,6 +93,24 @@ function reducer(state: WizardState, action: WizardAction): WizardState {
           },
         },
       }
+    case 'SET_WEAPON_SLOT_CHOICE': {
+      const next = { ...state.character.weaponSlotChoices }
+      if (action.weaponKey === null) delete next[action.slotId]
+      else next[action.slotId] = action.weaponKey
+      return {
+        ...state,
+        character: { ...state.character, weaponSlotChoices: next },
+      }
+    }
+    case 'SET_TOOL_SLOT_CHOICE': {
+      const next = { ...state.character.toolSlotChoices }
+      if (action.toolKey === null) delete next[action.slotId]
+      else next[action.slotId] = action.toolKey
+      return {
+        ...state,
+        character: { ...state.character, toolSlotChoices: next },
+      }
+    }
     case 'SET_RESOURCE_CHOICE':
       return {
         ...state,

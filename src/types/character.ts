@@ -261,6 +261,10 @@ export interface Character {
   skillProficiencies: SkillKey[]
   /** equipment-group key -> chosen option key */
   equipmentChoices: Record<string, string>
+  /** weapon-slot id (group:option:itemIndex[#pick]) -> chosen WeaponDefinition key, for generic "any simple/martial weapon" starting-equipment items */
+  weaponSlotChoices: Record<string, string>
+  /** tool-slot id (group:option:itemIndex, or background:itemIndex) -> chosen ToolDefinition key, for generic "any artisan's tool/musical instrument" starting-equipment items */
+  toolSlotChoices: Record<string, string>
   /** exclusive-resource key (e.g. estilos_de_luta) -> chosen option key(s); single-pick resources hold exactly one */
   resourceChoices: Record<string, string[]>
   selectedSpells: string[]

@@ -914,3 +914,58 @@
   border: 1px solid var(--color-border);
   color: var(--color-text-muted);
 }
+
+.equipment-option__slot-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--color-primary);
+  font-size: 0.85rem;
+  padding: 0.2rem 0.55rem;
+  cursor: pointer;
+}
+
+.equipment-option__slot-trigger:hover {
+  border-color: var(--color-primary);
+}
+
+.equipment-option__slot-trigger--chosen {
+  border-style: solid;
+  color: var(--color-text);
+}
+
+.slot-picker-modal {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.slot-picker-modal__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.slot-picker-modal__item {
+  width: 100%;
+  text-align: left;
+  font: inherit;
+}
+
+.slot-picker-modal__skip {
+  width: 100%;
+  padding: 0.6rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: none;
+  color: var(--color-text-muted);
+  cursor: pointer;
+}
+
+.slot-picker-modal__skip:hover {
+  border-color: var(--color-primary);
+  color: var(--color-text);
+}
