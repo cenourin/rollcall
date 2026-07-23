@@ -200,6 +200,18 @@ const SPELL_CLASS_NAME_TO_KEY = {
   'Patrulheiro': 'patrulheiro',
 }
 
+// Casting time is otherwise free text (e.g. "1 reação, que você realiza quando
+// vê uma criatura..."), which isn't filterable/sortable — this buckets it into
+// the three tactically-relevant categories, falling back to 'other' for
+// longer casting times (rituals, minutes/hours) that don't fit any of them.
+function mapCastingTimeCategory(text) {
+  const norm = stripAccents(text).toLowerCase()
+  if (norm.startsWith('1 acao bonus')) return 'bonusAction'
+  if (norm.startsWith('1 acao')) return 'action'
+  if (norm.startsWith('1 reacao')) return 'reaction'
+  return 'other'
+}
+
 function readJSON(relPath) {
   return JSON.parse(fs.readFileSync(path.join(JSON_DIR, relPath), 'utf8'))
 }
@@ -481,6 +493,7 @@ function buildSpells() {
       school: mapSchool(v.escola),
       ritual: !!v.ritual,
       concentration: !!v.concentracao,
+      castingTimeCategory: mapCastingTimeCategory(v.tempo_conjuracao),
       classes,
       components: {
         verbal: !!comps.verbal,

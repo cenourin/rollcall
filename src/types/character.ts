@@ -157,12 +157,16 @@ export type SpellSchoolKey =
   | 'necromancy'
   | 'transmutation'
 
+export type CastingTimeCategory = 'action' | 'bonusAction' | 'reaction' | 'other'
+
 export interface SpellDefinition {
   key: string
   level: number
   school: SpellSchoolKey
   ritual: boolean
   concentration: boolean
+  /** bucketed from the free-text casting time (spell.<key>.castingTime in i18n) for filtering */
+  castingTimeCategory: CastingTimeCategory
   classes: string[]
   components: {
     verbal: boolean

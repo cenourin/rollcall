@@ -8,6 +8,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -26,6 +27,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -44,6 +46,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "druida"
     ],
@@ -59,6 +62,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo"
     ],
@@ -74,6 +78,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "druida"
     ],
@@ -89,6 +94,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "clerigo",
@@ -108,6 +114,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "druida"
     ],
@@ -123,6 +130,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "druida"
     ],
@@ -138,6 +146,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -154,6 +163,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo"
     ],
@@ -169,6 +179,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "feiticeiro",
@@ -186,6 +197,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -204,6 +216,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "clerigo",
@@ -222,6 +235,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -240,6 +254,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "feiticeiro",
@@ -257,6 +272,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "druida"
@@ -273,6 +289,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -291,6 +308,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -309,6 +327,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -325,6 +344,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -341,6 +361,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bruxo",
       "druida",
@@ -359,6 +380,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bruxo"
     ],
@@ -374,6 +396,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "druida"
@@ -390,6 +413,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo"
     ],
@@ -405,6 +429,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bruxo",
       "feiticeiro",
@@ -422,6 +447,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -438,6 +464,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [],
     "components": {
       "verbal": true,
@@ -451,6 +478,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "mago",
       "patrulheiro"
@@ -467,6 +495,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "druida",
@@ -484,6 +513,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -499,6 +529,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -515,6 +546,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bruxo"
     ],
@@ -530,6 +562,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "paladino"
     ],
@@ -545,6 +578,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "paladino"
@@ -561,6 +595,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "patrulheiro"
@@ -577,6 +612,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bruxo"
     ],
@@ -592,6 +628,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "bruxo"
     ],
@@ -607,6 +644,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "paladino"
@@ -623,6 +661,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -641,6 +680,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida"
     ],
@@ -656,6 +696,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "mago"
     ],
@@ -671,6 +712,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "druida"
@@ -687,6 +729,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "clerigo",
@@ -706,6 +749,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "paladino"
     ],
@@ -721,6 +765,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "paladino"
     ],
@@ -736,6 +781,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "paladino"
     ],
@@ -751,6 +797,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": true,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "clerigo",
@@ -772,6 +819,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "paladino"
@@ -788,6 +836,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": true,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "druida",
@@ -806,6 +855,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -821,6 +871,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "feiticeiro",
@@ -838,6 +889,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "paladino"
     ],
@@ -853,6 +905,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -872,6 +925,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "bruxo",
@@ -889,6 +943,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "reaction",
     "classes": [
       "feiticeiro",
       "mago"
@@ -905,6 +960,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "clerigo",
       "paladino"
@@ -921,6 +977,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "druida",
@@ -938,6 +995,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "druida",
@@ -955,6 +1013,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "druida"
@@ -971,6 +1030,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "patrulheiro"
     ],
@@ -986,6 +1046,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "paladino"
@@ -1002,6 +1063,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "mago"
@@ -1018,6 +1080,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "feiticeiro",
@@ -1035,6 +1098,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo"
     ],
@@ -1050,6 +1114,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -1066,6 +1131,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -1082,6 +1148,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "patrulheiro"
     ],
@@ -1097,6 +1164,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -1113,6 +1181,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "feiticeiro",
@@ -1131,6 +1200,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "druida",
@@ -1149,6 +1219,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -1165,6 +1236,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "bardo",
       "clerigo",
@@ -1182,6 +1254,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "druida",
@@ -1200,6 +1273,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "clerigo"
@@ -1216,6 +1290,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bruxo",
       "clerigo",
@@ -1234,6 +1309,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "druida",
@@ -1251,6 +1327,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "reaction",
     "classes": [
       "bardo",
       "feiticeiro",
@@ -1268,6 +1345,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -1284,6 +1362,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bruxo",
       "feiticeiro",
@@ -1301,6 +1380,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo"
     ],
@@ -1316,6 +1396,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "bruxo",
       "feiticeiro",
@@ -1333,6 +1414,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "reaction",
     "classes": [
       "bruxo"
     ],
@@ -1348,6 +1430,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "mago"
@@ -1364,6 +1447,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "feiticeiro",
@@ -1382,6 +1466,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "clerigo"
     ],
@@ -1397,6 +1482,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "patrulheiro"
     ],
@@ -1412,6 +1498,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -1429,6 +1516,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "feiticeiro",
@@ -1446,6 +1534,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo"
     ],
@@ -1461,6 +1550,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [],
     "components": {
       "verbal": true,
@@ -1474,6 +1564,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "clerigo"
@@ -1490,6 +1581,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "paladino"
@@ -1506,6 +1598,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -1522,6 +1615,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "clerigo",
@@ -1540,6 +1634,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "clerigo"
     ],
@@ -1555,6 +1650,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "mago",
       "paladino"
@@ -1571,6 +1667,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "feiticeiro",
@@ -1588,6 +1685,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "clerigo"
     ],
@@ -1603,6 +1701,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -1619,6 +1718,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -1634,6 +1734,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "mago"
@@ -1650,6 +1751,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo"
@@ -1666,6 +1768,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "clerigo",
@@ -1684,6 +1787,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "mago"
@@ -1700,6 +1804,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "paladino"
     ],
@@ -1715,6 +1820,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "patrulheiro"
     ],
@@ -1730,6 +1836,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -1748,6 +1855,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "patrulheiro"
@@ -1764,6 +1872,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -1782,6 +1891,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "feiticeiro",
@@ -1799,6 +1909,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "druida",
@@ -1816,6 +1927,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bruxo",
       "feiticeiro",
@@ -1833,6 +1945,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "mago"
@@ -1849,6 +1962,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "druida"
@@ -1865,6 +1979,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -1880,6 +1995,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "feiticeiro",
@@ -1897,6 +2013,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -1917,6 +2034,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -1935,6 +2053,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "druida"
     ],
@@ -1950,6 +2069,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -1966,6 +2086,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "druida",
@@ -1983,6 +2104,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "clerigo",
@@ -2003,6 +2125,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "feiticeiro",
@@ -2020,6 +2143,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "paladino"
     ],
@@ -2035,6 +2159,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "druida",
@@ -2052,6 +2177,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -2068,6 +2194,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -2086,6 +2213,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "clerigo"
     ],
@@ -2101,6 +2229,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "bruxo",
       "feiticeiro",
@@ -2118,6 +2247,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "patrulheiro"
@@ -2134,6 +2264,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bruxo",
       "feiticeiro",
@@ -2151,6 +2282,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "patrulheiro"
@@ -2167,6 +2299,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "druida",
@@ -2185,6 +2318,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -2201,6 +2335,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bruxo",
       "mago"
@@ -2217,6 +2352,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida"
     ],
@@ -2232,6 +2368,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bruxo",
       "feiticeiro",
@@ -2249,6 +2386,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "mago"
@@ -2265,6 +2403,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "clerigo",
@@ -2284,6 +2423,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": true,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "patrulheiro"
@@ -2300,6 +2440,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": true,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "clerigo",
@@ -2317,6 +2458,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -2335,6 +2477,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -2351,6 +2494,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -2366,6 +2510,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -2381,6 +2526,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [],
     "components": {
       "verbal": true,
@@ -2394,6 +2540,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [],
     "components": {
       "verbal": true,
@@ -2407,6 +2554,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [],
     "components": {
       "verbal": true,
@@ -2420,6 +2568,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [],
     "components": {
       "verbal": true,
@@ -2433,6 +2582,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "druida",
@@ -2450,6 +2600,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "druida",
@@ -2468,6 +2619,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "clerigo",
       "mago"
@@ -2484,6 +2636,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "paladino"
     ],
@@ -2499,6 +2652,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "paladino"
     ],
@@ -2514,6 +2668,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -2530,6 +2685,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bruxo",
       "clerigo",
@@ -2548,6 +2704,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "clerigo",
@@ -2566,6 +2723,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "patrulheiro"
@@ -2582,6 +2740,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "patrulheiro"
     ],
@@ -2597,6 +2756,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "reaction",
     "classes": [
       "bruxo",
       "feiticeiro",
@@ -2614,6 +2774,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida"
     ],
@@ -2629,6 +2790,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "paladino"
@@ -2645,6 +2807,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "paladino"
     ],
@@ -2660,6 +2823,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "mago",
@@ -2677,6 +2841,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -2698,6 +2863,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "clerigo",
@@ -2715,6 +2881,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo"
     ],
@@ -2730,6 +2897,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "clerigo"
@@ -2746,6 +2914,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "patrulheiro"
     ],
@@ -2761,6 +2930,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bruxo"
     ],
@@ -2776,6 +2946,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "clerigo",
@@ -2794,6 +2965,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bruxo",
       "feiticeiro",
@@ -2811,6 +2983,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "clerigo",
@@ -2828,6 +3001,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -2847,6 +3021,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -2865,6 +3040,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -2881,6 +3057,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "druida",
@@ -2900,6 +3077,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "paladino"
     ],
@@ -2915,6 +3093,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -2933,6 +3112,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "druida"
@@ -2949,6 +3129,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "mago"
     ],
@@ -2964,6 +3145,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "patrulheiro"
@@ -2980,6 +3162,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "feiticeiro",
@@ -2997,6 +3180,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "feiticeiro",
@@ -3014,6 +3198,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -3032,6 +3217,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "clerigo"
     ],
@@ -3047,6 +3233,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "mago"
@@ -3063,6 +3250,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -3079,6 +3267,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "druida",
@@ -3098,6 +3287,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -3114,6 +3304,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bruxo",
       "clerigo",
@@ -3132,6 +3323,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "feiticeiro",
@@ -3150,6 +3342,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "paladino"
@@ -3166,6 +3359,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "clerigo",
@@ -3183,6 +3377,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo"
     ],
@@ -3198,6 +3393,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bruxo",
       "mago"
@@ -3214,6 +3410,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [],
     "components": {
       "verbal": true,
@@ -3227,6 +3424,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [],
     "components": {
       "verbal": true,
@@ -3240,6 +3438,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo"
     ],
@@ -3255,6 +3454,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -3270,6 +3470,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -3285,6 +3486,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "paladino"
     ],
@@ -3300,6 +3502,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "paladino"
     ],
@@ -3315,6 +3518,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bruxo",
       "clerigo",
@@ -3334,6 +3538,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -3349,6 +3554,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo"
     ],
@@ -3364,6 +3570,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "druida",
@@ -3382,6 +3589,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "other",
     "classes": [
       "druida",
       "mago"
@@ -3398,6 +3606,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "patrulheiro"
@@ -3414,6 +3623,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "druida",
@@ -3431,6 +3641,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "paladino"
     ],
@@ -3446,6 +3657,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "feiticeiro"
@@ -3462,6 +3674,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -3477,6 +3690,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -3492,6 +3706,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "mago"
     ],
@@ -3507,6 +3722,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo"
     ],
@@ -3522,6 +3738,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida"
     ],
@@ -3537,6 +3754,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "feiticeiro",
@@ -3554,6 +3772,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "clerigo",
@@ -3574,6 +3793,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bruxo",
       "druida",
@@ -3592,6 +3812,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "druida",
@@ -3610,6 +3831,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "druida",
@@ -3627,6 +3849,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "clerigo",
@@ -3645,6 +3868,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "feiticeiro",
@@ -3662,6 +3886,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -3677,6 +3902,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "feiticeiro",
@@ -3695,6 +3921,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -3713,6 +3940,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "paladino"
@@ -3729,6 +3957,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "mago"
     ],
@@ -3744,6 +3973,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "feiticeiro",
@@ -3761,6 +3991,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -3776,6 +4007,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "bruxo",
@@ -3794,6 +4026,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "bonusAction",
     "classes": [],
     "components": {
       "verbal": true,
@@ -3807,6 +4040,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "patrulheiro"
     ],
@@ -3822,6 +4056,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "clerigo",
@@ -3840,6 +4075,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "feiticeiro",
@@ -3857,6 +4093,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "patrulheiro"
@@ -3873,6 +4110,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "paladino"
     ],
@@ -3888,6 +4126,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "feiticeiro",
@@ -3905,6 +4144,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo"
     ],
@@ -3920,6 +4160,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "clerigo"
     ],
@@ -3935,6 +4176,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "druida",
       "patrulheiro"
@@ -3951,6 +4193,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -3967,6 +4210,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "clerigo",
@@ -3984,6 +4228,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "other",
     "classes": [
       "druida",
       "mago"
@@ -4000,6 +4245,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "patrulheiro"
     ],
@@ -4015,6 +4261,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "clerigo"
     ],
@@ -4030,6 +4277,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bruxo",
       "mago"
@@ -4046,6 +4294,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "feiticeiro",
       "mago"
@@ -4062,6 +4311,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -4077,6 +4327,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida"
     ],
@@ -4092,6 +4343,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "clerigo",
@@ -4109,6 +4361,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "druida"
@@ -4125,6 +4378,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "mago"
@@ -4141,6 +4395,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "paladino"
     ],
@@ -4156,6 +4411,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "paladino"
@@ -4172,6 +4428,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "feiticeiro",
@@ -4189,6 +4446,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -4207,6 +4465,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -4222,6 +4481,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -4237,6 +4497,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "clerigo",
@@ -4256,6 +4517,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "mago"
@@ -4272,6 +4534,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -4287,6 +4550,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "feiticeiro",
@@ -4304,6 +4568,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -4320,6 +4585,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "paladino"
     ],
@@ -4335,6 +4601,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "druida"
@@ -4351,6 +4618,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "druida",
@@ -4368,6 +4636,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "druida"
     ],
@@ -4383,6 +4652,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "clerigo",
@@ -4400,6 +4670,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "clerigo",
@@ -4417,6 +4688,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "feiticeiro",
@@ -4434,6 +4706,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "bruxo",
@@ -4451,6 +4724,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -4467,6 +4741,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [],
     "components": {
       "verbal": true,
@@ -4480,6 +4755,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "clerigo"
     ],
@@ -4495,6 +4771,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -4513,6 +4790,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "druida"
     ],
@@ -4528,6 +4806,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo"
     ],
@@ -4543,6 +4822,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "druida"
     ],
@@ -4558,6 +4838,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bruxo",
       "mago"
@@ -4574,6 +4855,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bruxo",
       "feiticeiro",
@@ -4591,6 +4873,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "other",
     "classes": [
       "bruxo",
       "druida"
@@ -4607,6 +4890,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "mago"
     ],
@@ -4622,6 +4906,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -4638,6 +4923,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bruxo",
       "clerigo",
@@ -4655,6 +4941,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "druida"
@@ -4671,6 +4958,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "mago"
@@ -4687,6 +4975,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -4703,6 +4992,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo"
     ],
@@ -4718,6 +5008,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "clerigo",
@@ -4735,6 +5026,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -4750,6 +5042,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -4766,6 +5059,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "mago"
@@ -4782,6 +5076,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "mago"
     ],
@@ -4797,6 +5092,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "feiticeiro",
@@ -4814,6 +5110,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida"
     ],
@@ -4829,6 +5126,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -4844,6 +5142,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo"
     ],
@@ -4859,6 +5158,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bruxo",
       "feiticeiro",
@@ -4876,6 +5176,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": true,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "clerigo"
     ],
@@ -4891,6 +5192,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "mago"
@@ -4907,6 +5209,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "feiticeiro",
@@ -4924,6 +5227,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "mago"
     ],
@@ -4939,6 +5243,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -4957,6 +5262,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "druida"
     ],
@@ -4972,6 +5278,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [],
     "components": {
       "verbal": true,
@@ -4985,6 +5292,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -5001,6 +5309,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "other",
     "classes": [
       "clerigo"
     ],
@@ -5016,6 +5325,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bruxo",
       "feiticeiro",
@@ -5033,6 +5343,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "mago"
@@ -5049,6 +5360,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -5068,6 +5380,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "feiticeiro",
@@ -5085,6 +5398,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -5100,6 +5414,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "mago"
@@ -5116,6 +5431,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "druida",
@@ -5133,6 +5449,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "bonusAction",
     "classes": [
       "clerigo"
     ],
@@ -5148,6 +5465,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -5165,6 +5483,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "mago"
@@ -5181,6 +5500,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -5197,6 +5517,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "clerigo",
@@ -5214,6 +5535,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "clerigo"
@@ -5230,6 +5552,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "clerigo",
@@ -5247,6 +5570,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "mago"
     ],
@@ -5262,6 +5586,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "feiticeiro",
@@ -5279,6 +5604,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "druida",
@@ -5296,6 +5622,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [],
     "components": {
       "verbal": true,
@@ -5309,6 +5636,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "druida",
       "mago"
@@ -5325,6 +5653,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo"
     ],
@@ -5340,6 +5669,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "mago"
@@ -5356,6 +5686,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "mago"
     ],
@@ -5371,6 +5702,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "other",
     "classes": [
       "clerigo",
       "druida",
@@ -5388,6 +5720,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -5406,6 +5739,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo"
     ],
@@ -5421,6 +5755,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "feiticeiro",
@@ -5438,6 +5773,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida"
     ],
@@ -5453,6 +5789,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -5468,6 +5805,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "mago"
@@ -5484,6 +5822,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo"
@@ -5500,6 +5839,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -5516,6 +5856,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -5534,6 +5875,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bruxo",
       "mago"
@@ -5550,6 +5892,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -5565,6 +5908,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "druida",
@@ -5582,6 +5926,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "other",
     "classes": [
       "druida"
     ],
@@ -5597,6 +5942,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida",
       "mago"
@@ -5613,6 +5959,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bruxo",
       "mago"
@@ -5629,6 +5976,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -5645,6 +5993,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo"
     ],
@@ -5660,6 +6009,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -5676,6 +6026,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "illusion",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -5691,6 +6042,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -5708,6 +6060,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "abjuration",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "mago"
     ],
@@ -5723,6 +6076,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "evocation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo"
     ],
@@ -5738,6 +6092,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "enchantment",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "bardo",
       "bruxo",
@@ -5756,6 +6111,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "transmutation",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "action",
     "classes": [
       "feiticeiro",
       "mago"
@@ -5772,6 +6128,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "clerigo",
       "feiticeiro",
@@ -5789,6 +6146,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bruxo",
       "clerigo",
@@ -5806,6 +6164,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "necromancy",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "clerigo",
       "druida"
@@ -5822,6 +6181,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "divination",
     "ritual": false,
     "concentration": false,
+    "castingTimeCategory": "other",
     "classes": [
       "bardo",
       "bruxo",
@@ -5840,6 +6200,7 @@ export const SPELLS: SpellDefinition[] = [
     "school": "conjuration",
     "ritual": false,
     "concentration": true,
+    "castingTimeCategory": "action",
     "classes": [
       "druida"
     ],
