@@ -358,6 +358,11 @@
         },
         {
           "nivel": 3,
+          "nome": "Truques",
+          "descricao": "Você aprende dois truques, à sua escolha, da lista de magias de mago. Você aprende um truque de mago adicional, à sua escolha, no 10° nível."
+        },
+        {
+          "nivel": 3,
           "nome": "Vínculo com Arma",
           "descricao": "Liga-se magicamente a até duas armas. Não pode ser desarmado delas e pode teletransportar uma delas para a mão como ação bônus."
         },

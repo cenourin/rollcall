@@ -109,21 +109,89 @@ const CLASS_SPELL_SELECTION_MODE = {
   bardo: 'known', bruxo: 'known', feiticeiro: 'known', mago: 'known',
   clerigo: 'preparedFromFull', druida: 'preparedFromFull',
 }
-// "Third-caster" subclasses (Eldritch Knight, Arcane Trickster) grant spellcasting
-// starting at SRD level 3, drawn from the Wizard list and restricted to specific
-// schools. Not present structurally in the source JSON (prose only), so hardcoded
-// here the same way CLASS_SPELL_SLOTS_LVL1 is — numbers are the SRD level-3 baseline.
-const THIRD_CASTER_SUBCLASS_SPELLCASTING = {
+// Spellcasting that only kicks in later than character level 1 is modeled on the
+// *subclass* (via SubclassSpellcasting's grantedAtLevel), not the class, so the
+// wizard can show its "planning ahead, not immediate use" notice. Covers two
+// distinct SRD cases, neither present structurally in the source JSON (prose
+// only), so both are hardcoded here the same way CLASS_SPELL_SLOTS_LVL1 is:
+//  - "Third-casters" (Eldritch Knight, Arcane Trickster): SRD level 3, spells
+//    drawn from the Wizard list and restricted to specific schools.
+//  - Half-casters (Paladin, Ranger): SRD level 2, spells drawn from the class's
+//    own full list (no school restriction). All oaths/conclaves within a class
+//    share identical numbers since it's a base-class feature, not archetype-specific.
+const PALADIN_SPELLCASTING = {
+  ability: 'cha', grantedAtLevel: 2, cantripsKnown: 0, spellSlotsLevel1: 2,
+  spellSelectionMode: 'preparedFromFull',
+  spellListClassKey: 'paladino', restrictedSchools: [],
+}
+const RANGER_SPELLCASTING = {
+  ability: 'wis', grantedAtLevel: 2, cantripsKnown: 0, spellSlotsLevel1: 2,
+  spellSelectionMode: 'known', spellsKnownOrPreparedCount: 2,
+  spellListClassKey: 'patrulheiro', restrictedSchools: [],
+}
+// Eldritch Knight's SRD level table (Fighter level -> cantrips/spells known/slots).
+// Levels 1-2 are omitted: the table only starts where spellcasting is actually granted.
+const CAVALEIRO_ARCANO_PROGRESSION = [
+  { level: 3, cantripsKnown: 2, spellsKnown: 3, spellSlots: [2, 0, 0, 0] },
+  { level: 4, cantripsKnown: 2, spellsKnown: 4, spellSlots: [3, 0, 0, 0] },
+  { level: 5, cantripsKnown: 2, spellsKnown: 4, spellSlots: [3, 0, 0, 0] },
+  { level: 6, cantripsKnown: 2, spellsKnown: 4, spellSlots: [3, 0, 0, 0] },
+  { level: 7, cantripsKnown: 2, spellsKnown: 5, spellSlots: [4, 2, 0, 0] },
+  { level: 8, cantripsKnown: 2, spellsKnown: 6, spellSlots: [4, 2, 0, 0] },
+  { level: 9, cantripsKnown: 2, spellsKnown: 6, spellSlots: [4, 2, 0, 0] },
+  { level: 10, cantripsKnown: 3, spellsKnown: 7, spellSlots: [4, 3, 0, 0] },
+  { level: 11, cantripsKnown: 3, spellsKnown: 8, spellSlots: [4, 3, 0, 0] },
+  { level: 12, cantripsKnown: 3, spellsKnown: 8, spellSlots: [4, 3, 0, 0] },
+  { level: 13, cantripsKnown: 3, spellsKnown: 9, spellSlots: [4, 3, 2, 0] },
+  { level: 14, cantripsKnown: 3, spellsKnown: 10, spellSlots: [4, 3, 2, 0] },
+  { level: 15, cantripsKnown: 3, spellsKnown: 10, spellSlots: [4, 3, 2, 0] },
+  { level: 16, cantripsKnown: 3, spellsKnown: 11, spellSlots: [4, 3, 3, 0] },
+  { level: 17, cantripsKnown: 3, spellsKnown: 11, spellSlots: [4, 3, 3, 0] },
+  { level: 18, cantripsKnown: 3, spellsKnown: 11, spellSlots: [4, 3, 3, 0] },
+  { level: 19, cantripsKnown: 3, spellsKnown: 12, spellSlots: [4, 3, 3, 1] },
+  { level: 20, cantripsKnown: 3, spellsKnown: 13, spellSlots: [4, 3, 3, 1] },
+]
+// Arcane Trickster's SRD level table — same shape as Eldritch Knight's, just a
+// point higher on cantrips known at every step (base class table difference).
+const TRAPACEIRO_ARCANO_PROGRESSION = [
+  { level: 3, cantripsKnown: 3, spellsKnown: 3, spellSlots: [2, 0, 0, 0] },
+  { level: 4, cantripsKnown: 3, spellsKnown: 4, spellSlots: [3, 0, 0, 0] },
+  { level: 5, cantripsKnown: 3, spellsKnown: 4, spellSlots: [3, 0, 0, 0] },
+  { level: 6, cantripsKnown: 3, spellsKnown: 4, spellSlots: [3, 0, 0, 0] },
+  { level: 7, cantripsKnown: 3, spellsKnown: 5, spellSlots: [4, 2, 0, 0] },
+  { level: 8, cantripsKnown: 3, spellsKnown: 6, spellSlots: [4, 2, 0, 0] },
+  { level: 9, cantripsKnown: 3, spellsKnown: 6, spellSlots: [4, 2, 0, 0] },
+  { level: 10, cantripsKnown: 4, spellsKnown: 7, spellSlots: [4, 3, 0, 0] },
+  { level: 11, cantripsKnown: 4, spellsKnown: 8, spellSlots: [4, 3, 0, 0] },
+  { level: 12, cantripsKnown: 4, spellsKnown: 8, spellSlots: [4, 3, 0, 0] },
+  { level: 13, cantripsKnown: 4, spellsKnown: 9, spellSlots: [4, 3, 2, 0] },
+  { level: 14, cantripsKnown: 4, spellsKnown: 10, spellSlots: [4, 3, 2, 0] },
+  { level: 15, cantripsKnown: 4, spellsKnown: 10, spellSlots: [4, 3, 2, 0] },
+  { level: 16, cantripsKnown: 4, spellsKnown: 11, spellSlots: [4, 3, 3, 0] },
+  { level: 17, cantripsKnown: 4, spellsKnown: 11, spellSlots: [4, 3, 3, 0] },
+  { level: 18, cantripsKnown: 4, spellsKnown: 11, spellSlots: [4, 3, 3, 0] },
+  { level: 19, cantripsKnown: 4, spellsKnown: 12, spellSlots: [4, 3, 3, 1] },
+  { level: 20, cantripsKnown: 4, spellsKnown: 13, spellSlots: [4, 3, 3, 1] },
+]
+const SUBCLASS_SPELLCASTING_OVERRIDES = {
   cavaleiro_arcano: {
     ability: 'int', grantedAtLevel: 3, cantripsKnown: 2, spellSlotsLevel1: 2,
     spellSelectionMode: 'known', spellsKnownOrPreparedCount: 3,
     spellListClassKey: 'mago', restrictedSchools: ['abjuration', 'evocation'],
+    levelProgression: CAVALEIRO_ARCANO_PROGRESSION,
   },
   trapaceiro_arcano: {
     ability: 'int', grantedAtLevel: 3, cantripsKnown: 3, spellSlotsLevel1: 2,
     spellSelectionMode: 'known', spellsKnownOrPreparedCount: 3,
     spellListClassKey: 'mago', restrictedSchools: ['enchantment', 'illusion'],
+    levelProgression: TRAPACEIRO_ARCANO_PROGRESSION,
   },
+  juramento_de_devocao: PALADIN_SPELLCASTING,
+  juramento_dos_ancioes: PALADIN_SPELLCASTING,
+  juramento_de_vinganca: PALADIN_SPELLCASTING,
+  conclave_da_besta: RANGER_SPELLCASTING,
+  conclave_do_cacador: RANGER_SPELLCASTING,
+  conclave_do_rastreador_subterraneo: RANGER_SPELLCASTING,
 }
 const SPELL_CLASS_NAME_TO_KEY = {
   'Bárbaro': 'barbaro', 'Bardo': 'bardo', 'Bruxo': 'bruxo', 'Clérigo': 'clerigo',
@@ -312,23 +380,31 @@ function buildClass(raw) {
     resourcesI18n[r.id_recurso] = { name: r.nome, description: r.descricao, options: optsI18n }
   }
 
-  const subclasses = raw.subclasses.map((s) => ({
-    key: s.id,
-    hasSpellcasting: s.magias_de_subclasse.possui,
-    ...(THIRD_CASTER_SUBCLASS_SPELLCASTING[s.id]
-      ? { spellcasting: THIRD_CASTER_SUBCLASS_SPELLCASTING[s.id] }
-      : {}),
-    grantedSpellsByLevel: Object.fromEntries(
+  const subclasses = raw.subclasses.map((s) => {
+    const grantedSpellsByLevel = Object.fromEntries(
       Object.entries(s.magias_de_subclasse.lista_por_nivel ?? {}).map(([level, names]) => [
         level,
         names.map(lookupSpellKey),
       ]),
-    ),
-    features: (() => {
-      const seen = new Set()
-      return s.caracteristicas.map((f) => ({ key: uniqueKey(f.nome, f.nivel, seen), level: f.nivel }))
-    })(),
-  }))
+    )
+    return {
+      key: s.id,
+      // derived from actual generated content rather than the source's
+      // `magias_de_subclasse.possui` flag, which is also true for subclasses
+      // that grant spell-like *resources* rather than real spellcasting (e.g.
+      // Monk's Way of Four Elements elemental disciplines) — see disciplinas_elementais
+      hasSpellcasting:
+        !!SUBCLASS_SPELLCASTING_OVERRIDES[s.id] || Object.keys(grantedSpellsByLevel).length > 0,
+      ...(SUBCLASS_SPELLCASTING_OVERRIDES[s.id]
+        ? { spellcasting: SUBCLASS_SPELLCASTING_OVERRIDES[s.id] }
+        : {}),
+      grantedSpellsByLevel,
+      features: (() => {
+        const seen = new Set()
+        return s.caracteristicas.map((f) => ({ key: uniqueKey(f.nome, f.nivel, seen), level: f.nivel }))
+      })(),
+    }
+  })
   const subclassesI18n = {}
   raw.subclasses.forEach((s, si) => {
     const featI18n = {}
@@ -342,12 +418,18 @@ function buildClass(raw) {
   const slots = CLASS_SPELL_SLOTS_LVL1[key] ?? 0
   if (raw.conjuracao.possui_magia && slots > 0) {
     const mode = CLASS_SPELL_SELECTION_MODE[key]
+    const levelProgression = raw.conjuracao.progressao_por_nivel?.map((row) => ({
+      level: row.nivel,
+      cantripsKnown: row.truques,
+      spellSlots: row.espacos,
+    }))
     spellcasting = {
       ability: mapAbility(raw.conjuracao.atributo_conjuracao),
       cantripsKnown: raw.conjuracao.truques_iniciais,
       spellSlotsLevel1: slots,
       spellSelectionMode: mode,
       ...(mode === 'known' ? { spellsKnownOrPreparedCount: raw.conjuracao.magias_iniciais } : {}),
+      ...(levelProgression ? { levelProgression } : {}),
     }
   }
 
@@ -523,11 +605,17 @@ function firstSentence(text) {
 }
 
 function raceTraitLine(trait) {
-  return `${trait.nome}: ${firstSentence(trait.descricao)}`
+  return { name: trait.nome, description: firstSentence(trait.descricao) }
 }
 
 function raceSkillGrants(tracos) {
   return tracos.map((t) => RACE_SKILL_GRANTS[t.nome]).filter(Boolean)
+}
+
+// weapon/armor training traits carry a structured `detalhes.proficiencias_*` list
+// (unlike skill grants, which are only name-matched via RACE_SKILL_GRANTS above)
+function raceProficiencyGrants(tracos, detailKey) {
+  return [...new Set(tracos.flatMap((t) => t.detalhes?.[detailKey] ?? []))]
 }
 
 function raceLanguages(raw) {
@@ -572,7 +660,9 @@ function buildRaces() {
               name: race.nome,
               abilityBonuses: baseAbilityBonuses,
               speed: race.deslocamento,
+              rawTraits: race.tracos_raciais,
               traits: baseTraits,
+              description: race.descricao,
             },
           ]
         : race.subracas.map((sub) => {
@@ -586,19 +676,32 @@ function buildRaces() {
                 buildRaceAbilityBonuses(sub.aumento_valor_habilidade),
               ),
               speed: speedOverride ?? race.deslocamento,
+              rawTraits: [...race.tracos_raciais, ...sub.tracos],
               traits: [...baseTraits, ...sub.tracos.map(raceTraitLine)],
+              description: sub.descricao ? `${race.descricao} ${sub.descricao}` : race.descricao,
             }
           })
 
     for (const entry of entries) {
+      const armorProficiencies = raceProficiencyGrants(entry.rawTraits, 'proficiencias_armaduras')
+      const weaponProficiencies = raceProficiencyGrants(entry.rawTraits, 'proficiencias_armas')
       races.push({
         key: entry.key,
         abilityBonuses: entry.abilityBonuses,
         speed: entry.speed,
         size,
         ...(skillProficiencies.length ? { skillProficiencies } : {}),
+        ...(armorProficiencies.length ? { hasArmorProficiencies: true } : {}),
+        ...(weaponProficiencies.length ? { hasWeaponProficiencies: true } : {}),
       })
-      i18n[entry.key] = { name: entry.name, traits: entry.traits, languages }
+      i18n[entry.key] = {
+        name: entry.name,
+        description: entry.description,
+        traits: entry.traits,
+        languages,
+        ...(armorProficiencies.length ? { armorProficiencies } : {}),
+        ...(weaponProficiencies.length ? { weaponProficiencies } : {}),
+      }
     }
   }
 

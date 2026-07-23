@@ -9,7 +9,8 @@ export const RACES: RaceDefinition[] = [
       "wis": 1
     },
     "speed": 7.5,
-    "size": "medium"
+    "size": "medium",
+    "hasWeaponProficiencies": true
   },
   {
     "key": "anao_da_montanha",
@@ -18,7 +19,9 @@ export const RACES: RaceDefinition[] = [
       "str": 2
     },
     "speed": 7.5,
-    "size": "medium"
+    "size": "medium",
+    "hasArmorProficiencies": true,
+    "hasWeaponProficiencies": true
   },
   {
     "key": "alto_elfo",
@@ -30,7 +33,8 @@ export const RACES: RaceDefinition[] = [
     "size": "medium",
     "skillProficiencies": [
       "perception"
-    ]
+    ],
+    "hasWeaponProficiencies": true
   },
   {
     "key": "elfo_da_floresta",
@@ -42,7 +46,8 @@ export const RACES: RaceDefinition[] = [
     "size": "medium",
     "skillProficiencies": [
       "perception"
-    ]
+    ],
+    "hasWeaponProficiencies": true
   },
   {
     "key": "elfo_negro",
@@ -54,7 +59,8 @@ export const RACES: RaceDefinition[] = [
     "size": "medium",
     "skillProficiencies": [
       "perception"
-    ]
+    ],
+    "hasWeaponProficiencies": true
   },
   {
     "key": "halfling_pes_leves",

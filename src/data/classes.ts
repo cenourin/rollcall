@@ -741,7 +741,309 @@ export const CLASSES: ClassDefinition[] = [
       "ability": "wis",
       "cantripsKnown": 3,
       "spellSlotsLevel1": 2,
-      "spellSelectionMode": "preparedFromFull"
+      "spellSelectionMode": "preparedFromFull",
+      "levelProgression": [
+        {
+          "level": 1,
+          "cantripsKnown": 3,
+          "spellSlots": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 2,
+          "cantripsKnown": 3,
+          "spellSlots": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 3,
+          "cantripsKnown": 3,
+          "spellSlots": [
+            4,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 4,
+          "cantripsKnown": 4,
+          "spellSlots": [
+            4,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 5,
+          "cantripsKnown": 4,
+          "spellSlots": [
+            4,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 6,
+          "cantripsKnown": 4,
+          "spellSlots": [
+            4,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 7,
+          "cantripsKnown": 4,
+          "spellSlots": [
+            4,
+            3,
+            3,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 8,
+          "cantripsKnown": 4,
+          "spellSlots": [
+            4,
+            3,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 9,
+          "cantripsKnown": 4,
+          "spellSlots": [
+            4,
+            3,
+            3,
+            3,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 10,
+          "cantripsKnown": 5,
+          "spellSlots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 11,
+          "cantripsKnown": 5,
+          "spellSlots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 12,
+          "cantripsKnown": 5,
+          "spellSlots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 13,
+          "cantripsKnown": 5,
+          "spellSlots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 14,
+          "cantripsKnown": 5,
+          "spellSlots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 15,
+          "cantripsKnown": 5,
+          "spellSlots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "level": 16,
+          "cantripsKnown": 5,
+          "spellSlots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "level": 17,
+          "cantripsKnown": 5,
+          "spellSlots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "level": 18,
+          "cantripsKnown": 5,
+          "spellSlots": [
+            4,
+            3,
+            3,
+            3,
+            3,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "level": 19,
+          "cantripsKnown": 5,
+          "spellSlots": [
+            4,
+            3,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "level": 20,
+          "cantripsKnown": 5,
+          "spellSlots": [
+            4,
+            3,
+            3,
+            3,
+            3,
+            2,
+            2,
+            1,
+            1
+          ]
+        }
+      ]
     },
     "features": [
       {
@@ -767,6 +1069,26 @@ export const CLASSES: ClassDefinition[] = [
       {
         "key": "intervencao_divina",
         "level": 10
+      },
+      {
+        "key": "incremento_no_valor_de_habilidade",
+        "level": 4
+      },
+      {
+        "key": "incremento_no_valor_de_habilidade_8",
+        "level": 8
+      },
+      {
+        "key": "incremento_no_valor_de_habilidade_12",
+        "level": 12
+      },
+      {
+        "key": "incremento_no_valor_de_habilidade_16",
+        "level": 16
+      },
+      {
+        "key": "incremento_no_valor_de_habilidade_19",
+        "level": 19
       }
     ],
     "exclusiveResources": [],
@@ -1675,12 +1997,216 @@ export const CLASSES: ClassDefinition[] = [
           "restrictedSchools": [
             "abjuration",
             "evocation"
+          ],
+          "levelProgression": [
+            {
+              "level": 3,
+              "cantripsKnown": 2,
+              "spellsKnown": 3,
+              "spellSlots": [
+                2,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "level": 4,
+              "cantripsKnown": 2,
+              "spellsKnown": 4,
+              "spellSlots": [
+                3,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "level": 5,
+              "cantripsKnown": 2,
+              "spellsKnown": 4,
+              "spellSlots": [
+                3,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "level": 6,
+              "cantripsKnown": 2,
+              "spellsKnown": 4,
+              "spellSlots": [
+                3,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "level": 7,
+              "cantripsKnown": 2,
+              "spellsKnown": 5,
+              "spellSlots": [
+                4,
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "level": 8,
+              "cantripsKnown": 2,
+              "spellsKnown": 6,
+              "spellSlots": [
+                4,
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "level": 9,
+              "cantripsKnown": 2,
+              "spellsKnown": 6,
+              "spellSlots": [
+                4,
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "level": 10,
+              "cantripsKnown": 3,
+              "spellsKnown": 7,
+              "spellSlots": [
+                4,
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "level": 11,
+              "cantripsKnown": 3,
+              "spellsKnown": 8,
+              "spellSlots": [
+                4,
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "level": 12,
+              "cantripsKnown": 3,
+              "spellsKnown": 8,
+              "spellSlots": [
+                4,
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "level": 13,
+              "cantripsKnown": 3,
+              "spellsKnown": 9,
+              "spellSlots": [
+                4,
+                3,
+                2,
+                0
+              ]
+            },
+            {
+              "level": 14,
+              "cantripsKnown": 3,
+              "spellsKnown": 10,
+              "spellSlots": [
+                4,
+                3,
+                2,
+                0
+              ]
+            },
+            {
+              "level": 15,
+              "cantripsKnown": 3,
+              "spellsKnown": 10,
+              "spellSlots": [
+                4,
+                3,
+                2,
+                0
+              ]
+            },
+            {
+              "level": 16,
+              "cantripsKnown": 3,
+              "spellsKnown": 11,
+              "spellSlots": [
+                4,
+                3,
+                3,
+                0
+              ]
+            },
+            {
+              "level": 17,
+              "cantripsKnown": 3,
+              "spellsKnown": 11,
+              "spellSlots": [
+                4,
+                3,
+                3,
+                0
+              ]
+            },
+            {
+              "level": 18,
+              "cantripsKnown": 3,
+              "spellsKnown": 11,
+              "spellSlots": [
+                4,
+                3,
+                3,
+                0
+              ]
+            },
+            {
+              "level": 19,
+              "cantripsKnown": 3,
+              "spellsKnown": 12,
+              "spellSlots": [
+                4,
+                3,
+                3,
+                1
+              ]
+            },
+            {
+              "level": 20,
+              "cantripsKnown": 3,
+              "spellsKnown": 13,
+              "spellSlots": [
+                4,
+                3,
+                3,
+                1
+              ]
+            }
           ]
         },
         "grantedSpellsByLevel": {},
         "features": [
           {
             "key": "conjuracao_cavaleiro_arcano",
+            "level": 3
+          },
+          {
+            "key": "truques",
             "level": 3
           },
           {
@@ -1910,12 +2436,220 @@ export const CLASSES: ClassDefinition[] = [
           "restrictedSchools": [
             "enchantment",
             "illusion"
+          ],
+          "levelProgression": [
+            {
+              "level": 3,
+              "cantripsKnown": 3,
+              "spellsKnown": 3,
+              "spellSlots": [
+                2,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "level": 4,
+              "cantripsKnown": 3,
+              "spellsKnown": 4,
+              "spellSlots": [
+                3,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "level": 5,
+              "cantripsKnown": 3,
+              "spellsKnown": 4,
+              "spellSlots": [
+                3,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "level": 6,
+              "cantripsKnown": 3,
+              "spellsKnown": 4,
+              "spellSlots": [
+                3,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "level": 7,
+              "cantripsKnown": 3,
+              "spellsKnown": 5,
+              "spellSlots": [
+                4,
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "level": 8,
+              "cantripsKnown": 3,
+              "spellsKnown": 6,
+              "spellSlots": [
+                4,
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "level": 9,
+              "cantripsKnown": 3,
+              "spellsKnown": 6,
+              "spellSlots": [
+                4,
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "level": 10,
+              "cantripsKnown": 4,
+              "spellsKnown": 7,
+              "spellSlots": [
+                4,
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "level": 11,
+              "cantripsKnown": 4,
+              "spellsKnown": 8,
+              "spellSlots": [
+                4,
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "level": 12,
+              "cantripsKnown": 4,
+              "spellsKnown": 8,
+              "spellSlots": [
+                4,
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "level": 13,
+              "cantripsKnown": 4,
+              "spellsKnown": 9,
+              "spellSlots": [
+                4,
+                3,
+                2,
+                0
+              ]
+            },
+            {
+              "level": 14,
+              "cantripsKnown": 4,
+              "spellsKnown": 10,
+              "spellSlots": [
+                4,
+                3,
+                2,
+                0
+              ]
+            },
+            {
+              "level": 15,
+              "cantripsKnown": 4,
+              "spellsKnown": 10,
+              "spellSlots": [
+                4,
+                3,
+                2,
+                0
+              ]
+            },
+            {
+              "level": 16,
+              "cantripsKnown": 4,
+              "spellsKnown": 11,
+              "spellSlots": [
+                4,
+                3,
+                3,
+                0
+              ]
+            },
+            {
+              "level": 17,
+              "cantripsKnown": 4,
+              "spellsKnown": 11,
+              "spellSlots": [
+                4,
+                3,
+                3,
+                0
+              ]
+            },
+            {
+              "level": 18,
+              "cantripsKnown": 4,
+              "spellsKnown": 11,
+              "spellSlots": [
+                4,
+                3,
+                3,
+                0
+              ]
+            },
+            {
+              "level": 19,
+              "cantripsKnown": 4,
+              "spellsKnown": 12,
+              "spellSlots": [
+                4,
+                3,
+                3,
+                1
+              ]
+            },
+            {
+              "level": 20,
+              "cantripsKnown": 4,
+              "spellsKnown": 13,
+              "spellSlots": [
+                4,
+                3,
+                3,
+                1
+              ]
+            }
           ]
         },
-        "grantedSpellsByLevel": {},
+        "grantedSpellsByLevel": {
+          "0": [
+            "maos_magicas"
+          ]
+        },
         "features": [
           {
             "key": "conjuracao",
+            "level": 3
+          },
+          {
+            "key": "truques",
             "level": 3
           },
           {
@@ -2479,7 +3213,7 @@ export const CLASSES: ClassDefinition[] = [
       },
       {
         "key": "caminho_dos_quatro_elementos",
-        "hasSpellcasting": true,
+        "hasSpellcasting": false,
         "grantedSpellsByLevel": {},
         "features": [
           {
@@ -2618,6 +3352,15 @@ export const CLASSES: ClassDefinition[] = [
       {
         "key": "juramento_de_devocao",
         "hasSpellcasting": true,
+        "spellcasting": {
+          "ability": "cha",
+          "grantedAtLevel": 2,
+          "cantripsKnown": 0,
+          "spellSlotsLevel1": 2,
+          "spellSelectionMode": "preparedFromFull",
+          "spellListClassKey": "paladino",
+          "restrictedSchools": []
+        },
         "grantedSpellsByLevel": {
           "3": [
             "protecao_contra_o_bem_e_mal",
@@ -2666,6 +3409,15 @@ export const CLASSES: ClassDefinition[] = [
       {
         "key": "juramento_dos_ancioes",
         "hasSpellcasting": true,
+        "spellcasting": {
+          "ability": "cha",
+          "grantedAtLevel": 2,
+          "cantripsKnown": 0,
+          "spellSlotsLevel1": 2,
+          "spellSelectionMode": "preparedFromFull",
+          "spellListClassKey": "paladino",
+          "restrictedSchools": []
+        },
         "grantedSpellsByLevel": {
           "3": [
             "golpe_constritor",
@@ -2714,6 +3466,15 @@ export const CLASSES: ClassDefinition[] = [
       {
         "key": "juramento_de_vinganca",
         "hasSpellcasting": true,
+        "spellcasting": {
+          "ability": "cha",
+          "grantedAtLevel": 2,
+          "cantripsKnown": 0,
+          "spellSlotsLevel1": 2,
+          "spellSelectionMode": "preparedFromFull",
+          "spellListClassKey": "paladino",
+          "restrictedSchools": []
+        },
         "grantedSpellsByLevel": {
           "3": [
             "perdicao",
@@ -2890,7 +3651,17 @@ export const CLASSES: ClassDefinition[] = [
     "subclasses": [
       {
         "key": "conclave_da_besta",
-        "hasSpellcasting": false,
+        "hasSpellcasting": true,
+        "spellcasting": {
+          "ability": "wis",
+          "grantedAtLevel": 2,
+          "cantripsKnown": 0,
+          "spellSlotsLevel1": 2,
+          "spellSelectionMode": "known",
+          "spellsKnownOrPreparedCount": 2,
+          "spellListClassKey": "patrulheiro",
+          "restrictedSchools": []
+        },
         "grantedSpellsByLevel": {},
         "features": [
           {
@@ -2921,7 +3692,17 @@ export const CLASSES: ClassDefinition[] = [
       },
       {
         "key": "conclave_do_cacador",
-        "hasSpellcasting": false,
+        "hasSpellcasting": true,
+        "spellcasting": {
+          "ability": "wis",
+          "grantedAtLevel": 2,
+          "cantripsKnown": 0,
+          "spellSlotsLevel1": 2,
+          "spellSelectionMode": "known",
+          "spellsKnownOrPreparedCount": 2,
+          "spellListClassKey": "patrulheiro",
+          "restrictedSchools": []
+        },
         "grantedSpellsByLevel": {},
         "features": [
           {
@@ -2949,6 +3730,16 @@ export const CLASSES: ClassDefinition[] = [
       {
         "key": "conclave_do_rastreador_subterraneo",
         "hasSpellcasting": true,
+        "spellcasting": {
+          "ability": "wis",
+          "grantedAtLevel": 2,
+          "cantripsKnown": 0,
+          "spellSlotsLevel1": 2,
+          "spellSelectionMode": "known",
+          "spellsKnownOrPreparedCount": 2,
+          "spellListClassKey": "patrulheiro",
+          "restrictedSchools": []
+        },
         "grantedSpellsByLevel": {
           "3": [
             "disfarcar_se"

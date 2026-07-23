@@ -134,6 +134,31 @@
       "nivel": 10,
       "nome": "Intervenção Divina",
       "descricao": "Rogar à sua divindade por auxílio usando uma ação (role d100; se o resultado for menor ou igual ao seu nível, ela intervém). No 20º nível, funciona automaticamente."
+    },
+    {
+      "nivel": 4,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 8,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 12,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 16,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 19,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
     }
   ],
   "conjuracao": {
@@ -141,7 +166,29 @@
     "atributo_conjuracao": "Sabedoria",
     "tipo_conjuracao": "Magias Preparadas",
     "truques_iniciais": 3,
-    "magias_iniciais": 0
+    "magias_iniciais": 0,
+    "progressao_por_nivel": [
+      { "nivel": 1, "truques": 3, "espacos": [2, 0, 0, 0, 0, 0, 0, 0, 0] },
+      { "nivel": 2, "truques": 3, "espacos": [3, 0, 0, 0, 0, 0, 0, 0, 0] },
+      { "nivel": 3, "truques": 3, "espacos": [4, 2, 0, 0, 0, 0, 0, 0, 0] },
+      { "nivel": 4, "truques": 4, "espacos": [4, 3, 0, 0, 0, 0, 0, 0, 0] },
+      { "nivel": 5, "truques": 4, "espacos": [4, 3, 2, 0, 0, 0, 0, 0, 0] },
+      { "nivel": 6, "truques": 4, "espacos": [4, 3, 3, 0, 0, 0, 0, 0, 0] },
+      { "nivel": 7, "truques": 4, "espacos": [4, 3, 3, 1, 0, 0, 0, 0, 0] },
+      { "nivel": 8, "truques": 4, "espacos": [4, 3, 3, 2, 0, 0, 0, 0, 0] },
+      { "nivel": 9, "truques": 4, "espacos": [4, 3, 3, 3, 1, 0, 0, 0, 0] },
+      { "nivel": 10, "truques": 5, "espacos": [4, 3, 3, 3, 2, 0, 0, 0, 0] },
+      { "nivel": 11, "truques": 5, "espacos": [4, 3, 3, 3, 2, 1, 0, 0, 0] },
+      { "nivel": 12, "truques": 5, "espacos": [4, 3, 3, 3, 2, 1, 0, 0, 0] },
+      { "nivel": 13, "truques": 5, "espacos": [4, 3, 3, 3, 2, 1, 1, 0, 0] },
+      { "nivel": 14, "truques": 5, "espacos": [4, 3, 3, 3, 2, 1, 1, 0, 0] },
+      { "nivel": 15, "truques": 5, "espacos": [4, 3, 3, 3, 2, 1, 1, 1, 0] },
+      { "nivel": 16, "truques": 5, "espacos": [4, 3, 3, 3, 2, 1, 1, 1, 0] },
+      { "nivel": 17, "truques": 5, "espacos": [4, 3, 3, 3, 2, 1, 1, 1, 1] },
+      { "nivel": 18, "truques": 5, "espacos": [4, 3, 3, 3, 3, 1, 1, 1, 1] },
+      { "nivel": 19, "truques": 5, "espacos": [4, 3, 3, 3, 3, 2, 1, 1, 1] },
+      { "nivel": 20, "truques": 5, "espacos": [4, 3, 3, 3, 3, 2, 2, 1, 1] }
+    ]
   },
   "recursos_exclusivos": [],
   "subclasses": [

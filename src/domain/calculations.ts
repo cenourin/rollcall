@@ -120,5 +120,16 @@ export function computeKnownSpellKeys(
   selectedSpells: string[],
   subclass: SubclassDefinition | null,
 ): string[] {
-  return [...new Set([...selectedSpells, ...computeGrantedSpellKeys(subclass)])]
+  return [
+    ...new Set([
+      ...selectedSpells,
+      ...computeGrantedSpellKeys(subclass, 0),
+      ...computeGrantedSpellKeys(subclass, 1),
+    ]),
+  ]
+}
+
+/** universal 5e proficiency bonus progression — same formula for every class */
+export function computeProficiencyBonusForLevel(level: number): number {
+  return 2 + Math.floor((level - 1) / 4)
 }

@@ -36,6 +36,10 @@ export interface RaceDefinition {
   speed: number
   size: SizeKey
   skillProficiencies?: SkillKey[]
+  /** whether to render race.<key>.armorProficiencies (list lives in i18n only) */
+  hasArmorProficiencies?: boolean
+  /** whether to render race.<key>.weaponProficiencies (list lives in i18n only) */
+  hasWeaponProficiencies?: boolean
 }
 
 export interface ClassSpellcasting {
@@ -47,6 +51,17 @@ export interface ClassSpellcasting {
   spellSelectionMode: 'known' | 'preparedFromFull'
   /** fixed count for 'known' casters; ignored for 'preparedFromFull' (computed from ability mod + level) */
   spellsKnownOrPreparedCount?: number
+  /** full 1st-20th level table (PHB class table), reference-only — this app only builds level-1 characters */
+  levelProgression?: ClassLevelProgression[]
+}
+
+export interface ClassLevelProgression {
+  level: number
+  cantripsKnown: number
+  /** spell slots by spell level, index 0 = 1st circle through index 8 = 9th circle */
+  spellSlots: number[]
+  /** only present for 'known' casters, whose known-spell count varies per level (PHB table column); 'preparedFromFull' casters compute this instead */
+  spellsKnown?: number
 }
 
 /** level-gated feature reference; text lives at class.<classKey>.features.<key>.{name,description} */
