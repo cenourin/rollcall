@@ -184,7 +184,7 @@ export function SubclassStep() {
       {classDef.subclasses.length > 0 && (
         <div>
           {hasResourceSections && <h3>{t('wizard.steps.subclass')}</h3>}
-          <p className="helper-text">
+          <p className="helper-text subclass-instructions">
             {t('wizard.subclass.instructions', { className: t(`class.${classDef.key}.name`) })}
           </p>
           <div className="selection-grid">
