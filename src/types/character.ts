@@ -240,6 +240,17 @@ export interface ArmorDefinition {
   weightKg: number
 }
 
+/** artisan/specialTool cover several distinct named tools that each need a separate proficiency; kit is a catch-all for standalone proficiency kits with no shared category rule text */
+export type ToolCategoryKey = 'artisan' | 'musicalInstrument' | 'gamingSet' | 'kit' | 'specialTool'
+
+export interface ToolDefinition {
+  key: string
+  category: ToolCategoryKey
+  cost: Cost
+  /** null for negligible-weight items (e.g. a deck of cards) */
+  weightKg: number | null
+}
+
 export interface Character {
   name: string
   raceKey: string | null

@@ -74,6 +74,14 @@ const ARMOR_CATEGORY_MAP = {
   'Escudo': 'shield',
 }
 
+const TOOL_CATEGORY_MAP = {
+  ferramentas_artesao: 'artisan',
+  instrumento_musical: 'musicalInstrument',
+  kit_de_jogo: 'gamingSet',
+  kit: 'kit',
+  ferramenta_especial: 'specialTool',
+}
+
 const RACE_SIZE_MAP = {
   'Pequeno': 'small',
   'Médio': 'medium',
@@ -260,6 +268,12 @@ function mapWeaponCategory(name) {
 function mapArmorCategory(name) {
   const key = ARMOR_CATEGORY_MAP[name]
   if (!key) throw new Error(`Unknown armor category: ${name}`)
+  return key
+}
+
+function mapToolCategory(name) {
+  const key = TOOL_CATEGORY_MAP[name]
+  if (!key) throw new Error(`Unknown tool category: ${name}`)
   return key
 }
 
@@ -577,6 +591,10 @@ function buildWeapons() {
       ...(w.regras_especiais ? { specialRules: w.regras_especiais } : {}),
     }
   }
+  // UNARMED_STRIKE_WEAPON (src/types/character.ts) isn't SRD equipment, so it
+  // isn't in armas.json — its translation is injected here instead so it
+  // survives regeneration rather than needing a hand-edit of the locale file.
+  i18n.ataque_desarmado = { name: 'Ataque Desarmado' }
   return { weapons, i18n }
 }
 
@@ -600,6 +618,34 @@ function buildArmor() {
     i18n[a.id] = { name: a.nome, description: a.descricao }
   }
   return { armors, i18n }
+}
+
+function buildTools() {
+  const raw = readJSON('ferramentas.json')
+  const tools = []
+  const i18n = {}
+  for (const item of raw.itens) {
+    tools.push({
+      key: item.id,
+      category: mapToolCategory(item.categoria),
+      cost: { value: item.preco.valor, coin: item.preco.moeda },
+      weightKg: item.peso_kg,
+    })
+    i18n[item.id] = {
+      name: item.nome,
+      ...(item.descricao ? { description: item.descricao } : {}),
+    }
+  }
+
+  const categoryI18n = {}
+  for (const [rawKey, v] of Object.entries(raw.categorias)) {
+    categoryI18n[TOOL_CATEGORY_MAP[rawKey]] = {
+      name: v.nome,
+      ...(v.descricao ? { description: v.descricao } : {}),
+    }
+  }
+
+  return { tools, i18n, categoryI18n }
 }
 
 function mapRaceSize(categoria) {
@@ -762,6 +808,7 @@ function main() {
   const { weapons, i18n: weaponI18n } = buildWeapons()
   const { armors, i18n: armorI18n } = buildArmor()
   const { races, i18n: raceI18n } = buildRaces()
+  const { tools, i18n: toolI18n, categoryI18n: toolCategoryI18n } = buildTools()
 
   writeDataFile('classes.ts', 'ClassDefinition', 'CLASSES', classes)
   writeDataFile('spells.ts', 'SpellDefinition', 'SPELLS', spells)
@@ -769,6 +816,7 @@ function main() {
   writeDataFile('weapons.ts', 'WeaponDefinition', 'WEAPONS', weapons)
   writeDataFile('armor.ts', 'ArmorDefinition', 'ARMORS', armors)
   writeDataFile('races.ts', 'RaceDefinition', 'RACES', races)
+  writeDataFile('tools.ts', 'ToolDefinition', 'TOOLS', tools)
 
   const localePath = path.join(ROOT, 'src/i18n/locales/pt-BR.json')
   const locale = JSON.parse(fs.readFileSync(localePath, 'utf8'))
@@ -778,6 +826,8 @@ function main() {
   locale.weapon = weaponI18n
   locale.armor = armorI18n
   locale.race = raceI18n
+  locale.tool = toolI18n
+  locale.toolCategory = toolCategoryI18n
   locale.spellSchool = {
     abjuration: 'Abjuração', conjuration: 'Conjuração', divination: 'Adivinhação',
     enchantment: 'Encantamento', evocation: 'Evocação', illusion: 'Ilusão',
@@ -799,7 +849,7 @@ function main() {
   locale.coin = { pc: 'peças de cobre', ps: 'peças de prata', pe: 'peças de electro', po: 'peças de ouro', pp: 'peças de platina' }
   fs.writeFileSync(localePath, JSON.stringify(locale, null, 2) + '\n')
 
-  console.log(`classes: ${classes.length}, spells: ${spells.length}, backgrounds: ${backgrounds.length}, weapons: ${weapons.length}, armor: ${armors.length}, races: ${races.length}`)
+  console.log(`classes: ${classes.length}, spells: ${spells.length}, backgrounds: ${backgrounds.length}, weapons: ${weapons.length}, armor: ${armors.length}, races: ${races.length}, tools: ${tools.length}`)
 }
 
 main()

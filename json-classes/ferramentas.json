@@ -1,0 +1,289 @@
+{
+  "categorias": {
+    "ferramentas_artesao": {
+      "nome": "Ferramentas de Artesão",
+      "descricao": "Essas ferramentas especiais incluem os itens necessários para executar um ofício ou profissão. A tabela mostra exemplos dos tipos mais comuns de ferramentas, cada um fornecendo itens relacionados a um único ofício. Proficiência com um conjunto de ferramentas de artesão permite adicionar o bônus de proficiência para quaisquer testes de habilidade que você fizer usando as ferramentas de seu ofício. Cada tipo de ferramentas de artesão requer uma proficiência em separado."
+    },
+    "instrumento_musical": {
+      "nome": "Instrumento Musical",
+      "descricao": "Vários dos tipos mais comuns de instrumentos musicais são mostrados na tabela como exemplos. Se você possuir proficiência com um determinado instrumento musical, você pode adicionar seu bônus de proficiência para quaisquer testes de habilidade que fizer para tocar música com o instrumento. Cada tipo de instrumento musical exige uma proficiência em separado."
+    },
+    "kit_de_jogo": {
+      "nome": "Kit de Jogo",
+      "descricao": "Esse item abrange uma ampla gama de peças de jogo, incluindo dados e baralhos de cartas (para jogos como Três Dragões). Alguns exemplos comuns são exibidos na tabela Ferramentas, mas existem outros tipos de conjuntos de jogos. Se você for proficiente com um conjunto de jogos, pode adicionar seu bônus de proficiência nos testes de habilidade que realizar usando esse conjunto. Cada tipo de conjunto de jogo exige uma proficiência em separado."
+    },
+    "kit": {
+      "nome": "Kit"
+    },
+    "ferramenta_especial": {
+      "nome": "Ferramenta Especial"
+    }
+  },
+  "itens": [
+    {
+      "id": "ferramentas_de_carpinteiro",
+      "nome": "Ferramentas de carpinteiro",
+      "categoria": "ferramentas_artesao",
+      "preco": { "valor": 8, "moeda": "po" },
+      "peso_kg": 3.0
+    },
+    {
+      "id": "ferramentas_de_cartografo",
+      "nome": "Ferramentas de cartógrafo",
+      "categoria": "ferramentas_artesao",
+      "preco": { "valor": 15, "moeda": "po" },
+      "peso_kg": 3.0
+    },
+    {
+      "id": "ferramentas_de_costureiro",
+      "nome": "Ferramentas de costureiro",
+      "categoria": "ferramentas_artesao",
+      "preco": { "valor": 1, "moeda": "po" },
+      "peso_kg": 2.5
+    },
+    {
+      "id": "ferramentas_de_coureiro",
+      "nome": "Ferramentas de coureiro",
+      "categoria": "ferramentas_artesao",
+      "preco": { "valor": 5, "moeda": "po" },
+      "peso_kg": 2.5
+    },
+    {
+      "id": "ferramentas_de_entalhador",
+      "nome": "Ferramentas de entalhador",
+      "categoria": "ferramentas_artesao",
+      "preco": { "valor": 1, "moeda": "po" },
+      "peso_kg": 2.5
+    },
+    {
+      "id": "ferramentas_de_ferreiro",
+      "nome": "Ferramentas de ferreiro",
+      "categoria": "ferramentas_artesao",
+      "preco": { "valor": 20, "moeda": "po" },
+      "peso_kg": 4.0
+    },
+    {
+      "id": "ferramentas_de_funileiro",
+      "nome": "Ferramentas de funileiro",
+      "categoria": "ferramentas_artesao",
+      "preco": { "valor": 50, "moeda": "po" },
+      "peso_kg": 5.0
+    },
+    {
+      "id": "ferramentas_de_joalheiro",
+      "nome": "Ferramentas de joalheiro",
+      "categoria": "ferramentas_artesao",
+      "preco": { "valor": 25, "moeda": "po" },
+      "peso_kg": 1.0
+    },
+    {
+      "id": "ferramentas_de_oleiro",
+      "nome": "Ferramentas de oleiro",
+      "categoria": "ferramentas_artesao",
+      "preco": { "valor": 10, "moeda": "po" },
+      "peso_kg": 1.5
+    },
+    {
+      "id": "ferramentas_de_pedreiro",
+      "nome": "Ferramentas de pedreiro",
+      "categoria": "ferramentas_artesao",
+      "preco": { "valor": 10, "moeda": "po" },
+      "peso_kg": 4.0
+    },
+    {
+      "id": "ferramentas_de_pintor",
+      "nome": "Ferramentas de pintor",
+      "categoria": "ferramentas_artesao",
+      "preco": { "valor": 10, "moeda": "po" },
+      "peso_kg": 2.5
+    },
+    {
+      "id": "ferramentas_de_sapateiro",
+      "nome": "Ferramentas de sapateiro",
+      "categoria": "ferramentas_artesao",
+      "preco": { "valor": 5, "moeda": "po" },
+      "peso_kg": 2.5
+    },
+    {
+      "id": "ferramentas_de_vidreiro",
+      "nome": "Ferramentas de vidreiro",
+      "categoria": "ferramentas_artesao",
+      "preco": { "valor": 30, "moeda": "po" },
+      "peso_kg": 2.5
+    },
+    {
+      "id": "suprimentos_de_alquimista",
+      "nome": "Suprimentos de alquimista",
+      "categoria": "ferramentas_artesao",
+      "preco": { "valor": 50, "moeda": "po" },
+      "peso_kg": 4.0
+    },
+    {
+      "id": "suprimentos_de_cervejeiro",
+      "nome": "Suprimentos de cervejeiro",
+      "categoria": "ferramentas_artesao",
+      "preco": { "valor": 20, "moeda": "po" },
+      "peso_kg": 4.5
+    },
+    {
+      "id": "suprimentos_de_caligrafia",
+      "nome": "Suprimentos de caligrafia",
+      "categoria": "ferramentas_artesao",
+      "preco": { "valor": 10, "moeda": "po" },
+      "peso_kg": 2.5
+    },
+    {
+      "id": "utensilios_de_cozinheiro",
+      "nome": "Utensílios de cozinheiro",
+      "categoria": "ferramentas_artesao",
+      "preco": { "valor": 1, "moeda": "po" },
+      "peso_kg": 4.0
+    },
+    {
+      "id": "ferramentas_de_navegacao",
+      "nome": "Ferramentas de navegação",
+      "categoria": "ferramenta_especial",
+      "preco": { "valor": 25, "moeda": "po" },
+      "peso_kg": 1.0,
+      "descricao": "Esse conjunto de instrumentos é usado para navegação no mar. Proficiência com as ferramentas de navegador permite traçar um curso de navio e seguir cartas de navegação. Além disso, essas ferramentas permitem que você adicione seu bônus de proficiência para qualquer teste de habilidade que fizer para não se perder no mar."
+    },
+    {
+      "id": "ferramentas_de_ladrao",
+      "nome": "Ferramentas de ladrão",
+      "categoria": "ferramenta_especial",
+      "preco": { "valor": 25, "moeda": "po" },
+      "peso_kg": 0.5,
+      "descricao": "Esse conjunto de ferramentas inclui uma pequena pasta, um conjunto de chaves mestras, um pequeno espelho montado em uma alça de metal, um conjunto de tesouras de lâminas estreitas e um par de alicates. Proficiência com essas ferramentas permite adicionar o bônus de proficiência para quaisquer testes de habilidade que você fizer para desarmar armadilhas ou abrir fechaduras."
+    },
+    {
+      "id": "alaude",
+      "nome": "Alaúde",
+      "categoria": "instrumento_musical",
+      "preco": { "valor": 35, "moeda": "po" },
+      "peso_kg": 1.0
+    },
+    {
+      "id": "flauta",
+      "nome": "Flauta",
+      "categoria": "instrumento_musical",
+      "preco": { "valor": 2, "moeda": "po" },
+      "peso_kg": 0.5
+    },
+    {
+      "id": "flauta_de_pa",
+      "nome": "Flauta de pã",
+      "categoria": "instrumento_musical",
+      "preco": { "valor": 12, "moeda": "po" },
+      "peso_kg": 1.0
+    },
+    {
+      "id": "gaita_de_foles",
+      "nome": "Gaita de foles",
+      "categoria": "instrumento_musical",
+      "preco": { "valor": 30, "moeda": "po" },
+      "peso_kg": 3.0
+    },
+    {
+      "id": "lira",
+      "nome": "Lira",
+      "categoria": "instrumento_musical",
+      "preco": { "valor": 30, "moeda": "po" },
+      "peso_kg": 1.0
+    },
+    {
+      "id": "oboe",
+      "nome": "Oboé",
+      "categoria": "instrumento_musical",
+      "preco": { "valor": 2, "moeda": "po" },
+      "peso_kg": 0.5
+    },
+    {
+      "id": "tambor",
+      "nome": "Tambor",
+      "categoria": "instrumento_musical",
+      "preco": { "valor": 6, "moeda": "po" },
+      "peso_kg": 1.5
+    },
+    {
+      "id": "trombeta",
+      "nome": "Trombeta",
+      "categoria": "instrumento_musical",
+      "preco": { "valor": 3, "moeda": "po" },
+      "peso_kg": 1.0
+    },
+    {
+      "id": "violino",
+      "nome": "Violino",
+      "categoria": "instrumento_musical",
+      "preco": { "valor": 30, "moeda": "po" },
+      "peso_kg": 3.0
+    },
+    {
+      "id": "xilofone",
+      "nome": "Xilofone",
+      "categoria": "instrumento_musical",
+      "preco": { "valor": 25, "moeda": "po" },
+      "peso_kg": 5.0
+    },
+    {
+      "id": "kit_de_disfarce",
+      "nome": "Kit de disfarce",
+      "categoria": "kit",
+      "preco": { "valor": 25, "moeda": "po" },
+      "peso_kg": 1.5,
+      "descricao": "Essa bolsa de cosméticos, tintura de cabelo e pequenos adereços permite criar disfarces que mudam sua aparência física. Proficiência com este kit permite adicionar o bônus de proficiência para quaisquer testes de habilidade que você fizer para criar um disfarce visual."
+    },
+    {
+      "id": "kit_de_falsificacao",
+      "nome": "Kit de falsificação",
+      "categoria": "kit",
+      "preco": { "valor": 15, "moeda": "po" },
+      "peso_kg": 2.5,
+      "descricao": "Essa pequena caixa contém uma variedade de papéis e pergaminhos, canetas e tintas, selos e lacres, folha de ouro e prata, e outros suprimentos necessários para criar falsificações convincentes de documentos físicos. Proficiência com esse kit permite adicionar o bônus de proficiência para quaisquer testes de habilidade que você fizer para criar uma falsificação de um documento físico."
+    },
+    {
+      "id": "kit_de_herbalismo",
+      "nome": "Kit de herbalismo",
+      "categoria": "kit",
+      "preco": { "valor": 5, "moeda": "po" },
+      "peso_kg": 1.5,
+      "descricao": "Esse kit contém uma variedade de instrumentos, como alicates, almofariz e pilão, e bolsas e frascos utilizados pelos herbalistas para criar remédios e poções. Proficiência com este kit permite adicionar o bônus de proficiência para quaisquer testes de habilidade que você fizer para identificar ou aplicar ervas. Além disso, a proficiência com esse kit é necessária para criar antídotos e poções de cura."
+    },
+    {
+      "id": "baralho_de_cartas",
+      "nome": "Baralho de cartas",
+      "categoria": "kit_de_jogo",
+      "preco": { "valor": 5, "moeda": "pp" },
+      "peso_kg": null
+    },
+    {
+      "id": "conjunto_de_dados",
+      "nome": "Conjunto de dados",
+      "categoria": "kit_de_jogo",
+      "preco": { "valor": 1, "moeda": "pp" },
+      "peso_kg": null
+    },
+    {
+      "id": "jogo_dos_tres_dragoes",
+      "nome": "Jogo dos três dragões",
+      "categoria": "kit_de_jogo",
+      "preco": { "valor": 5, "moeda": "po" },
+      "peso_kg": null
+    },
+    {
+      "id": "xadrez_do_dragao",
+      "nome": "Xadrez do dragão",
+      "categoria": "kit_de_jogo",
+      "preco": { "valor": 1, "moeda": "po" },
+      "peso_kg": 0.25
+    },
+    {
+      "id": "kit_de_venenos",
+      "nome": "Kit de venenos",
+      "categoria": "kit",
+      "preco": { "valor": 50, "moeda": "po" },
+      "peso_kg": 1.0,
+      "descricao": "O kit de venenos inclui os frascos, produtos químicos e outros equipamentos necessários para a criação de venenos. Proficiência com esse kit permite adicionar o bônus de proficiência para quaisquer testes de habilidade que você fizer para criar ou utilizar venenos."
+    }
+  ]
+}
