@@ -1,5 +1,16 @@
+import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { Check, Eye, Footprints, Heart, Shield, TrendingUp, Zap } from 'lucide-react'
+import {
+  Check,
+  ChevronDown,
+  ChevronUp,
+  Eye,
+  Footprints,
+  Heart,
+  Shield,
+  TrendingUp,
+  Zap,
+} from 'lucide-react'
 import { CLASSES } from '../data/classes'
 import { RACES } from '../data/races'
 import { BACKGROUNDS } from '../data/backgrounds'
@@ -30,6 +41,16 @@ import './CharacterSheet.css'
 
 export function CharacterSheet({ character }: { character: Character }) {
   const { t } = useTranslation()
+  const [expandedSpells, setExpandedSpells] = useState<Set<string>>(new Set())
+
+  function toggleExpanded(spellKey: string) {
+    setExpandedSpells((prev) => {
+      const next = new Set(prev)
+      if (next.has(spellKey)) next.delete(spellKey)
+      else next.add(spellKey)
+      return next
+    })
+  }
 
   const race = RACES.find((r) => r.key === character.raceKey)
   const classDef = CLASSES.find((c) => c.key === character.classKey)
@@ -246,6 +267,15 @@ export function CharacterSheet({ character }: { character: Character }) {
             {t('wizard.finalSheet.spellAttackBonus')}:{' '}
             {formatModifier(computeSpellAttackBonus(finalScores[spellcasting.ability]))}
           </p>
+          <p className="helper-text character-sheet__spell-formula">
+            {t('wizard.finalSheet.spellSaveDcFormula', {
+              ability: t(`ability.${spellcasting.ability}`),
+            })}
+            <br />
+            {t('wizard.finalSheet.spellAttackBonusFormula', {
+              ability: t(`ability.${spellcasting.ability}`),
+            })}
+          </p>
 
           {[
             { label: t('wizard.spells.cantrips'), spells: knownCantrips },
@@ -286,9 +316,27 @@ export function CharacterSheet({ character }: { character: Character }) {
                             .filter(Boolean)
                             .join(' · ')}
                         </span>
-                        <span className="spell-option__description">
-                          {t(`spell.${spell.key}.description`)}
-                        </span>
+                        <button
+                          type="button"
+                          className="spell-option__toggle"
+                          onClick={() => toggleExpanded(spell.key)}
+                        >
+                          {expandedSpells.has(spell.key) ? (
+                            <ChevronUp size={14} aria-hidden="true" />
+                          ) : (
+                            <ChevronDown size={14} aria-hidden="true" />
+                          )}
+                          {t(
+                            expandedSpells.has(spell.key)
+                              ? 'wizard.spells.hideDescription'
+                              : 'wizard.spells.showDescription',
+                          )}
+                        </button>
+                        {expandedSpells.has(spell.key) && (
+                          <span className="spell-option__description">
+                            {t(`spell.${spell.key}.description`)}
+                          </span>
+                        )}
                       </span>
                     </div>
                   ))}

@@ -1,4 +1,6 @@
+import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { ChevronDown, ChevronUp } from 'lucide-react'
 import { CLASSES } from '../../data/classes'
 import { RACES } from '../../data/races'
 import { SPELLS } from '../../data/spells'
@@ -14,6 +16,18 @@ import './steps.css'
 export function SpellsStep() {
   const { t } = useTranslation()
   const { character, dispatch } = useWizard()
+  const [expandedSpells, setExpandedSpells] = useState<Set<string>>(new Set())
+
+  function toggleExpanded(spellKey: string, event: React.MouseEvent) {
+    event.preventDefault()
+    event.stopPropagation()
+    setExpandedSpells((prev) => {
+      const next = new Set(prev)
+      if (next.has(spellKey)) next.delete(spellKey)
+      else next.add(spellKey)
+      return next
+    })
+  }
   const classDef = CLASSES.find((c) => c.key === character.classKey)
   const race = RACES.find((r) => r.key === character.raceKey)
   const subclass = classDef?.subclasses.find((s) => s.key === character.subclassKey) ?? null
@@ -155,9 +169,27 @@ export function SpellsStep() {
                     )}
                   </span>
                   <span className="spell-option__meta">{metaParts.join(' · ')}</span>
-                  <span className="spell-option__description">
-                    {t(`spell.${spell.key}.description`)}
-                  </span>
+                  <button
+                    type="button"
+                    className="spell-option__toggle"
+                    onClick={(e) => toggleExpanded(spell.key, e)}
+                  >
+                    {expandedSpells.has(spell.key) ? (
+                      <ChevronUp size={14} aria-hidden="true" />
+                    ) : (
+                      <ChevronDown size={14} aria-hidden="true" />
+                    )}
+                    {t(
+                      expandedSpells.has(spell.key)
+                        ? 'wizard.spells.hideDescription'
+                        : 'wizard.spells.showDescription',
+                    )}
+                  </button>
+                  {expandedSpells.has(spell.key) && (
+                    <span className="spell-option__description">
+                      {t(`spell.${spell.key}.description`)}
+                    </span>
+                  )}
                 </span>
               </label>
             )
