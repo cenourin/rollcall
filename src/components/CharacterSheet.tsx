@@ -44,7 +44,10 @@ export function CharacterSheet({ character }: { character: Character }) {
   const initiative = computeInitiative(finalScores.dex)
   const passivePerception = computePassivePerception(finalScores, allSkills)
 
-  const traits = t(`race.${race.key}.traits`, { returnObjects: true }) as string[]
+  const traits = t(`race.${race.key}.traits`, { returnObjects: true }) as {
+    name: string
+    description: string
+  }[]
   const subclass = classDef.subclasses.find((s) => s.key === character.subclassKey)
   const level1Features = classDef.features.filter((f) => f.level === 1)
   const chosenResources = classDef.exclusiveResources.flatMap((resource) => {
@@ -193,7 +196,9 @@ export function CharacterSheet({ character }: { character: Character }) {
           <h3>{t('wizard.finalSheet.traits')}</h3>
           <ul className="selection-card__list">
             {traits.map((trait) => (
-              <li key={trait}>{trait}</li>
+              <li key={trait.name}>
+                <strong>{trait.name}:</strong> {trait.description}
+              </li>
             ))}
           </ul>
         </section>
@@ -261,6 +266,15 @@ export function CharacterSheet({ character }: { character: Character }) {
                           )}
                           {spell.concentration && (
                             <span className="spell-tag">{t('wizard.spells.concentration')}</span>
+                          )}
+                          {spell.components.verbal && (
+                            <span className="spell-tag">{t('wizard.spells.componentVerbal')}</span>
+                          )}
+                          {spell.components.somatic && (
+                            <span className="spell-tag">{t('wizard.spells.componentSomatic')}</span>
+                          )}
+                          {spell.components.material && (
+                            <span className="spell-tag">{t('wizard.spells.componentMaterial')}</span>
                           )}
                         </span>
                         <span className="spell-option__meta">
