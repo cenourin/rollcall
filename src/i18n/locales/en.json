@@ -548,7 +548,13 @@
       "filterBySize": "Size"
     },
     "class": {
-      "filterByPrimaryAbility": "Primary ability"
+      "filterByPrimaryAbility": "Primary ability",
+      "filterByWeaponProficiency": "Weapon proficiency",
+      "weaponFilter": {
+        "simple": "Simple weapons",
+        "martial": "Martial weapons",
+        "none": "No weapons"
+      }
     },
     "filters": {
       "clear": "Clear filters",
@@ -642,6 +648,7 @@
     },
     "abilityScores": {
       "instructions": "Click a value, then click the ability you want to assign it to. Click a filled ability again to release its value.",
+      "autoFill": "Auto-fill",
       "spellcastingAbility": "Spellcasting Ability"
     },
     "skills": {
@@ -656,7 +663,21 @@
       "backgroundEquipment": "Background equipment",
       "gold": "Gold",
       "choice": "{{n}}. Choice",
-      "granted": "Automatically included"
+      "granted": "Automatically included",
+      "weaponPicker": {
+        "title": "Choose a weapon",
+        "choose": "Choose weapon",
+        "skip": "Continue without selecting",
+        "sortBy": "Sort by",
+        "sortByName": "Name",
+        "sortByDamage": "Highest damage die",
+        "sortByDamageType": "Damage type"
+      },
+      "toolPicker": {
+        "title": "Choose: {{category}}",
+        "choose": "Choose",
+        "skip": "Continue without selecting"
+      }
     },
     "spells": {
       "cantrips": "Cantrips",
@@ -693,13 +714,15 @@
       "ac": "AC",
       "initiative": "Initiative",
       "speed": "Speed",
-      "proficiencyBonus": "Proficiency Bonus",
+      "proficiencyBonus": "Prof. Bonus",
       "passivePerception": "Passive Perception",
       "savingThrows": "Saving Throws",
       "skills": "Skills",
       "equipment": "Equipment",
-      "traits": "Traits",
-      "features": "Features",
+      "attacks": "Attacks",
+      "attackBonus": "Attack",
+      "traits": "Racial Traits",
+      "features": "Class Features",
       "spells": "Spells",
       "spellSaveDc": "Spell Save DC",
       "spellAttackBonus": "Spell Attack Bonus",
@@ -716,9 +739,32 @@
     "loading": "Loading character...",
     "notFound": "Character not found. Check the link.",
     "error": "Could not load the character.",
+    "editName": "Edit name",
     "currentHp": "Current HP",
+    "tempHp": "Temporary HP",
+    "spellSlotsUsed": "Slots (1st level)",
+    "ragesUsed": "Rages used",
+    "levelUpAverage": "Level up (average die)",
+    "levelUpRoll": "Level up (roll die)",
+    "levelDown": "Level down",
+    "levelUpHint": "Each level adds a d{{hitDie}} (class hit die) to max HP — average: +{{avg}}, or roll the die (1–{{hitDie}}).",
+    "levelUpHintCon": "Your Constitution modifier is added automatically every level.",
+    "rollResultTitle": "Roll result",
+    "rollResultBody": "You rolled {{gain}} on the d{{hitDie}}. Your max HP is now {{maxHp}}.",
+    "increase": "Increase {{field}}",
+    "decrease": "Decrease {{field}}",
     "saving": "Saving...",
     "saved": "Saved",
     "saveError": "Error saving"
+  },
+  "weapon": {
+    "ataque_desarmado": {
+      "name": "Unarmed Strike"
+    }
+  },
+  "damageType": {
+    "bludgeoning": "Bludgeoning",
+    "piercing": "Piercing",
+    "slashing": "Slashing"
   }
 }

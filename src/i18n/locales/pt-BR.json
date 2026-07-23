@@ -1,6 +1,7 @@
 {
   "app": {
-    "name": "RollCall"
+    "name": "RollCall",
+    "betaBadge": "Beta"
   },
   "common": {
     "close": "Fechar"
@@ -6431,7 +6432,13 @@
       "filterBySize": "Tamanho"
     },
     "class": {
-      "filterByPrimaryAbility": "Habilidade primária"
+      "filterByPrimaryAbility": "Habilidade primária",
+      "filterByWeaponProficiency": "Proficiência em armas",
+      "weaponFilter": {
+        "simple": "Armas simples",
+        "martial": "Armas marciais",
+        "none": "Sem armas"
+      }
     },
     "filters": {
       "clear": "Limpar filtros",
@@ -6525,6 +6532,7 @@
     },
     "abilityScores": {
       "instructions": "Clique em um valor e depois no atributo desejado para atribuí-lo. Clique num atributo já preenchido para liberar o valor de volta.",
+      "autoFill": "Preencher automaticamente",
       "spellcastingAbility": "Habilidade de Conjuração"
     },
     "skills": {
@@ -6539,7 +6547,21 @@
       "backgroundEquipment": "Equipamento de antecedente",
       "gold": "Ouro",
       "choice": "{{n}}. Escolha",
-      "granted": "Incluído automaticamente"
+      "granted": "Incluído automaticamente",
+      "weaponPicker": {
+        "title": "Escolha uma arma",
+        "choose": "Escolher arma",
+        "skip": "Continuar sem selecionar",
+        "sortBy": "Ordenar por",
+        "sortByName": "Nome",
+        "sortByDamage": "Dado maior",
+        "sortByDamageType": "Nome do dano"
+      },
+      "toolPicker": {
+        "title": "Escolha: {{category}}",
+        "choose": "Escolher",
+        "skip": "Continuar sem selecionar"
+      }
     },
     "spells": {
       "cantrips": "Truques",
@@ -6576,13 +6598,15 @@
       "ac": "CA",
       "initiative": "Iniciativa",
       "speed": "Deslocamento",
-      "proficiencyBonus": "Bônus de Proficiência",
+      "proficiencyBonus": "Bônus Prof.",
       "passivePerception": "Percepção Passiva",
       "savingThrows": "Salvaguardas",
       "skills": "Perícias",
       "equipment": "Equipamento",
-      "traits": "Traços",
-      "features": "Características",
+      "attacks": "Ataques",
+      "attackBonus": "Ataque",
+      "traits": "Traços Raciais",
+      "features": "Características da Classe",
       "spells": "Magias",
       "spellSaveDc": "CD de Magia",
       "spellAttackBonus": "Bônus de Ataque com Magia",
@@ -6599,7 +6623,20 @@
     "loading": "Carregando personagem...",
     "notFound": "Personagem não encontrado. Confira o link.",
     "error": "Não foi possível carregar o personagem.",
+    "editName": "Editar nome",
     "currentHp": "PV atual",
+    "tempHp": "PV temporário",
+    "spellSlotsUsed": "Espaços (1º círculo)",
+    "ragesUsed": "Fúrias usadas",
+    "levelUpAverage": "Subir de nível (média do dado)",
+    "levelUpRoll": "Subir de nível (rolar dado)",
+    "levelDown": "Descer de nível",
+    "levelUpHint": "Cada nível soma um d{{hitDie}} (dado de vida da classe) ao PV máximo — média: +{{avg}}, ou role o dado (1–{{hitDie}}).",
+    "levelUpHintCon": "Seu modificador de Constituição é somado automaticamente a cada nível.",
+    "rollResultTitle": "Resultado da rolagem",
+    "rollResultBody": "Você rolou {{gain}} no d{{hitDie}}. Seu PV máximo agora é {{maxHp}}.",
+    "increase": "Aumentar {{field}}",
+    "decrease": "Diminuir {{field}}",
     "saving": "Salvando...",
     "saved": "Salvo",
     "saveError": "Erro ao salvar"
@@ -6717,6 +6754,9 @@
     },
     "zarabatana": {
       "name": "Zarabatana"
+    },
+    "ataque_desarmado": {
+      "name": "Ataque Desarmado"
     }
   },
   "armor": {
@@ -6818,5 +6858,144 @@
     "pe": "peças de electro",
     "po": "peças de ouro",
     "pp": "peças de platina"
+  },
+  "tool": {
+    "ferramentas_de_carpinteiro": {
+      "name": "Ferramentas de carpinteiro"
+    },
+    "ferramentas_de_cartografo": {
+      "name": "Ferramentas de cartógrafo"
+    },
+    "ferramentas_de_costureiro": {
+      "name": "Ferramentas de costureiro"
+    },
+    "ferramentas_de_coureiro": {
+      "name": "Ferramentas de coureiro"
+    },
+    "ferramentas_de_entalhador": {
+      "name": "Ferramentas de entalhador"
+    },
+    "ferramentas_de_ferreiro": {
+      "name": "Ferramentas de ferreiro"
+    },
+    "ferramentas_de_funileiro": {
+      "name": "Ferramentas de funileiro"
+    },
+    "ferramentas_de_joalheiro": {
+      "name": "Ferramentas de joalheiro"
+    },
+    "ferramentas_de_oleiro": {
+      "name": "Ferramentas de oleiro"
+    },
+    "ferramentas_de_pedreiro": {
+      "name": "Ferramentas de pedreiro"
+    },
+    "ferramentas_de_pintor": {
+      "name": "Ferramentas de pintor"
+    },
+    "ferramentas_de_sapateiro": {
+      "name": "Ferramentas de sapateiro"
+    },
+    "ferramentas_de_vidreiro": {
+      "name": "Ferramentas de vidreiro"
+    },
+    "suprimentos_de_alquimista": {
+      "name": "Suprimentos de alquimista"
+    },
+    "suprimentos_de_cervejeiro": {
+      "name": "Suprimentos de cervejeiro"
+    },
+    "suprimentos_de_caligrafia": {
+      "name": "Suprimentos de caligrafia"
+    },
+    "utensilios_de_cozinheiro": {
+      "name": "Utensílios de cozinheiro"
+    },
+    "ferramentas_de_navegacao": {
+      "name": "Ferramentas de navegação",
+      "description": "Esse conjunto de instrumentos é usado para navegação no mar. Proficiência com as ferramentas de navegador permite traçar um curso de navio e seguir cartas de navegação. Além disso, essas ferramentas permitem que você adicione seu bônus de proficiência para qualquer teste de habilidade que fizer para não se perder no mar."
+    },
+    "ferramentas_de_ladrao": {
+      "name": "Ferramentas de ladrão",
+      "description": "Esse conjunto de ferramentas inclui uma pequena pasta, um conjunto de chaves mestras, um pequeno espelho montado em uma alça de metal, um conjunto de tesouras de lâminas estreitas e um par de alicates. Proficiência com essas ferramentas permite adicionar o bônus de proficiência para quaisquer testes de habilidade que você fizer para desarmar armadilhas ou abrir fechaduras."
+    },
+    "alaude": {
+      "name": "Alaúde"
+    },
+    "flauta": {
+      "name": "Flauta"
+    },
+    "flauta_de_pa": {
+      "name": "Flauta de pã"
+    },
+    "gaita_de_foles": {
+      "name": "Gaita de foles"
+    },
+    "lira": {
+      "name": "Lira"
+    },
+    "oboe": {
+      "name": "Oboé"
+    },
+    "tambor": {
+      "name": "Tambor"
+    },
+    "trombeta": {
+      "name": "Trombeta"
+    },
+    "violino": {
+      "name": "Violino"
+    },
+    "xilofone": {
+      "name": "Xilofone"
+    },
+    "kit_de_disfarce": {
+      "name": "Kit de disfarce",
+      "description": "Essa bolsa de cosméticos, tintura de cabelo e pequenos adereços permite criar disfarces que mudam sua aparência física. Proficiência com este kit permite adicionar o bônus de proficiência para quaisquer testes de habilidade que você fizer para criar um disfarce visual."
+    },
+    "kit_de_falsificacao": {
+      "name": "Kit de falsificação",
+      "description": "Essa pequena caixa contém uma variedade de papéis e pergaminhos, canetas e tintas, selos e lacres, folha de ouro e prata, e outros suprimentos necessários para criar falsificações convincentes de documentos físicos. Proficiência com esse kit permite adicionar o bônus de proficiência para quaisquer testes de habilidade que você fizer para criar uma falsificação de um documento físico."
+    },
+    "kit_de_herbalismo": {
+      "name": "Kit de herbalismo",
+      "description": "Esse kit contém uma variedade de instrumentos, como alicates, almofariz e pilão, e bolsas e frascos utilizados pelos herbalistas para criar remédios e poções. Proficiência com este kit permite adicionar o bônus de proficiência para quaisquer testes de habilidade que você fizer para identificar ou aplicar ervas. Além disso, a proficiência com esse kit é necessária para criar antídotos e poções de cura."
+    },
+    "baralho_de_cartas": {
+      "name": "Baralho de cartas"
+    },
+    "conjunto_de_dados": {
+      "name": "Conjunto de dados"
+    },
+    "jogo_dos_tres_dragoes": {
+      "name": "Jogo dos três dragões"
+    },
+    "xadrez_do_dragao": {
+      "name": "Xadrez do dragão"
+    },
+    "kit_de_venenos": {
+      "name": "Kit de venenos",
+      "description": "O kit de venenos inclui os frascos, produtos químicos e outros equipamentos necessários para a criação de venenos. Proficiência com esse kit permite adicionar o bônus de proficiência para quaisquer testes de habilidade que você fizer para criar ou utilizar venenos."
+    }
+  },
+  "toolCategory": {
+    "artisan": {
+      "name": "Ferramentas de Artesão",
+      "description": "Essas ferramentas especiais incluem os itens necessários para executar um ofício ou profissão. A tabela mostra exemplos dos tipos mais comuns de ferramentas, cada um fornecendo itens relacionados a um único ofício. Proficiência com um conjunto de ferramentas de artesão permite adicionar o bônus de proficiência para quaisquer testes de habilidade que você fizer usando as ferramentas de seu ofício. Cada tipo de ferramentas de artesão requer uma proficiência em separado."
+    },
+    "musicalInstrument": {
+      "name": "Instrumento Musical",
+      "description": "Vários dos tipos mais comuns de instrumentos musicais são mostrados na tabela como exemplos. Se você possuir proficiência com um determinado instrumento musical, você pode adicionar seu bônus de proficiência para quaisquer testes de habilidade que fizer para tocar música com o instrumento. Cada tipo de instrumento musical exige uma proficiência em separado."
+    },
+    "gamingSet": {
+      "name": "Kit de Jogo",
+      "description": "Esse item abrange uma ampla gama de peças de jogo, incluindo dados e baralhos de cartas (para jogos como Três Dragões). Alguns exemplos comuns são exibidos na tabela Ferramentas, mas existem outros tipos de conjuntos de jogos. Se você for proficiente com um conjunto de jogos, pode adicionar seu bônus de proficiência nos testes de habilidade que realizar usando esse conjunto. Cada tipo de conjunto de jogo exige uma proficiência em separado."
+    },
+    "kit": {
+      "name": "Kit"
+    },
+    "specialTool": {
+      "name": "Ferramenta Especial"
+    }
   }
 }
