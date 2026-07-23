@@ -1,0 +1,4087 @@
+[
+  {
+    "id": "amizade",
+    "nome": "Amizade",
+    "nivel": 0,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "ataque_certeiro",
+    "nome": "Ataque Certeiro",
+    "nivel": 0,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "consertar",
+    "nome": "Consertar",
+    "nivel": 0,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "espirro_acido",
+    "nome": "Espirro Ácido",
+    "nivel": 0,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "globos_de_luz",
+    "nome": "Globos de Luz",
+    "nivel": 0,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "ilusao_menor",
+    "nome": "Ilusão Menor",
+    "nivel": 0,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "luz",
+    "nome": "Luz",
+    "nivel": 0,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "maos_magicas",
+    "nome": "Mãos Mágicas",
+    "nivel": 0,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "mensagem",
+    "nome": "Mensagem",
+    "nivel": 0,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "prestidigitacao",
+    "nome": "Prestidigitação",
+    "nivel": 0,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "protecao_contra_laminas",
+    "nome": "Proteção contra Lâminas",
+    "nivel": 0,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "raio_de_fogo",
+    "nome": "Raio de Fogo",
+    "nivel": 0,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "raio_de_gelo",
+    "nome": "Raio de Gelo",
+    "nivel": 0,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "rajada_de_veneno",
+    "nome": "Rajada de Veneno",
+    "nivel": 0,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "toque_arrepiante",
+    "nome": "Toque Arrepiante",
+    "nivel": 0,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "toque_chocante",
+    "nome": "Toque Chocante",
+    "nivel": 0,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "alarme",
+    "nome": "Alarme",
+    "nivel": 1,
+    "escola": "Abjuração",
+    "ritual": true,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "area_escorregadia",
+    "nome": "Área Escorregadia",
+    "nivel": 1,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "armadura_arcana",
+    "nome": "Armadura Arcana",
+    "nivel": 1,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "compreender_idiomas",
+    "nome": "Compreender Idiomas",
+    "nivel": 1,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "convocar_familiar",
+    "nome": "Convocar Familiar",
+    "nivel": 1,
+    "escola": "Conjuração",
+    "ritual": true,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "detectar_magia",
+    "nome": "Detectar Magia",
+    "nivel": 1,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "disco_flutuante_de_tenser",
+    "nome": "Disco Flutuante de Tenser",
+    "nivel": 1,
+    "escola": "Conjuração",
+    "ritual": true,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "disfarcar_se",
+    "nome": "Disfarçar-se",
+    "nivel": 1,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "enfeiticar_pessoa",
+    "nome": "Enfeitiçar Pessoa",
+    "nivel": 1,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "escrita_ilusoria",
+    "nome": "Escrita Ilusória",
+    "nivel": 1,
+    "escola": "Ilusão",
+    "ritual": true,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "escudo_arcano",
+    "nome": "Escudo Arcano",
+    "nivel": 1,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "identificacao",
+    "nome": "Identificação",
+    "nivel": 1,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "imagem_silenciosa",
+    "nome": "Imagem Silenciosa",
+    "nivel": 1,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "leque_cromatico",
+    "nome": "Leque Cromático",
+    "nivel": 1,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "maos_flamejantes",
+    "nome": "Mãos Flamejantes",
+    "nivel": 1,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "misseis_magicos",
+    "nome": "Mísseis Mágicos",
+    "nivel": 1,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "nevoa_obscurecente",
+    "nome": "Névoa Obscurecente",
+    "nivel": 1,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "onda_trovejante",
+    "nome": "Onda Trovejante",
+    "nivel": 1,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "orbe_cromatica",
+    "nome": "Orbe Cromática",
+    "nivel": 1,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "passos_longos",
+    "nome": "Passos Longos",
+    "nivel": 1,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "protecao_contra_o_bem_e_mal",
+    "nome": "Proteção contra o Bem e Mal",
+    "nivel": 1,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "queda_suave",
+    "nome": "Queda Suave",
+    "nivel": 1,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "raio_adoecente",
+    "nome": "Raio Adoecente",
+    "nivel": 1,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "raio_de_bruxa",
+    "nome": "Raio de Bruxa",
+    "nivel": 1,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "recuo_acelerado",
+    "nome": "Recuo Acelerado",
+    "nivel": 1,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "riso_histerico_de_tasha",
+    "nome": "Riso Histérico de Tasha",
+    "nivel": 1,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "salto",
+    "nome": "Salto",
+    "nivel": 1,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "servo_invisivel",
+    "nome": "Servo Invisível",
+    "nivel": 1,
+    "escola": "Conjuração",
+    "ritual": true,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "sono",
+    "nome": "Sono",
+    "nivel": 1,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "vitalidade_falsa",
+    "nome": "Vitalidade Falsa",
+    "nivel": 1,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "alterar_se",
+    "nome": "Alterar-se",
+    "nivel": 2,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "arma_magica",
+    "nome": "Arma Mágica",
+    "nivel": 2,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "arrombar",
+    "nome": "Arrombar",
+    "nivel": 2,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "aumentar_reduzir",
+    "nome": "Aumentar/Reduzir",
+    "nivel": 2,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "aura_magica_de_nystul",
+    "nome": "Aura Mágica de Nystul",
+    "nivel": 2,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "boca_encantada",
+    "nome": "Boca Encantada",
+    "nivel": 2,
+    "escola": "Ilusão",
+    "ritual": true,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "cegueira_surdez",
+    "nome": "Cegueira/Surdez",
+    "nivel": 2,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "chama_continua",
+    "nome": "Chama Contínua",
+    "nivel": 2,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "coroa_da_loucura",
+    "nome": "Coroa da Loucura",
+    "nivel": 2,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "despedacar",
+    "nome": "Despedaçar",
+    "nivel": 2,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "detectar_pensamentos",
+    "nome": "Detectar Pensamentos",
+    "nivel": 2,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "escuridao",
+    "nome": "Escuridão",
+    "nivel": 2,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "esfera_flamejante",
+    "nome": "Esfera Flamejante",
+    "nivel": 2,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "flecha_acida_de_melf",
+    "nome": "Flecha Ácida de Melf",
+    "nivel": 2,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "forca_fantasmagorica",
+    "nome": "Força Fantasmagórica",
+    "nivel": 2,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "imobilizar_pessoa",
+    "nome": "Imobilizar Pessoa",
+    "nivel": 2,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "invisibilidade",
+    "nome": "Invisibilidade",
+    "nivel": 2,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "levitacao",
+    "nome": "Levitação",
+    "nivel": 2,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "localizar_objeto",
+    "nome": "Localizar Objeto",
+    "nivel": 2,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "lufada_de_vento",
+    "nome": "Lufada de Vento",
+    "nivel": 2,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "nublar",
+    "nome": "Nublar",
+    "nivel": 2,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "nuvem_de_adagas",
+    "nome": "Nuvem de Adagas",
+    "nivel": 2,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "passo_nebuloso",
+    "nome": "Passo Nebuloso",
+    "nivel": 2,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "patas_de_aranha",
+    "nome": "Patas de Aranha",
+    "nivel": 2,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "raio_ardente",
+    "nome": "Raio Ardente",
+    "nivel": 2,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "raio_do_enfraquecimento",
+    "nome": "Raio do Enfraquecimento",
+    "nivel": 2,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "reflexos",
+    "nome": "Reflexos",
+    "nivel": 2,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "repouso_tranquilo",
+    "nome": "Repouso Tranquilo",
+    "nivel": 2,
+    "escola": "Necromancia",
+    "ritual": true,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "sugestao",
+    "nome": "Sugestão",
+    "nivel": 2,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "teia",
+    "nome": "Teia",
+    "nivel": 2,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "tranca_arcana",
+    "nome": "Tranca Arcana",
+    "nivel": 2,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "truque_de_corda",
+    "nome": "Truque de Corda",
+    "nivel": 2,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "ver_o_invisivel",
+    "nome": "Ver o Invisível",
+    "nivel": 2,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "visao_no_escuro",
+    "nome": "Visão no Escuro",
+    "nivel": 2,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "animar_mortos",
+    "nome": "Animar Mortos",
+    "nivel": 3,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "bola_de_fogo",
+    "nome": "Bola de Fogo",
+    "nivel": 3,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "circulo_magico",
+    "nome": "Círculo Mágico",
+    "nivel": 3,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "clarividencia",
+    "nome": "Clarividência",
+    "nivel": 3,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "contramagica",
+    "nome": "Contramágica",
+    "nivel": 3,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "dificultar_deteccao",
+    "nome": "Dificultar Detecção",
+    "nivel": 3,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "dissipar_magia",
+    "nome": "Dissipar Magia",
+    "nivel": 3,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "enviar_mensagem",
+    "nome": "Enviar Mensagem",
+    "nivel": 3,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "forjar_morte",
+    "nome": "Forjar Morte",
+    "nivel": 3,
+    "escola": "Necromancia",
+    "ritual": true,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "forma_gasosa",
+    "nome": "Forma Gasosa",
+    "nivel": 3,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "glifo_de_vigilancia",
+    "nome": "Glifo de Vigilância",
+    "nivel": 3,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "idiomas",
+    "nome": "Idiomas",
+    "nivel": 3,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "imagem_maior",
+    "nome": "Imagem Maior",
+    "nivel": 3,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "lentidao",
+    "nome": "Lentidão",
+    "nivel": 3,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "medo",
+    "nome": "Medo",
+    "nivel": 3,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "montaria_fantasmagorica",
+    "nome": "Montaria Fantasmagórica",
+    "nivel": 3,
+    "escola": "Ilusão",
+    "ritual": true,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "nevasca",
+    "nome": "Nevasca",
+    "nivel": 3,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "nevoa_fetida",
+    "nome": "Névoa Fétida",
+    "nivel": 3,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "padrao_hipnotico",
+    "nome": "Padrão Hipnótico",
+    "nivel": 3,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "pequena_cabana_de_leomund",
+    "nome": "Pequena Cabana de Leomund",
+    "nivel": 3,
+    "escola": "Evocação",
+    "ritual": true,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "piscar",
+    "nome": "Piscar",
+    "nivel": 3,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "protecao_contra_energia",
+    "nome": "Proteção contra Energia",
+    "nivel": 3,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "relampago",
+    "nome": "Relâmpago",
+    "nivel": 3,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "remover_maldicao",
+    "nome": "Remover Maldição",
+    "nivel": 3,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "respirar_na_agua",
+    "nome": "Respirar na Água",
+    "nivel": 3,
+    "escola": "Transmutação",
+    "ritual": true,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "rogar_maldicao",
+    "nome": "Rogar Maldição",
+    "nivel": 3,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "toque_vampirico",
+    "nome": "Toque Vampírico",
+    "nivel": 3,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "velocidade",
+    "nome": "Velocidade",
+    "nivel": 3,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "voo",
+    "nome": "Voo",
+    "nivel": 3,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "arca_secreta_de_leomund",
+    "nome": "Arca Secreta de Leomund",
+    "nivel": 4,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "assassino_fantasmagorico",
+    "nome": "Assassino Fantasmagórico",
+    "nivel": 4,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "banimento",
+    "nome": "Banimento",
+    "nivel": 4,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "cao_fiel_de_mordenkainen",
+    "nome": "Cão Fiel de Mordenkainen",
+    "nivel": 4,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "confusao",
+    "nome": "Confusão",
+    "nivel": 4,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "conjurar_elementais_menores",
+    "nome": "Conjurar Elementais Menores",
+    "nivel": 4,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "controlar_a_agua",
+    "nome": "Controlar a Água",
+    "nivel": 4,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "escudo_de_fogo",
+    "nome": "Escudo de Fogo",
+    "nivel": 4,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "esfera_resiliente_de_otiluke",
+    "nome": "Esfera Resiliente de Otiluke",
+    "nivel": 4,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "fabricar",
+    "nome": "Fabricar",
+    "nivel": 4,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "invisibilidade_maior",
+    "nome": "Invisibilidade Maior",
+    "nivel": 4,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "localizar_criatura",
+    "nome": "Localizar Criatura",
+    "nivel": 4,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "malogro",
+    "nome": "Malogro",
+    "nivel": 4,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "metamorfose",
+    "nome": "Metamorfose",
+    "nivel": 4,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "moldar_rochas",
+    "nome": "Moldar Rochas",
+    "nivel": 4,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "muralha_de_fogo",
+    "nome": "Muralha de Fogo",
+    "nivel": 4,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "olho_arcano",
+    "nome": "Olho Arcano",
+    "nivel": 4,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "pele_de_pedra",
+    "nome": "Pele de Pedra",
+    "nivel": 4,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "porta_dimensional",
+    "nome": "Porta Dimensional",
+    "nivel": 4,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "santuario_particular_de_mordenkainen",
+    "nome": "Santuário Particular de Mordenkainen",
+    "nivel": 4,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "tempestade_de_gelo",
+    "nome": "Tempestade de Gelo",
+    "nivel": 4,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "tentaculos_negros_de_evard",
+    "nome": "Tentáculos Negros de Evard",
+    "nivel": 4,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "terreno_alucinogeno",
+    "nome": "Terreno Alucinógeno",
+    "nivel": 4,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "ancora_planar",
+    "nome": "Âncora Planar",
+    "nivel": 5,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "animar_objetos",
+    "nome": "Animar Objetos",
+    "nivel": 5,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "circulo_de_teletransporte",
+    "nome": "Círculo de Teletransporte",
+    "nivel": 5,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "cone_de_frio",
+    "nome": "Cone de Frio",
+    "nivel": 5,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "conhecimento_lendario",
+    "nome": "Conhecimento Lendário",
+    "nivel": 5,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "conjurar_elemental",
+    "nome": "Conjurar Elemental",
+    "nivel": 5,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "contato_extraplanar",
+    "nome": "Contato Extraplanar",
+    "nivel": 5,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "criacao",
+    "nome": "Criação",
+    "nivel": 5,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "criar_passagem",
+    "nome": "Criar Passagem",
+    "nivel": 5,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "despistar",
+    "nome": "Despistar",
+    "nivel": 5,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "dominar_pessoa",
+    "nome": "Dominar Pessoa",
+    "nivel": 5,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "imobilizar_monstro",
+    "nome": "Imobilizar Monstro",
+    "nivel": 5,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "ligacao_telepatica_de_rary",
+    "nome": "Ligação Telepática de Rary",
+    "nivel": 5,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "mao_de_bigby",
+    "nome": "Mão de Bigby",
+    "nivel": 5,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "missao",
+    "nome": "Missão",
+    "nivel": 5,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "modificar_memoria",
+    "nome": "Modificar Memória",
+    "nivel": 5,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "muralha_de_energia",
+    "nome": "Muralha de Energia",
+    "nivel": 5,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "muralha_de_pedra",
+    "nome": "Muralha de Pedra",
+    "nivel": 5,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "nevoa_mortal",
+    "nome": "Névoa Mortal",
+    "nivel": 5,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "similaridade",
+    "nome": "Similaridade",
+    "nivel": 5,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "sonho",
+    "nome": "Sonho",
+    "nivel": 5,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "telecinesia",
+    "nome": "Telecinésia",
+    "nivel": 5,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "videncia",
+    "nome": "Vidência",
+    "nivel": 5,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "ataque_visual",
+    "nome": "Ataque Visual",
+    "nivel": 6,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "carne_para_pedra",
+    "nome": "Carne para Pedra",
+    "nivel": 6,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "circulo_da_morte",
+    "nome": "Círculo da Morte",
+    "nivel": 6,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "contingencia",
+    "nome": "Contingência",
+    "nivel": 6,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "corrente_de_relampagos",
+    "nome": "Corrente de Relâmpagos",
+    "nivel": 6,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "criar_mortos_vivos",
+    "nome": "Criar Mortos-Vivos",
+    "nivel": 6,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "danca_irresistivel_de_otto",
+    "nome": "Dança Irresistível de Otto",
+    "nivel": 6,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "desintegrar",
+    "nome": "Desintegrar",
+    "nivel": 6,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "esfera_congelante_de_otiluke",
+    "nome": "Esfera Congelante de Otiluke",
+    "nivel": 6,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "globo_de_invulnerabilidade",
+    "nome": "Globo de Invulnerabilidade",
+    "nivel": 6,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "ilusao_programada",
+    "nome": "Ilusão Programada",
+    "nivel": 6,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "invocacao_instantanea_de_drawmij",
+    "nome": "Invocação Instantânea de Drawmij",
+    "nivel": 6,
+    "escola": "Conjuração",
+    "ritual": true,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "mover_terra",
+    "nome": "Mover Terra",
+    "nivel": 6,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "muralha_de_gelo",
+    "nome": "Muralha de Gelo",
+    "nivel": 6,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "portal_arcano",
+    "nome": "Portal Arcano",
+    "nivel": 6,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "proteger_fortaleza",
+    "nome": "Proteger Fortaleza",
+    "nivel": 6,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "raio_solar",
+    "nome": "Raio Solar",
+    "nivel": 6,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "recipiente_arcano",
+    "nome": "Recipiente Arcano",
+    "nivel": 6,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "sugestao_em_massa",
+    "nome": "Sugestão em Massa",
+    "nivel": 6,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "visao_da_verdade",
+    "nome": "Visão da Verdade",
+    "nivel": 6,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "bola_de_fogo_controlavel",
+    "nome": "Bola de Fogo Controlável",
+    "nivel": 7,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "dedo_da_morte",
+    "nome": "Dedo da Morte",
+    "nivel": 7,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "espada_de_mordenkainen",
+    "nome": "Espada de Mordenkainen",
+    "nivel": 7,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "inverter_a_gravidade",
+    "nome": "Inverter a Gravidade",
+    "nivel": 7,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "isolamento",
+    "nome": "Isolamento",
+    "nivel": 7,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "forma_eterea",
+    "nome": "Forma Etérea",
+    "nivel": 7,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "mansao_magnifica_de_mordenkainen",
+    "nome": "Mansão Magnífica de Mordenkainen",
+    "nivel": 7,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "miragem",
+    "nome": "Miragem",
+    "nivel": 7,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "prisao_de_energia",
+    "nome": "Prisão de Energia",
+    "nivel": 7,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "projetar_imagem",
+    "nome": "Projetar Imagem",
+    "nivel": 7,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "rajada_prismatica",
+    "nome": "Rajada Prismática",
+    "nivel": 7,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "simbolo",
+    "nome": "Símbolo",
+    "nivel": 7,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "simulacro",
+    "nome": "Simulacro",
+    "nivel": 7,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "teletransporte",
+    "nome": "Teletransporte",
+    "nivel": 7,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "viagem_planar",
+    "nome": "Viagem Planar",
+    "nivel": 7,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "antipatia_simpatia",
+    "nome": "Antipatia/Simpatia",
+    "nivel": 8,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "campo_antimagia",
+    "nome": "Campo Antimagia",
+    "nivel": 8,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "clone",
+    "nome": "Clone",
+    "nivel": 8,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "controlar_o_clima",
+    "nome": "Controlar o Clima",
+    "nivel": 8,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "dominar_monstro",
+    "nome": "Dominar Monstro",
+    "nivel": 8,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "enfraquecer_o_intelecto",
+    "nome": "Enfraquecer o Intelecto",
+    "nivel": 8,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "explosao_solar",
+    "nome": "Explosão Solar",
+    "nivel": 8,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "labirinto",
+    "nome": "Labirinto",
+    "nivel": 8,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "limpar_a_mente",
+    "nome": "Limpar a Mente",
+    "nivel": 8,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "nuvem_incendiaria",
+    "nome": "Nuvem Incendiária",
+    "nivel": 8,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "palavra_de_poder_atordoar",
+    "nome": "Palavra de Poder Atordoar",
+    "nivel": 8,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "semiplano",
+    "nome": "Semiplano",
+    "nivel": 8,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "telepatia",
+    "nome": "Telepatia",
+    "nivel": 8,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "alterar_forma",
+    "nome": "Alterar Forma",
+    "nivel": 9,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "aprisionamento",
+    "nome": "Aprisionamento",
+    "nivel": 9,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "chuva_de_meteoros",
+    "nome": "Chuva de Meteoros",
+    "nivel": 9,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "desejo",
+    "nome": "Desejo",
+    "nivel": 9,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "encarnacao_fantasmagorica",
+    "nome": "Encarnação Fantasmagórica",
+    "nivel": 9,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "metamorfose_verdadeira",
+    "nome": "Metamorfose Verdadeira",
+    "nivel": 9,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "muralha_prismatica",
+    "nome": "Muralha Prismática",
+    "nivel": 9,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "palavra_de_poder_matar",
+    "nome": "Palavra de Poder Matar",
+    "nivel": 9,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "parar_o_tempo",
+    "nome": "Parar o Tempo",
+    "nivel": 9,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "portal",
+    "nome": "Portal",
+    "nivel": 9,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "projecao_astral",
+    "nome": "Projeção Astral",
+    "nivel": 9,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "sexto_sentido",
+    "nome": "Sexto Sentido",
+    "nivel": 9,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  }
+]

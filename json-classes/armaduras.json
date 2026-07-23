@@ -1,0 +1,275 @@
+[
+  {
+    "id": "armadura_acolchoada",
+    "nome": "Acolchoada",
+    "categoria": "Armadura Leve",
+    "preco": {
+      "valor": 5,
+      "moeda": "po"
+    },
+    "classe_de_armadura": {
+      "base": 11,
+      "bonus": null,
+      "adiciona_destreza": true,
+      "limite_destreza": null
+    },
+    "forca_minima": null,
+    "desvantagem_furtividade": true,
+    "peso_kg": 4.0,
+    "tempo_vestir": "1 minuto",
+    "tempo_remover": "1 minuto",
+    "descricao": "A armadura acolchoada consiste em camadas de panos acolchoados e batidos."
+  },
+  {
+    "id": "armadura_couro",
+    "nome": "Couro",
+    "categoria": "Armadura Leve",
+    "preco": {
+      "valor": 10,
+      "moeda": "po"
+    },
+    "classe_de_armadura": {
+      "base": 11,
+      "bonus": null,
+      "adiciona_destreza": true,
+      "limite_destreza": null
+    },
+    "forca_minima": null,
+    "desvantagem_furtividade": false,
+    "peso_kg": 5.0,
+    "tempo_vestir": "1 minuto",
+    "tempo_remover": "1 minuto",
+    "descricao": "O peitoral e as ombreiras da armadura de couro são feitos de couro que foi endurecido após ser fervido em óleo. O resto da armadura é feita de materiais mais macios e mais flexíveis."
+  },
+  {
+    "id": "armadura_couro_batido",
+    "nome": "Couro Batido",
+    "categoria": "Armadura Leve",
+    "preco": {
+      "valor": 45,
+      "moeda": "po"
+    },
+    "classe_de_armadura": {
+      "base": 12,
+      "bonus": null,
+      "adiciona_destreza": true,
+      "limite_destreza": null
+    },
+    "forca_minima": null,
+    "desvantagem_furtividade": false,
+    "peso_kg": 6.5,
+    "tempo_vestir": "1 minuto",
+    "tempo_remover": "1 minuto",
+    "descricao": "Feita de couro resistente, mas flexível, a armadura de couro batido é reforçada com rebites ou cravos."
+  },
+  {
+    "id": "armadura_gibao_de_peles",
+    "nome": "Gibão de Peles",
+    "categoria": "Armadura Média",
+    "preco": {
+      "valor": 10,
+      "moeda": "po"
+    },
+    "classe_de_armadura": {
+      "base": 12,
+      "bonus": null,
+      "adiciona_destreza": true,
+      "limite_destreza": 2
+    },
+    "forca_minima": null,
+    "desvantagem_furtividade": false,
+    "peso_kg": 6.0,
+    "tempo_vestir": "5 minutos",
+    "tempo_remover": "1 minuto",
+    "descricao": "Um gibão de peles é um armadura bruta consistindo de peles grossas. É comumente usada por tribos bárbaras, humanoides malignos e outros povos que não têm acesso às ferramentas e materiais necessários para criar uma armadura melhor."
+  },
+  {
+    "id": "armadura_camisao_de_malha",
+    "nome": "Camisão de Malha",
+    "categoria": "Armadura Média",
+    "preco": {
+      "valor": 30,
+      "moeda": "po"
+    },
+    "classe_de_armadura": {
+      "base": 13,
+      "bonus": null,
+      "adiciona_destreza": true,
+      "limite_destreza": 2
+    },
+    "forca_minima": null,
+    "desvantagem_furtividade": false,
+    "peso_kg": 10.0,
+    "tempo_vestir": "5 minutos",
+    "tempo_remover": "1 minuto",
+    "descricao": "Feito de anéis de metal intercalados, um camisão de cota de malha é usado entre as camadas de roupa. Essa armadura oferece proteção modesta para a parte superior do corpo de quem a usa e permite que o som dos anéis de metal, friccionados uns contra os outros, sejam amortecidos pelas camadas exteriores."
+  },
+  {
+    "id": "armadura_brunea",
+    "nome": "Brunea",
+    "categoria": "Armadura Média",
+    "preco": {
+      "valor": 50,
+      "moeda": "po"
+    },
+    "classe_de_armadura": {
+      "base": 14,
+      "bonus": null,
+      "adiciona_destreza": true,
+      "limite_destreza": 2
+    },
+    "forca_minima": null,
+    "desvantagem_furtividade": true,
+    "peso_kg": 22.5,
+    "tempo_vestir": "5 minutos",
+    "tempo_remover": "1 minuto",
+    "descricao": "Essa armadura consiste em um casaco e calças (e talvez uma saia separada) de couro coberto com peças sobrepostas de metal, assim como as escamas de peixe. O conjunto inclui manoplas."
+  },
+  {
+    "id": "armadura_peitoral",
+    "nome": "Peitoral",
+    "categoria": "Armadura Média",
+    "preco": {
+      "valor": 400,
+      "moeda": "po"
+    },
+    "classe_de_armadura": {
+      "base": 14,
+      "bonus": null,
+      "adiciona_destreza": true,
+      "limite_destreza": 2
+    },
+    "forca_minima": null,
+    "desvantagem_furtividade": false,
+    "peso_kg": 10.0,
+    "tempo_vestir": "5 minutos",
+    "tempo_remover": "1 minuto",
+    "descricao": "A armadura peitoral é constituída por um peitoral de metal usado com couro flexível em seu interior. Embora ele deixe as pernas e braços do usuário relativamente desprotegidos, essa armadura fornece boa proteção para seus órgãos vitais, deixando quem a usa relativamente sem restrições."
+  },
+  {
+    "id": "armadura_meia_armadura",
+    "nome": "Meia-Armadura",
+    "categoria": "Armadura Média",
+    "preco": {
+      "valor": 750,
+      "moeda": "po"
+    },
+    "classe_de_armadura": {
+      "base": 15,
+      "bonus": null,
+      "adiciona_destreza": true,
+      "limite_destreza": 2
+    },
+    "forca_minima": null,
+    "desvantagem_furtividade": true,
+    "peso_kg": 20.0,
+    "tempo_vestir": "5 minutos",
+    "tempo_remover": "1 minuto",
+    "descricao": "Essa armadura é composta de placas de metal moldadas que cobrem a maior parte do corpo. Ela não inclui proteção para as pernas além de caneleiras fixadas com tiras de couro."
+  },
+  {
+    "id": "armadura_cota_de_aneis",
+    "nome": "Cota de Anéis",
+    "categoria": "Armadura Pesada",
+    "preco": {
+      "valor": 30,
+      "moeda": "po"
+    },
+    "classe_de_armadura": {
+      "base": 14,
+      "bonus": null,
+      "adiciona_destreza": false,
+      "limite_destreza": null
+    },
+    "forca_minima": null,
+    "desvantagem_furtividade": true,
+    "peso_kg": 20.0,
+    "tempo_vestir": "10 minutos",
+    "tempo_remover": "5 minutos",
+    "descricao": "Esta armadura é feita de couro com pesados anéis presos a ela. Os anéis ajudam a reforçar a armadura contra golpes de espadas e machados. A cota de anéis é inferior à cota de malha e geralmente é vestida apenas por aqueles que não podem pagar por uma armadura melhor."
+  },
+  {
+    "id": "armadura_cota_de_malha",
+    "nome": "Cota de Malha",
+    "categoria": "Armadura Pesada",
+    "preco": {
+      "valor": 75,
+      "moeda": "po"
+    },
+    "classe_de_armadura": {
+      "base": 16,
+      "bonus": null,
+      "adiciona_destreza": false,
+      "limite_destreza": null
+    },
+    "forca_minima": 13,
+    "desvantagem_furtividade": true,
+    "peso_kg": 27.5,
+    "tempo_vestir": "10 minutos",
+    "tempo_remover": "5 minutos",
+    "descricao": "Feita de anéis de metal entrelaçados, a cota de malha inclui uma camada de tecido acolchoado usada por baixo da malha de metal para evitar atrito e amortecer o impacto dos golpes. O conjunto inclui manoplas."
+  },
+  {
+    "id": "armadura_cota_de_talas",
+    "nome": "Cota de Talas",
+    "categoria": "Armadura Pesada",
+    "preco": {
+      "valor": 200,
+      "moeda": "po"
+    },
+    "classe_de_armadura": {
+      "base": 17,
+      "bonus": null,
+      "adiciona_destreza": false,
+      "limite_destreza": null
+    },
+    "forca_minima": 15,
+    "desvantagem_furtividade": true,
+    "peso_kg": 30.0,
+    "tempo_vestir": "10 minutos",
+    "tempo_remover": "5 minutos",
+    "descricao": "Essa armadura é feita de tiras verticais de metal, rebitadas a um suporte de couro, usadas sobre um preenchimento de pano. Cotas de malha flexíveis protegem as articulações."
+  },
+  {
+    "id": "armadura_placas",
+    "nome": "Placas",
+    "categoria": "Armadura Pesada",
+    "preco": {
+      "valor": 1500,
+      "moeda": "po"
+    },
+    "classe_de_armadura": {
+      "base": 18,
+      "bonus": null,
+      "adiciona_destreza": false,
+      "limite_destreza": null
+    },
+    "forca_minima": 15,
+    "desvantagem_furtividade": true,
+    "peso_kg": 32.5,
+    "tempo_vestir": "10 minutos",
+    "tempo_remover": "5 minutos",
+    "descricao": "A armadura de placas consiste em placas de metal moldadas para cobrir todo o corpo. Inclui luvas, botas de couro pesadas, um capacete com viseira e espessas camadas de enchimento por baixo da armadura. Fivelas e tiras de couro distribuem o peso ao longo do corpo."
+  },
+  {
+    "id": "escudo",
+    "nome": "Escudo",
+    "categoria": "Escudo",
+    "preco": {
+      "valor": 10,
+      "moeda": "po"
+    },
+    "classe_de_armadura": {
+      "base": null,
+      "bonus": 2,
+      "adiciona_destreza": false,
+      "limite_destreza": null
+    },
+    "forca_minima": null,
+    "desvantagem_furtividade": false,
+    "peso_kg": 3.0,
+    "tempo_vestir": "1 ação",
+    "tempo_remover": "1 ação",
+    "descricao": "Um escudo é feito de madeira ou metal e é usado com uma mão. Empunhar um escudo aumenta sua Classe de Armadura em 2. Você só pode se beneficiar de um escudo por vez."
+  }
+]

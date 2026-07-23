@@ -1,0 +1,2092 @@
+[
+  {
+    "id": "bordao_mistico",
+    "nome": "Bordão Místico",
+    "nivel": 0,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "chicote_de_espinhos",
+    "nome": "Chicote de Espinhos",
+    "nivel": 0,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "consertar",
+    "nome": "Consertar",
+    "nivel": 0,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "criar_chamas",
+    "nome": "Criar Chamas",
+    "nivel": 0,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "druidismo",
+    "nome": "Druidismo",
+    "nivel": 0,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "orientacao",
+    "nome": "Orientação",
+    "nivel": 0,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "rajada_de_veneno",
+    "nome": "Rajada de Veneno",
+    "nivel": 0,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "resistencia",
+    "nome": "Resistência",
+    "nivel": 0,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "amizade_animal",
+    "nome": "Amizade Animal",
+    "nivel": 1,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "bom_fruto",
+    "nome": "Bom Fruto",
+    "nivel": 1,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "constricao",
+    "nome": "Constrição",
+    "nivel": 1,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "criar_ou_destruir_agua",
+    "nome": "Criar ou Destruir Água",
+    "nivel": 1,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "curar_ferimentos",
+    "nome": "Curar Ferimentos",
+    "nivel": 1,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "detectar_magia",
+    "nome": "Detectar Magia",
+    "nivel": 1,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "detectar_veneno_e_doenca",
+    "nome": "Detectar Veneno e Doença",
+    "nivel": 1,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "enfeiticar_pessoa",
+    "nome": "Enfeitiçar Pessoa",
+    "nivel": 1,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "falar_com_animais",
+    "nome": "Falar com Animais",
+    "nivel": 1,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "fogo_das_fadas",
+    "nome": "Fogo das Fadas",
+    "nivel": 1,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "nevoa_obscurecente",
+    "nome": "Névoa Obscurecente",
+    "nivel": 1,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "onda_trovejante",
+    "nome": "Onda Trovejante",
+    "nivel": 1,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "palavra_curativa",
+    "nome": "Palavra Curativa",
+    "nivel": 1,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "passos_longos",
+    "nome": "Passos Longos",
+    "nivel": 1,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "purificar_alimentos",
+    "nome": "Purificar Alimentos",
+    "nivel": 1,
+    "escola": "Transmutação",
+    "ritual": true,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "salto",
+    "nome": "Salto",
+    "nivel": 1,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "aprimorar_habilidade",
+    "nome": "Aprimorar Habilidade",
+    "nivel": 2,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "crescer_espinhos",
+    "nome": "Crescer Espinhos",
+    "nivel": 2,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "encontrar_armadilhas",
+    "nome": "Encontrar Armadilhas",
+    "nivel": 2,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "esfera_flamejante",
+    "nome": "Esfera Flamejante",
+    "nivel": 2,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "esquentar_metal",
+    "nome": "Esquentar Metal",
+    "nivel": 2,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "imobilizar_pessoa",
+    "nome": "Imobilizar Pessoa",
+    "nivel": 2,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "lamina_flamejante",
+    "nome": "Lâmina Flamejante",
+    "nivel": 2,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "localizar_animais_ou_plantas",
+    "nome": "Localizar Animais ou Plantas",
+    "nivel": 2,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "localizar_objeto",
+    "nome": "Localizar Objeto",
+    "nivel": 2,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "lufada_de_vento",
+    "nome": "Lufada de Vento",
+    "nivel": 2,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "mensageiro_animal",
+    "nome": "Mensageiro Animal",
+    "nivel": 2,
+    "escola": "Encantamento",
+    "ritual": true,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "passos_sem_pegadas",
+    "nome": "Passos sem Pegadas",
+    "nivel": 2,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "pele_de_arvore",
+    "nome": "Pele de Árvore",
+    "nivel": 2,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "protecao_contra_veneno",
+    "nome": "Proteção contra Veneno",
+    "nivel": 2,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "raio_lunar",
+    "nome": "Raio Lunar",
+    "nivel": 2,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "restauracao_menor",
+    "nome": "Restauração Menor",
+    "nivel": 2,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "sentido_bestial",
+    "nome": "Sentido Bestial",
+    "nivel": 2,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "visao_no_escuro",
+    "nome": "Visão no Escuro",
+    "nivel": 2,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "ampliar_plantas",
+    "nome": "Ampliar Plantas",
+    "nivel": 3,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "andar_na_agua",
+    "nome": "Andar na Água",
+    "nivel": 3,
+    "escola": "Transmutação",
+    "ritual": true,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "conjurar_animais",
+    "nome": "Conjurar Animais",
+    "nivel": 3,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "convocar_relampagos",
+    "nome": "Convocar Relâmpagos",
+    "nivel": 3,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "dissipar_magia",
+    "nome": "Dissipar Magia",
+    "nivel": 3,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "falar_com_plantas",
+    "nome": "Falar com Plantas",
+    "nivel": 3,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "forjar_morte",
+    "nome": "Forjar Morte",
+    "nivel": 3,
+    "escola": "Necromancia",
+    "ritual": true,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "luz_do_dia",
+    "nome": "Luz do Dia",
+    "nivel": 3,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "mesclar_se_as_rochas",
+    "nome": "Mesclar-se às Rochas",
+    "nivel": 3,
+    "escola": "Transmutação",
+    "ritual": true,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "muralha_de_vento",
+    "nome": "Muralha de Vento",
+    "nivel": 3,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "nevasca",
+    "nome": "Nevasca",
+    "nivel": 3,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "protecao_contra_energia",
+    "nome": "Proteção contra Energia",
+    "nivel": 3,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "respirar_na_agua",
+    "nome": "Respirar na Água",
+    "nivel": 3,
+    "escola": "Transmutação",
+    "ritual": true,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "confusao",
+    "nome": "Confusão",
+    "nivel": 4,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "conjurar_elementais_menores",
+    "nome": "Conjurar Elementais Menores",
+    "nivel": 4,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "conjurar_seres_da_floresta",
+    "nome": "Conjurar Seres da Floresta",
+    "nivel": 4,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "controlar_a_agua",
+    "nome": "Controlar a Água",
+    "nivel": 4,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "dominar_besta",
+    "nome": "Dominar Besta",
+    "nivel": 4,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "inseto_gigante",
+    "nome": "Inseto Gigante",
+    "nivel": 4,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "localizar_criatura",
+    "nome": "Localizar Criatura",
+    "nivel": 4,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "malogro",
+    "nome": "Malogro",
+    "nivel": 4,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "metamorfose",
+    "nome": "Metamorfose",
+    "nivel": 4,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "moldar_rochas",
+    "nome": "Moldar Rochas",
+    "nivel": 4,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "movimentacao_livre",
+    "nome": "Movimentação Livre",
+    "nivel": 4,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "muralha_de_fogo",
+    "nome": "Muralha de Fogo",
+    "nivel": 4,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "pele_de_pedra",
+    "nome": "Pele de Pedra",
+    "nivel": 4,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "tempestade_de_gelo",
+    "nome": "Tempestade de Gelo",
+    "nivel": 4,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "terreno_alucinogeno",
+    "nome": "Terreno Alucinógeno",
+    "nivel": 4,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "vinha_esmagadora",
+    "nome": "Vinha Esmagadora",
+    "nivel": 4,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "ancora_planar",
+    "nome": "Âncora Planar",
+    "nivel": 5,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "caminhar_em_arvores",
+    "nome": "Caminhar em Árvores",
+    "nivel": 5,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "conjurar_elemental",
+    "nome": "Conjurar Elemental",
+    "nivel": 5,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "comunhao_com_a_natureza",
+    "nome": "Comunhão com a Natureza",
+    "nivel": 5,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "cupula_antivida",
+    "nome": "Cúpula Antivida",
+    "nivel": 5,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "curar_ferimentos_em_massa",
+    "nome": "Curar Ferimentos em Massa",
+    "nivel": 5,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "despertar",
+    "nome": "Despertar",
+    "nivel": 5,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "missao",
+    "nome": "Missão",
+    "nivel": 5,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "muralha_de_pedra",
+    "nome": "Muralha de Pedra",
+    "nivel": 5,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "praga",
+    "nome": "Praga",
+    "nivel": 5,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "praga_de_insetos",
+    "nome": "Praga de Insetos",
+    "nivel": 5,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "reencarnacao",
+    "nome": "Reencarnação",
+    "nivel": 5,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "restauracao_maior",
+    "nome": "Restauração Maior",
+    "nivel": 5,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "videncia",
+    "nome": "Vidência",
+    "nivel": 5,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "banquete_de_herois",
+    "nome": "Banquete de Heróis",
+    "nivel": 6,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "caminhar_no_vento",
+    "nome": "Caminhar no Vento",
+    "nivel": 6,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "conjurar_fada",
+    "nome": "Conjurar Fada",
+    "nivel": 6,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "cura_completa",
+    "nome": "Cura Completa",
+    "nivel": 6,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "encontrar_o_caminho",
+    "nome": "Encontrar o Caminho",
+    "nivel": 6,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "mover_terra",
+    "nome": "Mover Terra",
+    "nivel": 6,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "muralha_de_espinhos",
+    "nome": "Muralha de Espinhos",
+    "nivel": 6,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "raio_solar",
+    "nome": "Raio Solar",
+    "nivel": 6,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "teletransporte_por_arvores",
+    "nome": "Teletransporte por Árvores",
+    "nivel": 6,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "inverter_a_gravidade",
+    "nome": "Inverter a Gravidade",
+    "nivel": 7,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "miragem",
+    "nome": "Miragem",
+    "nivel": 7,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "regeneracao",
+    "nome": "Regeneração",
+    "nivel": 7,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "tempestade_de_fogo",
+    "nome": "Tempestade de Fogo",
+    "nivel": 7,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "viagem_planar",
+    "nome": "Viagem Planar",
+    "nivel": 7,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "antipatia_simpatia",
+    "nome": "Antipatia/Simpatia",
+    "nivel": 8,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "controlar_o_clima",
+    "nome": "Controlar o Clima",
+    "nivel": 8,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "enfraquecer_o_intelecto",
+    "nome": "Enfraquecer o Intelecto",
+    "nivel": 8,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "explosao_solar",
+    "nome": "Explosão Solar",
+    "nivel": 8,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "formas_animais",
+    "nome": "Formas Animais",
+    "nivel": 8,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "terremoto",
+    "nome": "Terremoto",
+    "nivel": 8,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "tsunami",
+    "nome": "Tsunami",
+    "nivel": 8,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "alterar_forma",
+    "nome": "Alterar Forma",
+    "nivel": 9,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "ressurreicao_verdadeira",
+    "nome": "Ressurreição Verdadeira",
+    "nivel": 9,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "sexto_sentido",
+    "nome": "Sexto Sentido",
+    "nivel": 9,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  },
+  {
+    "id": "tempestade_da_vinganca",
+    "nome": "Tempestade da Vingança",
+    "nivel": 9,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": null,
+    "alcance": null,
+    "componentes": {
+      "verbal": null,
+      "somatico": null,
+      "material": null
+    },
+    "duracao": null,
+    "descricao": null
+  }
+]

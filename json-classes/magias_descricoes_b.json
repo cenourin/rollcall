@@ -1,0 +1,220 @@
+{
+  "banimento": {
+    "nome": "Banimento",
+    "nivel": 4,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Bruxo",
+      "Clérigo",
+      "Feiticeiro",
+      "Mago",
+      "Paladino"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "9 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um item desagradável ao alvo"
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Você tenta enviar uma criatura que você pode ver dentro do alcance, para outro plano de existência. O alvo deve ser bem sucedido num teste de resistência de Carisma ou será banido.\nSe o alvo for nativo do plano de existência que você está, você bane o alvo para um semiplano inofensivo. Enquanto estiver lá, a criatura estará incapacitada. Ela permanece lá até a magia acabar, a partir desse ponto, o alvo reaparece no espaço em que ela deixou ou no espaço desocupado mais próximo, se o espaço dela estiver ocupado.\nSe o alvo for nativo de um plano de existência diferente do que você está, o alvo é banido em um lampejo sutil, retornando para o seu plano natal. Se a magia acabar antes de 1 minuto se passar, o alvo reaparece no lugar em que estava ou no espaço desocupado mais próximo, se o espaço dela estiver ocupado. Do contrário, o alvo não retorna.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 5° nível ou superior, você pode afetar uma criatura adicional para cada nível do espaço acima do 4°."
+  },
+  "banquete_de_herois": {
+    "nome": "Banquete de Heróis",
+    "nivel": 6,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": "10 minutos",
+    "alcance": "9 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "uma tigela encrustada de gemas valendo, no mínimo, 1.000 po, que é consumida pela magia"
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você traz um grande banquete, incluindo comida e bebida magnificas. O banquete leva 1 hora para ser consumido e desaparece ao final desse tempo e os efeitos benéficos não se aplicam até essa hora terminar. Até doze criaturas podem participar do banquete.\nUma criatura que participe do banquete ganha diversos benefícios. A criatura é curada de todas as doenças e venenos, torna-se imune a veneno e a ser amedrontada e faz todos os seus testes de resistência de Sabedoria com vantagem. Seu máximo de pontos de vida também aumenta em 2d10 e ela ganha a mesma quantidade de pontos de vida. Esses benefícios duram por 24 horas."
+  },
+  "barreira_de_laminas": {
+    "nome": "Barreira de Lâminas",
+    "nivel": 6,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "24 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Concentração, até 10 minutos",
+    "concentracao": true,
+    "descricao": "Você cria uma muralha vertical de lâminas giratórias, afiadas como navalhas, feitas de energia mágica. A muralha aparece dentro do alcance e permanece pela duração. Você pode fazer uma muralha reta de até 30 metros de comprimento por 6 metros de altura e 1,5 metro de largura ou uma muralha anelar com até 18 metros de diâmetro, 6 metros de altura e 1,5 metro de largura. A muralha confere três-quartos de cobertura a criaturas atrás dela e seu espaço é terreno difícil.\nQuando uma criatura entrar a área da muralha pela primeira vez em um turno, ou começar seu turno nela, a criatura deve realizar um teste de resistência de Destreza. Se falhar, a criatura sofrerá 6d10 de dano cortante. Em um sucesso, a criatura sofre metade desse dano."
+  },
+  "bencao": {
+    "nome": "Bênção",
+    "nivel": 1,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Clérigo",
+      "Paladino"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "9 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um borrifo de água benta"
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Você abençoa até três criaturas, à sua escolha, dentro do alcance. Sempre que um alvo realizar uma jogada de ataque ou teste de resistência antes da magia acabar, o alvo pode jogar um d4 e adicionar o valor jogado ao ataque ou teste de resistência.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 2° nível ou superior, você pode afetar uma criatura adicional para cada nível do espaço acima do 1°."
+  },
+  "boca_encantada": {
+    "nome": "Boca Encantada",
+    "nivel": 2,
+    "escola": "Ilusão",
+    "ritual": true,
+    "classes": [
+      "Bardo",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 minuto",
+    "alcance": "9 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um pedaço de favo de mel e pó de jade valendo, no mínimo, 10 po, consumidos pela magia"
+    },
+    "duracao": "Até ser dissipada",
+    "concentracao": false,
+    "descricao": "Você implanta uma mensagem em um objeto dentro do alcance, uma mensagem que é pronunciada quando uma condição de ativação é satisfeita. Escolha um objeto que você possa ver e não esteja sendo vestido ou carregado por outra criatura. Então, fale a mensagem, que deve conter 25 palavras ou menos, apesar de ela poder ser entregue durante um período de até 10 minutos. Finalmente, determine a circunstância que irá ativar a magia para que sua mensagem seja entregue.\nQuando essa circunstância ocorrer, a boca encantada aparecerá no objeto e recitará a mensagem com sua voz e com o mesmo volume que você falou. Se o objeto que você escolheu tiver uma boca ou algo semelhante a uma boca (por exemplo, a boca de uma estátua), a boca mágica aparece ai, então, as palavras parecerão vir da boca do objeto. Quando você conjura essa magia, você pode fazer a magia acabar depois de enviar sua mensagem ou ela pode permanecer e repetir a mensagem sempre que a circunstância de ativação ocorrer.\nA circunstância de ativação pode ser tão genérica ou tão detalhada quando você quiser, apesar de ela precisar ser baseada em condições visuais ou audíveis que ocorram a até 9 metros do objeto. Por exemplo, você pode instruir a boca a falar quando uma criatura se aproximar a menos de 9 metros do objeto ou quando um sino de prata tocar a menos de 9 metros dela."
+  },
+  "bola_de_fogo": {
+    "nome": "Bola de Fogo",
+    "nivel": 3,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "45 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "uma minúscula bola de guano de morcego e enxofre"
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Um veio brilhante lampeja na ponta do seu dedo em direção a um ponto que você escolher, dentro do alcance, e então eclode com um estampido baixo, explodindo em chamas. Cada criatura em uma esfera de 6 metros de raio, centrada no ponto, deve realizar um teste de resistência de Destreza. Um alvo sofre 8d6 de dano de fogo se falhar na resistência, ou metade desse dano se obtiver sucesso.\nO fogo se espalha, dobrando esquinas. Ele incendeia objetos inflamáveis na área que não estejam sendo vestidos ou carregados.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 4° nível ou superior, o dano aumenta em 1d6 para cada nível do espaço acima do 3°."
+  },
+  "bola_de_fogo_controlavel": {
+    "nome": "Bola de Fogo Controlável",
+    "nivel": 7,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "45 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "uma minúscula bola de guano de morcego e enxofre"
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Um feixe de luz amarelada é disparado da ponta do seu dedo, então se condensa e aguarda no ponto escolhido, dentro do alcance, como uma conta brilhante, pela duração. Quando a magia termina, seja por sua concentração ter sido interrompida ou por você ter decidido termina-la, a conta eclode com um estampido baixo, explodindo em chamas que se espalhando, dobrando esquinas. Cada criatura numa esfera, com 6 metros de raio, centrada na conta, deve realizar um teste de resistência de Destreza. Uma criatura sofre dano igual ao total de dano acumulado se falhar na resistência, ou metade do total se obtiver sucesso.\nO dano base da magia é 12d6. Se até o final do seu turno, a conta ainda não tiver sido detonada, o dano aumenta em 1d6.\nSe a conta brilhante for tocada antes do intervalo expirar, a criatura que a tocou deve realizar um teste de resistência de Destreza. Se falhar na resistência, a magia termina imediatamente, fazendo a conta explodir em chamas. Se obtiver sucesso na resistência, a criatura pode arremessar a conta a até 12 metros. Quando ela atinge uma criatura ou objeto solido, a magia termina e a conta explode.\nO fogo danifica objetos na área e incendeia objetos inflamáveis que não estejam sendo vestidos ou carregados.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 8° nível ou superior, o dano base aumenta e 1d6 para cada nível do espaço acima do 7°."
+  },
+  "bom_fruto": {
+    "nome": "Bom Fruto",
+    "nivel": 1,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida",
+      "Patrulheiro"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um raminho de visco"
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Até dez frutos aparecem na sua mão e são infundidos com magia pela duração. Uma criatura pode usar sua ação para comer um fruto. Comer um fruto restaura 1 ponto de vida e um fruto produz nutrientes suficientes para sustentar uma criatura por um dia.\nOs frutos perdem seu potencial se não forem consumidos dentro de 24 horas da conjuração dessa magia."
+  },
+  "bordao_mistico": {
+    "nome": "Bordão Místico",
+    "nivel": 0,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": "1 ação bônus",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "visco, uma folha de trevo e uma clava ou bordão"
+    },
+    "duracao": "1 minuto",
+    "concentracao": false,
+    "descricao": "A madeira de uma clava ou bordão, que você esteja segurando, é imbuída com o poder da natureza. Pela duração, você pode usar sua habilidade de conjuração ao invés da sua Força para as jogadas de ataque e dano corpo-a-corpo usando essa arma, e o dado de dano da arma se torna um d8. A arma também se torna mágica, se ela já não for. A magia acaba se você conjura-la novamente ou se você soltar a arma."
+  },
+  "bracos_de_hadar": {
+    "nome": "Braços de Hadar",
+    "nivel": 1,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Bruxo"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Pessoal (3 metros de raio)",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você invoca o poder de Hadar, o Faminto Sombrio. Tentáculos de energia negra brotam de você e golpeiam todas as criaturas a até 3 metros de você. Cada criatura na área deve realizar um teste de resistência de Força. Se falhar, o alvo sofre 2d6 de dano necrótico e não pode fazer reações até o próximo turno dela. Em um sucesso, uma criatura sofre metade do dano e não sofre qualquer outro efeito.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 2° nível ou superior, o dano aumenta em 1d6 para cada nível do espaço acima do 1°."
+  },
+  "bruxaria": {
+    "nome": "Bruxaria",
+    "nivel": 1,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bruxo"
+    ],
+    "tempo_conjuracao": "1 ação bônus",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "o olho petrificado de um tritão"
+    },
+    "duracao": "Concentração, até 1 hora",
+    "concentracao": true,
+    "descricao": "Você coloca uma maldição em uma criatura que você possa ver, dentro do alcance. Até a magia acabar, você causa 1d6 de dano necrótico extra no alvo sempre que atingi-lo com um ataque. Além disso, escolha uma habilidade quando você conjurar a magia. O alvo tem desvantagem em testes de habilidade feitos com a habilidade escolhida.\nSe o alvo cair a 0 pontos de vida antes da magia acabar, você pode usar uma ação bônus, em um turno subsequente, para amaldiçoar outra criatura.\nUma magia remover maldição conjurada no alvo acaba com a magia prematuramente.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 3° ou 4° nível, você poderá manter sua concentração na magia por até 8 horas. Quando você usar um espaço de magia de 5° nível ou superior, você poderá manter sua concentração na magia por até 24 horas."
+  }
+}

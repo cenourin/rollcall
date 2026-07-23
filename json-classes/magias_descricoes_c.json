@@ -1,0 +1,1205 @@
+{
+  "caminhar_em_arvores": {
+    "nome": "Caminhar em Árvores",
+    "nivel": 5,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida",
+      "Patrulheiro"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Pessoal",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Você adquire a habilidade de entrar em uma árvore e se mover de dentro dela para dentro de outra árvore de mesmo tipo à até 150 metros. Ambas as árvores devem estar vivas e ter, pelo menos, o mesmo tamanho que você.\nVocê deve usar 1,5 metro de deslocamento para entrar numa árvore. Você, instantaneamente, sabe a localização de todas as outras árvores de mesmo tipo à 150 metros e, como parte do movimento usado para entrar na árvore, pode tanto passar por uma dessas árvores quanto sair da árvore em que você está. Você aparece no espaço que você quiser a 1,5 metro da árvore destino, usando outro movimento de 1,5 metro. Se você não tiver movimento restante, você aparece a 1,5 metro da árvore que você terminou seu movimento.\nVocê pode usar esse habilidade de transporte uma vez por rodada pela duração. Você deve terminar cada turno fora da árvore."
+  },
+  "caminhar_no_vento": {
+    "nome": "Caminhar no Vento",
+    "nivel": 6,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": "1 minuto",
+    "alcance": "9 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "fogo e água benta"
+    },
+    "duracao": "8 horas",
+    "concentracao": false,
+    "descricao": "Você e até dez criaturas voluntária que você possa ver, dentro do alcance, assumem uma forma gasosa pela duração, parecidas com pedaços de nuvem. Enquanto estiver na forma de nuvem, uma criatura tem deslocamento de voo de 90 metros e tem resistência a dano de concussão, cortante e perfurante de ataques não mágicos. As únicas ações que uma criatura pode realizar nessa forma são a ação de Disparada ou para reverter a sua forma normal. Reverter leva 1 minuto, período pelo qual a criatura estará incapacitada e não poderá se mover. Até a magia acabar, uma criatura pode reverter para a forma de nuvem, o que também requer a transformação de 1 minuto.\nSe uma criatura estiver na forma de nuvem e voando quando o efeito acabar, a criatura descerá a 18 metros por rodada por 1 minuto, até aterrissar na solo, o que é feito com segurança. Se ela não puder aterrissar em 1 minuto, a criatura cairá a distância restante."
+  },
+  "campo_antimagia": {
+    "nome": "Campo Antimagia",
+    "nivel": 8,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Pessoal (3 metros de raio)",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um punhado de pó de ferro ou limalhas de ferro"
+    },
+    "duracao": "Concentração, até 1 hora",
+    "concentracao": true,
+    "descricao": "Uma esfera invisível, de 3 metros de raio, de antimagia envolve você. Essa área é separada da energia mágica que se espalha pelo multiverso. Dentro da esfera, magias não podem ser conjuradas, criaturas invocadas desaparecem e, até mesmo itens mágicos, se tornam mundanos. Até o fim da magia, a esfera se move com você, centrada em você.\nMagias e outros efeitos mágicos, exceto os criados por artefatos ou divindades, são suprimidos na esfera e não podem adentra-la. Um espaço gasto para conjurar uma magia suprimida é consumido. Enquanto o efeito estiver suprimido, ela não funciona, mas o tempo que ela permanecer suprimida é descontado da sua duração.\nEfeitos de Alvo. Magias e outros efeitos mágicos, como mísseis mágicos e enfeitiçar pessoa, que forem usados em uma criatura ou objeto dentro da esfera, não surtem efeito no alvo.\nÁreas de Magia. A área de outra magia ou efeito mágico, como uma bola de fogo, não se estende para dentro da esfera. Se a esfera sobrepor um área mágica, a parte da área que for coberta pela espera é suprimida. Por exemplo, as chás criadas por uma muralha de fogo serão suprimidas dentro da esfera, criando um abertura na muralha se a sobreposição por grande o suficiente.\nMagias. Qualquer magia ativa ou outro efeito mágico em uma criatura ou objeto dentro da esfera é suprimido enquanto a criatura ou objeto permanecer dentro dela.\nItens Mágicos. As propriedades e poderes de itens mágicos são suprimidas dentro da esfera. Por exemplo, uma espada longa +1 dentro da esfera funciona como uma espada não-mágica.\nAs propriedades e poderes de uma arma mágica são suprimidos se ela for usada contra um alvo dentro da esfera ou empunhada por um atacante dentro da esfera. Se uma arma mágica ou munição mágica deixar a esfera completamente (por exemplo, se você disparar uma flecha mágica ou arremessar uma lança mágica e um alvo fora da esfera), a magia do item deixa de ser suprimida tão logo ele deixe a esfera.\nViagem Mágica. Teletransporte e viagem planar não funciona dentro da esfera, tanto se a esfera for o destino quando o ponto de partida para tais viagens mágicas. Um portal para outro lugar, mundo ou plano de existência, assim como um espaço extradimensional aberto, como o criado pela magia truque de corda, é temporariamente fechado enquanto estiver dentro da esfera.\nCriaturas e Objetos. Uma criatura ou objeto invocado ou criado através de magia, temporariamente desaparece da existência dentro da esfera. Tais criaturas reaparecem instantaneamente quando o espaço ocupado pela criatura não estiver mais dentro da esfera.\nDissipar Magia. Magias e efeitos mágicos como dissipar magia, não surtem efeito sob esfera. Da mesma forma, esferas criadas por magias de campo antimagia diferentes não se anulam."
+  },
+  "cao_fiel_de_mordenkainen": {
+    "nome": "Cão Fiel de Mordenkainen",
+    "nivel": 4,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "9 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um minúsculo apito de prata, um pedaço de osso e um fio"
+    },
+    "duracao": "8 horas",
+    "concentracao": false,
+    "descricao": "Você conjura um cão de guarda fantasma em um espaço desocupado que você possa ver, dentro do alcance, que permanece pela duração, até você dissipa-lo com uma ação ou até você se mover para mais de 30 metros dele.\nO cão é invisível para todas as criaturas, exceto para você, e não pode ser ferido. Quando uma criatura Pequena ou maior se aproximar a 9 metros sem, primeiramente, falar a senha que você especifica quando conjura a magia, o cão começa a latir muito alto. O cão vê criaturas invisíveis e pode ver no Plano Etéreo. Ele ignora ilusões.\nNo começo de cada um dos seus turnos, o cão tenta morder uma criatura a 1,5 metro dele que seja hostil a você. O bônus de ataque do cão é igual ao seu modificador de habilidade de conjuração + seu bônus de proficiência. Se atingir, ele causa 4d8 de dano perfurante."
+  },
+  "carne_para_pedra": {
+    "nome": "Carne para Pedra",
+    "nivel": 6,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Bruxo",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "uma pitada de cal, água e terra"
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Você tenta transformar uma criatura que você possa ver, dentro do alcance, em pedra. Se o corpo do alvo for feito de carne, a criatura deve realizar um teste de resistência de Constituição. Em caso de falha, ela ficará impedida, à medida que sua carne começa a endurecer. Se obtiver sucesso, a criatura não é afetada.\nUma criatura impedida por essa magia deve realizar outro teste de resistência de Constituição no final de cada um dos turnos dela. Se obtiver sucesso na resistência contra essa magia três vezes, a magia termina. Se ela falhar no teste de resistência três vezes, ela se torna pedra é afetada pela condição petrificado pela duração. Os sucessos e falhas não precisam ser consecutivos; anote ambos os resultados até o alvo acumular três de mesmo tipo.\nSe a criatura for quebrada fisicamente enquanto petrificada, ela sofre deformidades similares se for revertida ao seu estado original.\nSe você mantiver sua concentração nessa magia durante toda a duração possível, a criatura é transformada em pedra até o efeito ser removido."
+  },
+  "cativar": {
+    "nome": "Cativar",
+    "nivel": 2,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo",
+      "Bruxo"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "1 minuto",
+    "concentracao": false,
+    "descricao": "Você tece um cordão de palavras distrativas, fazendo as criaturas, à sua escolha, que você puder ver dentro do alcance e que puderem ouvir você, realizarem um teste de resistência de Sabedoria. Qualquer criatura que não puder ser enfeitiçada, passa automaticamente nesse teste de resistência e, se você ou seus companheiros estiverem lutando com a criatura, ela terá vantagem na resistência.\nSe falhar na resistência, a criatura terá desvantagem em testes de Sabedoria (Percepção) feitos para notar qualquer criatura além de você, até a magia acabar ou até o alvo não poder mais ouvir você. A magia acaba se você estiver incapacitado ou incapaz de falar."
+  },
+  "cegueira_surdez": {
+    "nome": "Cegueira/Surdez",
+    "nivel": 2,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Bardo",
+      "Clérigo",
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "9 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": false,
+      "material": null
+    },
+    "duracao": "1 minuto",
+    "concentracao": false,
+    "descricao": "Você pode cegar ou ensurdecer um oponente. Escolha uma criatura que você possa ver dentro do alcance para fazer um teste de resistência de Constituição. Se ela falhar, ficará ou cega ou surda (à sua escolha) pela duração. No final de cada um dos turnos dele, o alvo pode realizar um teste de resistência de Constituição. Se obtiver sucesso, a magia termina.\nEm Níveis Superiores. Se você conjurar essa magia usando um espaço de magia de 3° nível ou superior, você pode afetar uma criatura adicional para cada nível de espaço acima do 2°."
+  },
+  "chama_continua": {
+    "nome": "Chama Contínua",
+    "nivel": 2,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "pó de rubi no valor de 50 po, consumido pela magia"
+    },
+    "duracao": "Até ser dissipada",
+    "concentracao": false,
+    "descricao": "Uma chama, que produz iluminação equivalente a uma tocha, surge de um objeto que você tocar. O efeito é parecido com o de uma chama normal, mas ele não produz calor e não consome oxigênio. Uma chama continua pode ser coberta ou escondida, mas não sufocada ou extinta."
+  },
+  "chama_sagrada": {
+    "nome": "Chama Sagrada",
+    "nivel": 0,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Radiação similar a uma chama desce sobre uma criatura que você possa ver, dentro do alcance. O alvo deve ser bem sucedido num teste de resistência de Destreza ou sofrerá 1d8 de dano radiante. O alvo não recebe qualquer benefício de cobertura contra esse teste de resistência.\nO dano da magia aumenta em 1d8 quando você alcança o 5° nível (2d8), 11° nível (3d8) e 17° nível (4d8)."
+  },
+  "chicote_de_espinhos": {
+    "nome": "Chicote de Espinhos",
+    "nivel": 0,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "9 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um muda de uma planta com espinhos"
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você cria um longo chicote de vinhas coberto por espinhos que chicoteia, ao seu comando, em direção de uma criatura dentro do alcance. Realize um ataque corpo-acorpo com magia contra o alvo. Se o ataque atingir, a criatura sofrerá 1d6 de dano perfurante e, se a criatura for Grande ou menor, você a puxa até 3 metros para perto de você.\nO dano dessa magia aumenta em 1d6 quando você alcança o 5° nível (2d6), 11° nível (3d6) e 17° nível (4d6)."
+  },
+  "chuva_de_meteoros": {
+    "nome": "Chuva de Meteoros",
+    "nivel": 9,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "1,5 quilômetro",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Esferas de fogo incandescentes atingem o solo em quatro pontos diferentes que você possa ver, dentro do alcance. Cada criatura numa esfera de 12 metros de raio, centrada em cada ponto escolhido por você, deve realizar um teste de resistência de Destreza. A esfera se espalha, dobrando esquinas. Uma criatura sofre 20d6 de dano de fogo e 20d6 de dano de concussão se falhar na resistência ou metade desse dano se obtiver sucesso. Uma criatura na área de mais de uma explosão de chamas é afetada apenas uma vez.\nA magia causa dano aos objetos na área e incendeia objetos inflamáveis que não estejam sendo vestidos ou carregados."
+  },
+  "circulo_da_morte": {
+    "nome": "Círculo da Morte",
+    "nivel": 6,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Bruxo",
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "45 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "o pó de uma pérola negra esmagada valendo, no mínimo, 500 po"
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Uma esfera de energia negativa ondula em um raio de 18 metros de um ponto ao alcance. Cada criatura na área deve realizar um teste de resistência de Constituição. Um alvo sofre 8d6 de dano necrótico se falhar no seu teste de resistência, ou metade desse dano se passar.\nEm Níveis Superiores. Se você conjurar essa magia usando um espaço de magia de 7° nível ou superior, o dano aumenta em 2d6 para cada nível do espaço acima do 6°."
+  },
+  "circulo_de_poder": {
+    "nome": "Círculo de Poder",
+    "nivel": 5,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Paladino"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Pessoal (9 metros de raio)",
+    "componentes": {
+      "verbal": true,
+      "somatico": false,
+      "material": null
+    },
+    "duracao": "Concentração, até 10 minutos",
+    "concentracao": true,
+    "descricao": "Energia divina irradia de você, distorcendo e espalhando energia mágica a até 9 metros de você. Até a magia acabar, a esfera se move com você, centrada em você. Pela duração, cada criatura amigável na área (incluindo você) tem vantagem em testes de resistência contra magias e outros efeitos mágicos. Além disso, quando uma criatura afetada for bem sucedida num teste de resistência contra uma magia ou efeito mágico realizado para sofrer apenas metade do dano, ao invés disso, ela não sofrerá dano nenhum se passar na resistência."
+  },
+  "circulo_de_teletransporte": {
+    "nome": "Círculo de Teletransporte",
+    "nivel": 5,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Bardo",
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 minuto",
+    "alcance": "3 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": false,
+      "material": "giz e tintas raros infundidos com pedras preciosas no valor de 50 po, consumidos pela magia"
+    },
+    "duracao": "1 rodada",
+    "concentracao": false,
+    "descricao": "À medida que você conjura essa magia, você desenha um círculo de 3 metros de diâmetro no chão, inscrevendo selos que conectam sua localização a um círculo de teletransporte permanente, à sua escolha, cuja sequência de selos você conheça e esteja no mesmo plano de existência que você. Um portal cintilante se abre dentro do círculo que você desenhou e permanece aberto até o final do seu próximo turno. Qualquer criatura que entrar no portal, instantaneamente, aparecerá a 1,5 metro do círculo de destino ou no espaço desocupado mais próximo, se o espaço estiver ocupado.\nMuitos templos principais, guildas e outros locais importantes possuem círculos de teletransporte permanentes inscritos em algum lugar dos seus confins. Cada círculo desse inclui uma sequência única de selos – uma sequência de runas mágicas dispostas em um padrão específico. Quando você adquire a capacidade de conjurar essa magia pela primeira vez, você aprende a sequência de selos de dois destinos no Plano Material, determinadas pelo Mestre. Você pode aprender sequências de selos adicionais durante suas aventuras. Você pode consignar uma nova sequência de selos a memória após estuda-la por 1 minuto.\nVocê pode criar um círculo de teletransporte permanente ao conjurar essa magia no mesmo local a cada dia por um ano. Você não precisa usar o círculo para se teletransportar quando você conjurar a magia desse modo."
+  },
+  "circulo_magico": {
+    "nome": "Círculo Mágico",
+    "nivel": 3,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Bruxo",
+      "Clérigo",
+      "Mago",
+      "Paladino"
+    ],
+    "tempo_conjuracao": "1 minuto",
+    "alcance": "3 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "água benta ou pó de prata e ferro valendo, no mínimo, 100 po, consumidos pela magia"
+    },
+    "duracao": "1 hora",
+    "concentracao": false,
+    "descricao": "Você cria um cilindro de energia mágica de 3 metros de raio por 6 metros de altura, centrado num ponto no solo que você possa ver, dentro do alcance. Runas brilhantes aparecem toda vez que o cilindro toca o chão ou outra superfície.\nEscolha um ou mais dos tipos de criaturas seguintes: celestiais, corruptores, elementais, fadas ou mortos-vivos. O círculo afeta uma criatura do tipo escolhido das seguintes maneiras:\n• A criatura não consegue entrar no cilindro voluntariamente por meios não-mágicos. Se a criatura tentar usar teletransporte ou viagem interplanar para fazê-lo, ela deve, primeiro, ser bem sucedida num teste de resistência de Carisma.\n• A criatura tem desvantagem nas jogadas de ataque contra alvos dentro do cilindro.\n• Alvos dentro do cilindro não podem ser enfeitiçados, amedrontados ou possuídos pela criatura.\nQuando você conjurar essa magia, você pode decidir que a mágica dela opere na direção reversa, prevenindo que uma criatura de um tipo especifico saia do cilindro e protegendo os alvos fora dele.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 4° nível ou superior, a duração aumenta em 1 hora para cada nível do espaço acima do 3°."
+  },
+  "clarividencia": {
+    "nome": "Clarividência",
+    "nivel": 3,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Bardo",
+      "Clérigo",
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "10 minutos",
+    "alcance": "1,5 quilômetro",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um foco valendo, no mínimo, 100 po, também um chifre cravejado de joias para ouvir ou um olho de vidro para ver"
+    },
+    "duracao": "Concentração, até 10 minutos",
+    "concentracao": true,
+    "descricao": "Você cria um sensor invisível, dentro do alcance, em um local familiar a você (um local que você tenha visitado ou visto antes) ou em um local obvio que não seja familiar a você (como atrás de uma porta, ao redor de um canto ou em um bosque de árvores). O sensor se mantem no local pela duração e não pode ser atacado ou manipulado de outra forma.\nQuando você conjurar essa magia, escolhe visão ou audição. Você pode escolher sentir através do sensor como se você estivesse no espaço dele. Com sua ação, você pode trocar entre visão e audição.\nUma criatura que puder ver o sensor (como uma criatura beneficiada por ver o invisível ou visão verdadeira) vê um globo luminoso e intangível do tamanho do seu olho."
+  },
+  "clone": {
+    "nome": "Clone",
+    "nivel": 8,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 hora",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um diamante valendo, no mínimo, 1.000 po e, no mínimo 3 centímetros cúbicos de carne da criatura que será clonada, consumida pela magia, e um receptáculo valendo, no mínimo, 2.000 po que tenha uma tampa selada e seja grande o suficiente para comportar uma criatura Média, como uma urna enorme, um caixão, um cisto cheio de lama no solo ou um recipiente de cristal cheio de água salgada"
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Essa magia produz uma duplicata inerte de uma criatura viva como uma garantia contra a morte. Esse clone é formado dentro de um receptáculo selado e cresce ao seu tamanho total, atingindo a maturidade após 120 dias; Você também pode escolher que o clone seja uma versão mais jovem da mesma criatura. Ele permanece inerte e dura indefinidamente, enquanto seu receptáculo permanecer intocado.\nA qualquer momento, após o clone amadurecer, se a criatura original morrer, sua alma é transferida para o clone, considerando que a alma está livre e deseje retornar. O clone é fisicamente idêntico ao original e tem a mesma personalidade, memórias e habilidades, mas não possui qualquer equipamento do original. O físico da criatura original permanece, se ainda existir, se tornando inerte e não podendo, consequentemente, ser trazido de volta à vida, já que a alma da criatura está em outro lugar."
+  },
+  "coluna_de_chamas": {
+    "nome": "Coluna de Chamas",
+    "nivel": 5,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "uma pitada de enxofre"
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Uma coluna vertical de fogo divino emerge de baixo para os céus, no local que você especificar. Cada criatura num cilindro de 3 metros de raio por 12 metros de altura, centrado num ponto dentro do alcance, deve realizar um teste de resistência de Destreza. Uma criatura sofre 4d6 de dano de fogo e 4d6 de dano radiante se falhar na resistência, ou metade desse dano se obtiver sucesso.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 6° nível ou superior, o dano de fogo ou o dano radiante (à sua escolha) aumenta em 1d6 por nível do espaço acima do 5°."
+  },
+  "comando": {
+    "nome": "Comando",
+    "nivel": 1,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Clérigo",
+      "Paladino"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": false,
+      "material": null
+    },
+    "duracao": "1 rodada",
+    "concentracao": false,
+    "descricao": "Você pronuncia uma palavra de comando para uma criatura que você possa ver dentro do alcance. O alvo deve ser bem sucedido num teste de resistência de Sabedoria ou seguirá seu comando no próximo turno dele. A magia não tem efeito se o alvo for um morto-vivo, se ele não entender seu idioma ou se o comando for diretamente nocivo a ele.\nAlguns comandos típicos e seus efeitos a seguir. Você pode proferir um comando diferente dos descritos aqui. Se o fizer, o Mestre descreve como o alvo reage. Se o alvo não puder cumprir o comando, a magia termina.\nAproxime-se. O alvo se move para próximo de você o máximo que puder na rota mais direta, terminando seu turno, se ele se mover a até 1,5 metro de você.\nLargue. O alvo larga o que quer que ele esteja segurando, e termina seu turno.\nFuja. O alvo gasta seu turno se movendo para longe de você da forma mais rápida que puder.\nDeite-se. O alvo deita-se no chão e então, termina seu turno.\nParado. O alvo não se move e não realiza nenhuma ação. Uma criatura voadora continua no alto, considerando que ela seja capaz de fazê-lo. Se ela tiver que se mover para continuar no alto, ela voa a mínima distância necessária para permanecer no ar.\nEm Níveis Superiores. Se você conjurar essa magia usando um espaço de magia de 2° nível ou superior, você pode afetar uma criatura adicional para cada nível do espaço acima do 1°. As criaturas devem estar a 9 metros entre si para serem afetadas."
+  },
+  "compreender_idiomas": {
+    "nome": "Compreender Idiomas",
+    "nivel": 1,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Bardo",
+      "Bruxo",
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Pessoal",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um pitada de fuligem e sal"
+    },
+    "duracao": "1 hora",
+    "concentracao": false,
+    "descricao": "Pela duração, você compreende o significado literal de qualquer idioma falado que você ouvir. Você também compreende qualquer idioma escrito que vir, mas você deve tocar a superfície onde as palavras estão escritas. Leva, aproximadamente, 1 minuto para ler uma página de texto.\nEssa magia não decifra mensagens secretas em textos ou glifos, como um selo arcano, que não seja parte de um idioma escrito."
+  },
+  "compulsao": {
+    "nome": "Compulsão",
+    "nivel": 4,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "9 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Criaturas, à sua escolha, que você puder ver dentro do alcance e que puderem ouvir você, devem realizar um teste de resistência de Sabedoria. Um alvo passa automaticamente nesse teste de resistência se ele não puder ser enfeitiçado. Se falhar no teste, um alvo é afetado por essa magia. Até a magia acabar, você pode usar uma ação bônus em cada um dos seus turnos, para designar uma direção horizontal a você. Cada criatura afetada deve se mover, da melhor forma possível, para essa direção no próximo turno dela. Ela pode realizar sua ação antes de se mover. Depois de se mover dessa forma, ela pode realizar outra resistência de Sabedoria para tentar acabar com o efeito.\nUm alvo não é obrigado a se mover em direção de um perigo obviamente mortal, como uma fogueira ou abismo, mas ele vai provocar ataques de oportunidade por se mover na direção designada."
+  },
+  "comunhao": {
+    "nome": "Comunhão",
+    "nivel": 5,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": "1 minuto",
+    "alcance": "Pessoal",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "incenso e um frasco de água benta ou profana"
+    },
+    "duracao": "1 minuto",
+    "concentracao": false,
+    "descricao": "Você contata sua divindade ou um representante divino e faz até três perguntas que podem ser respondidas com um sim ou não. Você deve fazer suas perguntas antes da magia terminar. Você recebe uma resposta correta para cada pergunta.\nSeres divinos não são necessariamente oniscientes, portanto, você pode receber “incerto” como uma resposta se uma pergunta que diga respeito a uma informação além do conhecimento da divindade. Em caso de uma resposta de única palavra puder levar ao engano ou contrariar os interesses da divindade, o Mestre pode oferecer uma frase curta como resposta, no lugar.\nSe você conjurar essa magia duas ou mais vezes antes de terminar um descanso longo, existe uma chance cumulativa de 25 por cento de cada conjuração, depois da primeira que você fez, ter um resultado aleatório. O Mestre faz essa jogada secretamente."
+  },
+  "comunhao_com_a_natureza": {
+    "nome": "Comunhão com a Natureza",
+    "nivel": 5,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Druida",
+      "Patrulheiro"
+    ],
+    "tempo_conjuracao": "1 minuto",
+    "alcance": "Pessoal",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você, momentaneamente, se torna uno com a natureza e ganha conhecimento do território ao seu redor. Ao ar livre, a magia lhe oferece conhecimento do terreno a até 4,5 quilômetros de você. Em cavernas e outros formações subterrâneas naturais, o raio é limitado a 150 metros. A magia não funciona onde a natureza foi substituída por construções, como em masmorras ou cidades.\nVocê, instantaneamente, adquire conhecimento de até três fatos, à sua escolha, sobre qualquer dos assuntos a seguir, relacionados a área:\n• Terrenos e corpos de água\n• Plantas, minérios, animais e povo predominante\n• Celestiais, fadas, corruptores, elementais ou mortosvivos mais poderosos\n• Influência de outros planos de existência\n• Construções\nPor exemplo, você poderia determinar a localização de um morto-vivo poderoso na área, a localização da maior fonte de água potável e a localização de quaisquer cidades próximas."
+  },
+  "cone_de_frio": {
+    "nome": "Cone de Frio",
+    "nivel": 5,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Pessoal (cone de 18 metros)",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um pequeno cristal ou cone de vidro"
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Uma explosão de ar gelado irrompe das suas mãos. Cada criatura dentro do cone de 18 metros, deve realizar um teste de resistência de Constituição. Uma criatura sofre 8d8 de dano de frio se falhar na resistência, ou metade desse dano se passar.\nUma criatura morta por essa magia se torna uma estátua congelada até derreter.\nEm Níveis Superiores. Se você conjurar essa magia usando um espaço de magia de 6° nível ou superior, o dano aumenta em 1d8 para cada nível do espaço acima do 5°."
+  },
+  "confusao": {
+    "nome": "Confusão",
+    "nivel": 4,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo",
+      "Druida",
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "27 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "três cascas de noz"
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Essa magia ataca e embaralha as mentes das criaturas, gerando delírios e provocando ações descontroladas. Cada criatura em uma esfera com 3 metros de raio, centrada num ponto, à sua escolha, dentro do alcance, deve ser bem sucedida num teste de resistência de Sabedoria, quando você conjurar essa magia ou for afetada por ela.\nUm alvo afetado não pode realizar reações e deve rolar um d10 no início de cada um dos seus turnos para determinar seu comportamento nesse turno.\n[Tabela de comportamento]\nAo final de cada um dos seus turnos, um alvo afetado pode realizar um teste de resistência de Sabedoria. Se for bem sucedido, esse efeito acaba nesse alvo.\nEm Níveis Superiores. Se você conjurar essa magia usando um espaço de magia de 5° nível ou superior, o raio da esfera aumenta em 1,5 metro para cada nível do espaço acima do 4°."
+  },
+  "conhecimento_lendario": {
+    "nome": "Conhecimento Lendário",
+    "nivel": 5,
+    "escola": "Adivinhação",
+    "ritual": false,
+    "classes": [
+      "Bardo",
+      "Clérigo",
+      "Mago"
+    ],
+    "tempo_conjuracao": "10 minutos",
+    "alcance": "Pessoal",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "incenso valendo, no mínimo, 250 po, consumido pela magia e quatro tiras de marfim valendo, no mínimo, 50 po cada"
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Nomeie ou descreva uma pessoa, local ou objeto. A magia traz a sua mente um breve resumo do conhecimento significativo sobre a coisa que você nomeou. O conhecimento deve consistir em contos atuais, histórias esquecidas ou, até mesmo, conhecimento secreto que nunca foi amplamente divulgado. Se a coisa que você nomeou não for de importância lendária, você não recebe qualquer informação sofre ela. Quanto mais informação você possuir sobre a coisa, mais precisa e detalhada será a informação que você receberá.\nA informação que você aprende é precisa, mas pode ser redigida em linguagem figurada. Por exemplo, se você possuir um misterioso machado mágico na mão, a magia pode proporcionar essa informação: “Ai do malfeitor cuja mão toca o machado, até mesmo seu cabo corta a mão dos malignos. Só um verdadeiro Filho da Pedra, adorador e adorado de Moradin, pode despertar os verdadeiros poderes do machado e apenas com a palavra sagrada Rudnogg nos lábios.”"
+  },
+  "conjurar_animais": {
+    "nome": "Conjurar Animais",
+    "nivel": 3,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida",
+      "Patrulheiro"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Concentração, até 1 hora",
+    "concentracao": true,
+    "descricao": "Você invoca espíritos feéricos, que assumem formas de bestas, que aparecem em espaços desocupados, que você possa ver dentro do alcance. Escolha uma das opções a seguir para aparecer:\n• Uma besta de nível de desafio 2 ou inferior\n• Duas bestas de nível de desafio 1 ou inferior\n• Quatro bestas de nível de desafio 1/2 ou inferior\n• Oito bestas de nível de desafio 1/4 ou inferior\nCada besta é também considerada uma fada e desaparece quando cair a 0 pontos de vida ou quando a magia acabar.\nAs criaturas invocadas são amigáveis a você e a seus companheiros. Role a iniciativa para as criaturas invocadas como um grupo, que age no seu próprio turno. Eles obedecem a quaisquer comandos verbais que você emitir (não requer uma ação sua). Se você não emitir nenhum comando a elas, elas se defenderão de criaturas hostis, mas no mais, não realizarão nenhuma ação.\nO Mestre possui as estatísticas das criaturas.\nEm Níveis Superiores. Se você conjurar essa magia usando certos espaços de magia superiores, você escolhe uma das opções de invocação acima e mais criaturas aparecem: o dobro delas com um espaço de 5° nível, o triplo delas com um espaço de 7° nível e o quadruplo delas com um espaço de 9° nível."
+  },
+  "conjurar_celestial": {
+    "nome": "Conjurar Celestial",
+    "nivel": 7,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": "1 minuto",
+    "alcance": "27 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Concentração, até 1 hora",
+    "concentracao": true,
+    "descricao": "Você invoca um celestial de nível de desafio 4 ou inferior, que aparece num espaço desocupado, que você possa ver dentro do alcance. O celestial desaparece se cair a 0 pontos de vida ou quando a magia acabar.\nO celestial é amigável a você e a seus companheiros pela duração. Role a iniciativa para o celestial, que age no seu próprio turno. Ele obedece a quaisquer comandos verbais que você emitir (não requer uma ação sua), contanto que não violem sua tendência. Se você não emitir nenhum comando a ele, ele se defenderá de criaturas hostis, mas no mais, não realizará nenhuma ação.\nO Mestre possui as estatísticas do celestial.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 9° nível, você invoca um celestial de nível de desafio 5 ou inferior."
+  },
+  "conjurar_elementais_menores": {
+    "nome": "Conjurar Elementais Menores",
+    "nivel": 4,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 minuto",
+    "alcance": "27 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Concentração, até 1 hora",
+    "concentracao": true,
+    "descricao": "Você invoca elementais que aparecem em espaços desocupados, que você possa ver dentro do alcance. Você escolhe uma das opções a seguir para aparecer:\n• Um elemental de nível de desafio 2 ou inferior\n• Dois elementais de nível de desafio 1 ou inferior\n• Quatro elementais de nível de desafio 1/2 ou inferior\n• Oito elementais de nível de desafio 1/4 ou inferior\nUm elemental invocado através dessa magia desaparece quando cair a 0 pontos de vida ou quando a magia acabar.\nAs criaturas invocadas são amigáveis a você e a seus companheiros. Role a iniciativa para as criaturas invocadas como um grupo, que age no seu próprio turno. Eles obedecem a quaisquer comandos verbais que você emitir (não requer uma ação sua). Se você não emitir nenhum comando a elas, elas se defenderão de criaturas hostis, mas no mais, não realizarão nenhuma ação.\nO Mestre possui as estatísticas das criaturas.\nEm Níveis Superiores. Se você conjurar essa magia usando certos espaços de magia superiores, você escolhe uma das opções de invocação acima e mais criaturas aparecem: o dobro delas com um espaço de 6° nível e o triplo delas com um espaço de 8° nível."
+  },
+  "conjurar_elemental": {
+    "nome": "Conjurar Elemental",
+    "nivel": 5,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 minuto",
+    "alcance": "27 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "incenso aceso para ar, argila mole para terra, enxofre e fósforo para fogo ou água e areia para água"
+    },
+    "duracao": "Concentração, até 1 hora",
+    "concentracao": true,
+    "descricao": "Você invoca um servo elemental. Escolha uma área de ar, água, fogo ou terra que preencha 3 metros cúbicos, dentro do alcance. Um elemental de nível de desafio 5 ou inferior, adequado a área que você escolheu, aparece em um espaço desocupado a até 3 metros dela. Por exemplo, um elemental do fogo emergiria de uma fogueira e um elemental da terra erguer-se-ia do solo. O elemental desaparece quando cair a 0 pontos de vida ou quando a magia acabar.\nO elemental é amigável a você e a seus companheiros pela duração. Role a iniciativa para o elemental, que age no seu próprio turno. Ele obedece a quaisquer comandos verbais que você emitir (não requer uma ação sua). Se você não emitir nenhum comando a ele, ele se defenderá de criaturas hostis, mas no mais, não realizará nenhuma ação.\n Se sua concentração for interrompida, o elemental não desaparece. Ao invés disso, você perde o controle sobre o elemental e ele se torna hostil a você e aos seus companheiros, e irá atacar. Um elemental fora de controle não pode ser dispensado e desaparece 1 hora depois de você ter o invocado."
+  },
+  "conjurar_fada": {
+    "nome": "Conjurar Fada",
+    "nivel": 6,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Bruxo",
+      "Druida"
+    ],
+    "tempo_conjuracao": "1 minuto",
+    "alcance": "27 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Concentração, até 1 hora",
+    "concentracao": true,
+    "descricao": "Você invoca uma criatura feérica de nível de desafio 6 ou inferior ou um espírito feérico que assume a forma de uma besta de nível de desafio 6 ou inferior. Ela aparece num espaço desocupado, que você possa ver dentro do alcance. A criatura feérica desaparece se cair a 0 pontos de vida ou quando a magia acabar.\nA criatura feérica é amigável a você e a seus companheiros pela duração. Role a iniciativa para a criatura, que age no seu próprio turno. Ela obedece a quaisquer comandos verbais que você emitir (não requer uma ação sua), contanto que não violem sua tendência. Se você não emitir nenhum comando a ela, ela se defenderá de criaturas hostis, mas no mais, não realizará nenhuma ação.\n Se sua concentração for interrompida, a criatura feérica não desaparece. Ao invés disso, você perde o controle sobre o elemental e ele se torna hostil a você e aos seus companheiros, e irá atacar. Uma criatura feérica fora de controle não pode ser dispensada e desaparece 1 hora depois de você ter a invocado.\nO Mestre possui as estatísticas da criatura feérica.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 7° nível ou superior, o nível de desafio aumenta em 1 para cada nível do espaço acima do 6°."
+  },
+  "conjurar_rajada": {
+    "nome": "Conjurar Rajada",
+    "nivel": 3,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Patrulheiro"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Pessoal (cone de 18 metros)",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "uma munição ou arma de arremesso"
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você arremessa uma arma não-mágica ou dispara uma munição não-mágica no ar para criar um cone de armas idênticas que se lançam a frente e então desaparecem. Cada criatura num cone de 18 metros, deve ser bem sucedida num teste de resistência de Destreza. Uma criatura sofre 3d8 de dano se falhar na resistência, ou metade desse dano num sucesso. O tipo do dano é o mesmo da arma ou munição usada como componente."
+  },
+  "conjurar_saraivada": {
+    "nome": "Conjurar Saraivada",
+    "nivel": 5,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Patrulheiro"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "45 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "uma munição ou arma de arremesso"
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você dispara uma munição não-mágica de uma arma à distância ou arremessa uma arma não-mágica no ar e escolhe um ponto dentro do alcance. Centenas de duplicatas da munição ou arma caem em uma saraivada vinda de cima e então desaparecem. Cada criatura num cilindro com 12 metros de raio e 6 metros de altura centrado no ponto, deve realizar um teste de resistência de Destreza. Uma criatura sofre 8d8 de dano se falhar na resistência, ou metade desse dano num sucesso. O tipo do dano é o mesmo da munição ou arma."
+  },
+  "conjurar_seres_da_floresta": {
+    "nome": "Conjurar Seres da Floresta",
+    "nivel": 4,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida",
+      "Patrulheiro"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um fruto sagrado por criatura invocada"
+    },
+    "duracao": "Concentração, até 1 hora",
+    "concentracao": true,
+    "descricao": "Você invoca criaturas feéricas que aparecem em espaços desocupados, que você possa ver dentro do alcance. Escolha uma das opções a seguir para aparecer:\n• Uma criatura feérica de nível de desafio 2 ou inferior\n• Duas criaturas feéricas de nível de desafio 1 ou inferior\n• Quatro criaturas feéricas de nível de desafio 1/2 ou inferior\n• Oito criaturas feéricas de nível de desafio 1/4 ou inferior\nUma criatura invocado desaparece quando cair a 0 pontos de vida ou quando a magia acabar.\nAs criaturas invocadas são amigáveis a você e a seus companheiros. Role a iniciativa para as criaturas invocadas como um grupo, que age no seu próprio turno. Eles obedecem a quaisquer comandos verbais que você emitir (não requer uma ação sua). Se você não emitir nenhum comando a elas, elas se defenderão de criaturas hostis, mas no mais, não realizarão nenhuma ação.\nO Mestre possui as estatísticas das criaturas.\nEm Níveis Superiores. Se você conjurar essa magia usando certos espaços de magia superiores, você escolhe uma das opções de invocação acima e mais criaturas aparecem: o dobro delas com um espaço de 6° nível e o triplo delas com um espaço de 8° nível."
+  },
+  "consagrar": {
+    "nome": "Consagrar",
+    "nivel": 5,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": "24 horas",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "ervas, óleos e incenso valendo, no mínimo, 1.000 po, consumidos pela magia"
+    },
+    "duracao": "Até ser dissipada",
+    "concentracao": false,
+    "descricao": "Você toca um ponto e infunde uma área ao redor com poder sagrado (ou profano). A área pode ter até 18 metros de raio e a magia falha se o raio incluir uma área já sob efeito da magia consagrar. A área afetada está sujeita aos seguintes efeitos.\nPrimeiro, celestiais, corruptores, elementais, fadas e mortos-vivos não conseguem entrar na área, nem, tais criaturas, podem enfeitiçar, amedrontar ou possuir criaturas dentro da área. Qualquer criatura enfeitiçada, amedrontada ou possuída por uma criatura dessas, não estará mais enfeitiçada, amedrontada ou possuída ao adentrar a área. Você pode excluir um ou mais desses tipos de criaturas desse efeito.\nSegundo, você pode vincular um efeito extra a área. Escolha o efeito da lista a seguir, ou escolha um efeito oferecido pelo Mestre. Alguns desses efeitos se aplicam a criaturas na área; você pode definir seu o efeito se aplica a todas as criaturas, criaturas que seguem uma divindade ou líder especifico ou criaturas de uma espécie especifica, como orcs ou trolls. Quando uma criatura que seria afetada entrar na área da magia pela primeira vez em um turno, ou começar seu turno nela, ela pode fazer um teste de resistência de Carisma. Se obtiver sucesso, a criatura ignora o efeito extra até sair da área.\nCoragem. As criaturas afetadas não podem ser amedrontadas enquanto estiverem na área.\nDescanso Eterno. Cadáveres enterrados na área não podem ser transformados em mortos-vivos.\nEscuridão. Escuridão preenche a área. Luz normal, assim como luz mágica criada por magias de nível inferior ao nível do espaço usado para conjurar essa magia, não podem iluminar a área.\nIdiomas. As criaturas afetadas podem se comunicar com qualquer outra criatura na área, mesmo que elas não partilhem um idioma em comum.\nInterferência Extradimensional. As criaturas afetadas não podem se mover ou viajar usando teletransporte ou por meios extradimensionais ou interplanares.\nLuz do Dia. Luz plena preenche a área. Escuridão mágica criada por magias de nível inferior ao nível do espaço usado para conjurar essa magia, não podem extinguir a luz.\nMedo. As criaturas afetadas ficam amedrontadas enquanto estiverem na área.\nProteção contra Energia. As criaturas afetadas na área tem resistência a um tipo de dano, à sua escolha, exceto de concussão, cortante ou perfurante.\nSilêncio. Nenhum som pode ser emitido de dentro da área e nenhum som pode adentra-la.\nVulnerabilidade à Energia. As criaturas afetadas na área tem vulnerabilidade a um tipo de dano, à sua escolha, exceto de concussão, cortante ou perfurante."
+  },
+  "consertar": {
+    "nome": "Consertar",
+    "nivel": 0,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Bardo",
+      "Clérigo",
+      "Druida",
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 minuto",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "dois ímãs"
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Essa magia repara um única quebra ou fissura em um objeto que você tocar, como um elo quebrado de uma corrente, duas metades de uma chave partida, um manto rasgado ou o vazamento em um odre. Contanto que a quebra ou fissura não tenha mais de 30 centímetros em qualquer dimensão, você pode remenda-la, não deixando qualquer vestígio do dano anterior.\nEssa magia pode reparar fisicamente um item mágico ou constructo, mas a magia não irá restaurar a magia em tais objetos."
+  },
+  "constricao": {
+    "nome": "Constrição",
+    "nivel": 1,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "27 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Ervas e vinhas poderosas brotam do solo num quadrado de 6 metros a partir de um ponto dentro do alcance. Pela duração, essas plantas transformam o solo na área em terreno difícil.\nUma criatura na área quando você conjurar a magia deve ser bem sucedida num teste de resistência de Força ou ficará impedida pelo emaranhado de plantas, até a magia acabar. Uma criatura impedida pelas plantas pode usar sua ação para realizar um teste de Força, contra a CD da magia. Se for bem sucedido, irá se libertar.\nQuando a magia termina, as plantas conjuradas murcharão."
+  },
+  "contato_extraplanar": {
+    "nome": "Contato Extraplanar",
+    "nivel": 5,
+    "escola": "Adivinhação",
+    "ritual": true,
+    "classes": [
+      "Bruxo",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 minuto",
+    "alcance": "Pessoal",
+    "componentes": {
+      "verbal": true,
+      "somatico": false,
+      "material": null
+    },
+    "duracao": "1 minuto",
+    "concentracao": false,
+    "descricao": "Você contata mentalmente um semideus, o espírito de um sábio morto há muito tempo ou alguma outra entidade misteriosa de outro plano. Contatar esse extraplanar inteligente pode distorcer ou até mesmo arruinar com sua mente. Quando você conjurar essa magia, faça um teste de resistência de Inteligência CD 15. Se falhar, você sofre 6d6 de dano psíquico e fica insano até terminar um descanso longo. Enquanto estiver insano, você não pode realizar ações, não entende o que as outras criaturas dizem, não pode ler e fala apenas coisas sem sentido. Conjurar a magia restauração maior em você acaba com esse efeito.\nSe obtiver sucesso no teste de resistência, você pode fazer até cinco perguntas à entidade. Você deve fazer suas perguntas antes da magia acabar. O Mestre responde cada pergunta com uma única palavra, como “sim”, “não”, “talvez”, “nunca”, “irrelevante” ou “incerto” (se a entidade não souber a resposta para a pergunta). Em caso de uma resposta de única palavra puder levar ao engano, o Mestre pode, ao invés disso, oferecer uma frase curta como resposta."
+  },
+  "contramagica": {
+    "nome": "Contramágica",
+    "nivel": 3,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Bruxo",
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 reação, que você realiza quando vê uma criatura a até 18 metros conjurando uma magia",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": false,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você tenta interromper uma criatura no processo de conjuração de uma magia. Se a criatura estiver conjurando uma magia de 3° nível ou inferior, a magia falha e não gera nenhum efeito. Se ela estiver conjurando uma magia de 4° nível ou superior, faça um teste de habilidade usando sua habilidade de conjuração. A CD é igual a 10 + o nível da magia. Caso seja bem sucedido, a magia da criatura falha e não gera nenhum efeito.\nEm Níveis Superiores. Se você conjurar essa magia usando um espaço de magia de 4° nível ou superior, a magia interrompida não vai gerar efeito se o nível dela for menor ou igual ao nível do espaço de magia que você usar."
+  },
+  "contingencia": {
+    "nome": "Contingência",
+    "nivel": 6,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": "10 minutos",
+    "alcance": "Pessoal",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "uma estátua sua esculpida em marfim e decorada com gemas valendo, no mínimo, 1.500 po"
+    },
+    "duracao": "10 dias",
+    "concentracao": false,
+    "descricao": "Escolha uma magia de 5° nível ou inferior que você possa conjurar, que tenha um tempo de conjuração de 1 ação e que possa ter você como alvo. Você conjura essa magia – chamada de magia contingente – como parte da conjuração de contingência, gastando espaços de magia para ambas, mas a magia contingente não tem efeito imediato. Ao invés disso, ela se ativa quando uma certa circunstância ocorre. Você descreve a circunstância quando conjura as duas magias. Por exemplo, uma contingência conjurada com respirar na água pode estipular que respirar na água se ative quando você estiver imerso em água ou um líquido similar.\nA magia contingente se ativa imediatamente depois da circunstância ser satisfeita pela primeira vez, quer você queira, quer não, e a contingência termina.\nA magia contingente afeta apenas você, mesmo que ela normalmente possa afetar outros alvos. Você pode ter apenas uma contingência ativa por vez. Se você conjurar essa magia novamente, o efeito da outra magia contingência termina. Além disso, a contingência também termina em você se os componentes materiais dela não estiverem mais com você."
+  },
+  "controlar_a_agua": {
+    "nome": "Controlar a Água",
+    "nivel": 4,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Clérigo",
+      "Druida",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "90 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "uma gota de água e uma pitada de poeira"
+    },
+    "duracao": "Concentração, até 10 minutos",
+    "concentracao": true,
+    "descricao": "Até o fim da magia, você controla qualquer corpo de água dentro da área que você escolher, que é um cubo de 30 metros quadrados. Você pode escolher dentre quaisquer dos efeitos seguintes, quando você conjurar essa magia. Com uma ação no seu turno, você pode repetir o mesmo efeito ou escolher um diferente.\nInundação. Você faz com que o nível da água de toda área afetada suba até 6 metros. Se a área incluir uma margem, a inundação ira transbordar para a terra seca. Se você escolher uma área em um extenso corpo de água, ao invés disso, você cria uma onda com 6 metros de altura que irá de um lado ao outro da área e então desaba. Qualquer veículo Enorme ou menor no caminho da onda será carregado por ela até o outro lado. Qualquer veículo Enorme ou menor atingido pela onda tem uma chance de 25 por cento de emborcar.\nO nível da água se mantem elevado até a magia acabar ou você escolher um efeito diferente. Se esse efeito produzir uma onda, a onda se repete no início do seu próximo turno enquanto o efeito de inundação durar.\nDividir Água. Você faz com que a água na área se divida e crie uma trincheira. A trincheira se estende por toda área da magia e a água separada forma uma parede de cada lado. A trincheira permanece até a magia acabar ou você escolher um efeito diferente. A água, então, lentamente preenche a trincheira ao longo do curso da próxima rodada até o nível normal da água ser restaurado.\nRedirecionar Fluxo. Você faz com que o fluxo da água na área se mova na direção que você escolher, mesmo que a água tenha que fluir através de obstáculos, subir muros ou em outra direção improvável. A água na área se move na direção ordenada, mas uma vez que tenha se movido além da área da magia, ela conclui seu fluxo baseado nas condições do terreno. A água continua a se mover na direção que você escolheu até a magia acabar ou você escolher um efeito diferente.\nRedemoinho. Esse efeito requer um corpo de água de, pelo menos, 15 metros quadrados e 7,5 metros de profundidade. Você faz com que um redemoinho se forme no centro da área. O redemoinho forma um vórtice com 1,5 metro de largura na base, chegando a 15 metros de largura no topo e 7,5 metros de altura. Qualquer criatura ou objeto na água a até 7,5 metros do vórtice é puxado 3 metros na direção dele. Uma criatura pode tentar nadar para longe do vórtice com um teste de Força (Atletismo) contra a CD da magia.\nQuando uma criatura entrar no vórtice pela primeira vez no turno dela ou começar seu turno dentro dele, ela deve realizar um teste de resistência de Força. Se falhar, a criatura sofre 2d8 de dano de concussão e estará presa no vórtice até a magia acabar. Se passar na resistência, a criatura sofre metade do dano e não estará presa no vórtice. Uma criatura presa no vórtice pode usar sua ação para tentar nadar para fora do vórtice como descrito acima, mas terá desvantagem no teste de Força (Atletismo) para fazer isso.\nA primeira vez a cada turno que um objeto entrar no vórtice, o objeto sofre 2d8 de dano de concussão; esse dano se repete a cada rodada que ele permanecer no vórtice."
+  },
+  "controlar_o_clima": {
+    "nome": "Controlar o Clima",
+    "nivel": 8,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Clérigo",
+      "Druida",
+      "Mago"
+    ],
+    "tempo_conjuracao": "10 minutos",
+    "alcance": "Pessoal (7,5 quilômetros de raio)",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "incenso aceso e pedaços de terra e madeira misturados em água"
+    },
+    "duracao": "Concentração, até 8 horas",
+    "concentracao": true,
+    "descricao": "Você toma controle do clima numa área de 7,5 quilômetros de você pela duração. Você deve estar ao ar livre para conjurar essa magia. Se mover para um lugar onde você não tenha uma visão clara do céu termina a magia prematuramente.\nQuando você conjurar essa magia, você muda as condições climáticas atuais, que são determinadas pelo Mestre baseado no ambiente e estação. Você pode mudar a precipitação, temperatura e vento. Leva 1d4 x 10 minutos para as novas condições fazerem efeito. Quando a magia terminar, o clima, gradualmente, volta ao normal.\nQuando você altera as condições climáticas, encontre a condição atual nas tabelas a seguir e mude em um estágio, para cima ou para baixo. Quando mudar o vento, você pode mudar a direção do mesmo.\n[Tabelas de precipitação, temperatura e vento]"
+  },
+  "convocar_familiar": {
+    "nome": "Convocar Familiar",
+    "nivel": 1,
+    "escola": "Conjuração",
+    "ritual": true,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 hora",
+    "alcance": "3 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "carvão, incenso e ervas no valor de 10 po, que devem ser consumidos pelo fogo em um braseiro de bronze"
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você adquire os serviços de uma familiar, um espírito que toma a forma de um animal, à sua escolha: aranha, caranguejo, cavalo marinho, coruja, corvo, doninha, gato, falcão, lagarto, morcego, peixe (arenque), polvo, rato, rã (sapo) ou serpente venenosa. Aparecendo em um espaço desocupado dentro do alcance, o familiar tem as mesmas estatísticas da forma escolhida, no entanto, ele é um celestial, corruptor ou fada (à sua escolha) ao invés de uma besta.\nSeu familiar age independentemente de você, mas ele sempre obedece aos seus comandos. Em combate, ele rola sua a própria iniciativa e age no seu próprio turno. Um familiar não pode atacar, mas ele pode realizar outras ações, como de costume.\nQuando um familiar cai a 0 pontos de vida, ele desaparece, não deixando qualquer corpo físico para trás. Ele reaparece depois de você conjurar essa magia novamente.\nEnquanto seu familiar estiver a até 30 metros de você, você pode se comunicar telepaticamente com ele. Além disso, com uma ação, você pode ver através dos olhos do familiar e ouvir através dos ouvidos dele, até o início do seu próximo turno, adquirindo os benefícios de qualquer sentido especial que o familiar possua. Durante esse período, você estará cego e surdo em relação aos seus próprios sentidos.\nCom uma ação, você pode, temporariamente, dispensar seu familiar. Ele desaparece dentro de uma bolsa dimensional onde ele aguarda sua convocação. Alternativamente, você pode dispensa-lo para sempre. Com uma ação, enquanto ele estiver temporariamente dispensado, você pode fazê-lo reaparecer em qualquer espaço desocupado a até 9 metros de você.\nVocê não pode ter mais de um familiar por vez. Se você conjurar essa magia enquanto já tiver um familiar, ao invés disso, você faz seu familiar existente adotar uma nova forma. Escolha uma das formas da lista acima. Seu familiar se transforma na criatura escolhida.\nFinalmente, quando você conjura uma magia com alcance de toque, seu familiar pode transmitir a magia, como se ele tivesse conjurado ela. Seu familiar precisa estar a até 30 metros de você e deve usar a reação dele para transmitir a magia quando você a conjurar. Se a magia necessitar de uma jogada de ataque, você usa seu modificador de ataque para essa jogada."
+  },
+  "convocar_montaria": {
+    "nome": "Convocar Montaria",
+    "nivel": 2,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Paladino"
+    ],
+    "tempo_conjuracao": "10 minutos",
+    "alcance": "9 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você convoca um espírito que assume a forma de uma montaria excepcionalmente inteligente, forte e leal, criando uma ligação duradoura com ela. Aparecendo em um espaço desocupado dentro do alcance, a montaria adquire a forma que você escolher, como um cavalo de guerra, um pônei, um camelo, um alce ou um mastim. (Seu Mestre pode permitir outros animais para serem convocados como montarias.) A montaria tem as estatísticas da forma escolhida, no entanto, ele é um celestial, corruptor ou fada (à sua escolha) ao invés do seu tipo normal. Além disso, se sua montaria tiver Inteligência 5 ou menor, a Inteligência dela se torna 6 e ela ganha a capacidade de compreender um idioma, à sua escolha, que você fala.\nSua montaria serve tanto para cavalgar quando para o combate e você tem uma ligação instintiva com ela que permite a vocês lutarem como uma unidade singular. Enquanto estiver montado na sua montaria, você pode fazer com que qualquer magia que você conjure que tenha alcance pessoal, também afete a sua montaria.\nQuando a montaria cair a 0 pontos de vida, ela desaparece, não deixando qualquer corpo físico para trás. Você também pode dispensar sua montaria a qualquer momento, com uma ação, fazendo-a desaparecer. Em ambos os casos, conjurar essa magia novamente convocará a mesma montaria, restaurando-a ao seu máximo de pontos de vida.\nEnquanto sua montaria estiver a até 1,5 quilômetro de você, você pode se comunicar telepaticamente com ela.\nVocê não pode ter mais de uma montaria ligado por essa magia por vez. Com uma ação, você pode liberar a montaria da ligação a qualquer momento, fazendo-a desaparecer."
+  },
+  "convocar_relampagos": {
+    "nome": "Convocar Relâmpagos",
+    "nivel": 3,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "36 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Concentração, até 10 minutos",
+    "concentracao": true,
+    "descricao": "Uma nuvem tempestuosa aparece em formato cilíndrico com 3 metros de altura e 18 metros de raio, centrada num ponto que você possa ver, 30 metros acima de você. A magia falha se você não puder ver um ponto no ar em que a nuvem possa aparecer (por exemplo, se você estiver em uma sala que não possa comportar a nuvem).\nQuando você conjurar a magia, escolha um ponto que você possa ver dentro do alcance. Um raio de eletricidade é disparado da nuvem no ponto. Cada criatura a 1,5 metro desse ponto deve realizar um teste de resistência de Destreza. Uma criatura sofre 3d10 de dano elétrico se falhar no teste, ou metade desse dano se passar. Em cada um dos seus turnos, até a magia acabar, você pode usar sua ação para convocar um relâmpago dessa forma novamente, afetando o mesmo ponto ou um diferente.\nSe você estiver a céu aberto em condições tempestuosas quando conjurar essa magia, a magia lhe dá controle sobre a tempestade existente ao invés de criar uma nova. Sob tais condições, o dano da magia aumenta em 1d10.\nEm Níveis Superiores. Se você conjurar essa magia usando um espaço de magia de 4° nível ou superior, o dano aumenta em 1d10 para cada nível do espaço acima do 3°."
+  },
+  "coroa_da_loucura": {
+    "nome": "Coroa da Loucura",
+    "nivel": 2,
+    "escola": "Encantamento",
+    "ritual": false,
+    "classes": [
+      "Bardo",
+      "Bruxo",
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "36 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Um humanoide, à sua escolha, que você possa ver dentro do alcance, deve ser bem sucedido num teste de resistência de Sabedoria ou ficará enfeitiçado por você pela duração. Enquanto o alvo estiver enfeitiçado dessa forma, uma coroa retorcida de ferro denteado aparece na cabeça dele e a loucura brilha em seus olhos.\nA criatura enfeitiçada deve usar sua ação antes de se mover, em cada um dos turnos dela, para realizar um ataque corpo-a-corpo contra uma criatura, diferente de si mesma, que você escolher mentalmente.\nO alvo pode agir normalmente no turno dele se você não escolher uma criatura ou se você não estiver dentro do alcance.\nNos seus turnos subsequentes, você deve usar sua ação para manter o controle sobre o alvo, ou a magia termina. Igualmente, o alvo pode realizar um teste de resistência de Sabedoria no final de cada um dos turnos dele. Se obtiver sucesso, a magia termina."
+  },
+  "cordao_de_flechas": {
+    "nome": "Cordão de Flechas",
+    "nivel": 2,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Patrulheiro"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "1,5 metro",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "quatro ou mais flechas ou virotes"
+    },
+    "duracao": "8 horas",
+    "concentracao": false,
+    "descricao": "Você enfinca quatro munições não-mágicas – flechas ou virotes de besta – no solo dentro do alcance e conjura magia neles para proteger uma área. Até a magia acabar, sempre que uma criatura diferente de você se aproximar a 9 metros das munições pela primeira vez em um turno ou terminar seu turno na área, uma das munições voa para atingi-la. A criatura deve ser bem sucedida num teste de resistência de Destreza ou sofrerá 1d6 de dano perfurante. A munição, então, é destruída. A magia termina quando não restar nenhuma munição.\nQuando você conjurar essa magia, você pode designar quaisquer criaturas, à sua escolha, e a magia ignora-as.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 3° nível ou superior, a quantidade de munições que você pode afetar aumenta em dois para cada nível do espaço acima do 2°."
+  },
+  "corrente_de_relampagos": {
+    "nome": "Corrente de Relâmpagos",
+    "nivel": 6,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "45 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um pouco de pelo; um pedaço de âmbar, vidro ou um bastão de cristal; e três pinos de prata"
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você cria um raio elétrico que atinge um alvo, à sua escolha, que você possa ver dentro do alcance. Três raios saltam do alvo para até três outros alvos, cada um a não mais de 9 metros do alvo primário. Um alvo pode ser uma criatura ou um objeto e só pode ser alvo de um único desses raios.\nUm alvo deve realizar um teste de resistência de Destreza. O alvo sofre 10d8 de dano elétrico se falhar no teste ou metade desse dano se for bem sucedido.\nEm Níveis Superiores. Se você conjurar essa magia usando um espaço de magia de 7° nível ou superior, um raio adicional salta do alvo primário para outro alvo para cada nível do espaço acima do 6°."
+  },
+  "crescer_espinhos": {
+    "nome": "Crescer Espinhos",
+    "nivel": 2,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Druida",
+      "Patrulheiro"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "45 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "sete espinhos afiados ou sete gravetos, todos com uma ponta afiada"
+    },
+    "duracao": "Concentração, até 10 minutos",
+    "concentracao": true,
+    "descricao": "O solo num raio de 6 metros, centrado num ponto dentro do alcance, se retorce e brotam cavilhas rígidas e espinhos. A área se torna terreno difícil pela duração. Quando uma criatura entrar ou se mover dentro da área, ela sofrerá 2d4 de dano perfurante para cada 1,5 metro que ela atravessar.\nA transformação do terreno é camuflada para parecer natural. Qualquer criatura que não puder ver a área no momento que a magia for conjurada, deve realizar um teste de Sabedoria (Percepção) contra a CD da magia para reconhecer o terreno como perigoso, antes de adentra-lo."
+  },
+  "criacao": {
+    "nome": "Criação",
+    "nivel": 5,
+    "escola": "Ilusão",
+    "ritual": false,
+    "classes": [
+      "Feiticeiro",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 minuto",
+    "alcance": "9 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um pequeno pedaço de material do mesmo tipo do item que você planeja criar"
+    },
+    "duracao": "Especial",
+    "concentracao": false,
+    "descricao": "Você puxa mechas de matéria sombria da Umbra para criar objetos inanimados de matéria vegetal dentro do alcance: bens finos, cordas, madeira ou algo similar. Você também pode usar a magia para criar objetos minerais como pedra, cristal ou metal. O objeto criado não pode ser maior que um cubo de 1,5 metro e o objeto deve ser de um formado e material que você já tenha visto antes.\nA duração depende do material do objeto. Se o objeto for composto por diversos materiais, use o de menor duração.\n[Tabela de material e duração]\nUsar qualquer material criado por essa magia como componente material de outra magia faz com que a magia falhe.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 6° nível ou superior, o tamanho do cubo aumenta em 1,5 metro para cada nível do espaço de magia acima do 5°."
+  },
+  "criar_alimentos": {
+    "nome": "Criar Alimentos",
+    "nivel": 3,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Clérigo",
+      "Paladino"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "9 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você cria 25 quilos de comida e 100 litros de água no solo ou em um recipiente dentro do alcance, suficiente para sustentar até quinze humanoide ou cinco montarias por 24 horas. A comida é insossa, porém, nutritiva e estraga se não for consumida após 24 horas. A água é limpa e não fica ruim."
+  },
+  "criar_chamas": {
+    "nome": "Criar Chamas",
+    "nivel": 0,
+    "escola": "Conjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Pessoal",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "10 minutos",
+    "concentracao": false,
+    "descricao": "Uma chama tremulante aparece na sua mão. A chama permanece ai pela duração e não machuca nem você nem seu equipamento. A chama emite luz plena num raio de 3 metros e penumbra por 3 metros adicionais. A magia acaba se você dissipa-la usando uma ação ou se conjura-la novamente.\nVocê pode, também, atacar com a chama, no entanto, fazer isso acaba com a magia. Quando você conjura essa magia ou com uma ação em um turno posterior, você pode arremessar a chama numa criatura a até 9 metros de você. Faça um ataque à distância com magia. Se atingir, o alvo sofre 1d8 de dano de fogo.\nO dano dessa magia aumenta em 1d8 quando você alcança o 5° nível (2d8), 11° nível (3d8) e 17° nível (4d8)."
+  },
+  "criar_mortos_vivos": {
+    "nome": "Criar Mortos-Vivos",
+    "nivel": 6,
+    "escola": "Necromancia",
+    "ritual": false,
+    "classes": [
+      "Bruxo",
+      "Clérigo",
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 minuto",
+    "alcance": "3 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um pote de barro cheio de terra de sepultura, um pote de barro cheio de água salobra, e uma ônix negra no valor de 150 po, para cada corpo"
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você só pode conjurar essa magia durante a noite. Escolha até três corpos de humanoides Médios ou Pequenos dentro do alcance. Cada corpo se torna um carniçal sob seu controle. (O Mestre tem as estatísticas de jogo das criaturas.)\nCom uma ação bônus, em cada um dos seus turnos, você pode comandar mentalmente qualquer criatura que você animou com essa magia, se a criatura estiver a até 36 metros de você (se você controla diversas criaturas, você pode comandar qualquer uma ou todas elas ao mesmo tempo, emitindo o mesmo comando para cada uma). Você decide qual ação a criatura irá fazer e para onde ela irá se mover durante o próximo turno dela, ou você pode emitir um comando geral, como para guardar uma câmara ou corredor especifico. Se você não der nenhum comando, as criaturas apenas se defenderão contra criaturas hostis. Uma vez que receba uma ordem, a criatura continuará a segui-la até a tarefa estar concluída.\nA criatura fica sob seu controle por 24 horas, depois disso ela para de obedecer aos seus comandos. Para manter o controle da criatura por mais 24 horas, você deve conjurar essa magia na criatura novamente, antes das 24 horas atuais terminarem. Esse uso da magia recupera seu controle sobre até três criaturas que você tenha animado com essa magia, ao invés de animar novas.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 7° nível, você pode animar ou recuperar o controle de quatro carniçais. Quando você conjura essa magia usando um espaço de magia de 8° nível, você pode animar ou recuperar o controle de cinco carniçais ou dois lívidos ou aparições. Quando você conjurar essa magia usando um espaço de magia de 9° nível, você pode animar ou recuperar o controle de seis carniçais, três lívidos ou aparições ou duas múmias."
+  },
+  "criar_ou_destruir_agua": {
+    "nome": "Criar ou Destruir Água",
+    "nivel": 1,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Clérigo",
+      "Druida"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "9 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "uma gota de água se estiver criando ou alguns grãos de areia se estiver destruindo"
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Você pode tanto criar quanto destruir água.\nCriar Água. Você cria 30 litros de água limpa dentro do alcance, em um recipiente aberto. Alternativamente, a água pode cair como chuva em um cubo de 9 metros dentro do alcance, extinguindo chamas expostas na área.\nDestruir Água. Você destrói até 30 litros de água de um recipiente aberto dentro do alcance. Alternativamente, você pode destruir um nevoeiro em um cubo de 9 metros dentro do alcance.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 2° nível ou superior, você pode criar ou destruir 30 litros de água adicionais, ou o tamanho do cubo aumenta em 1,5 metro, para cada nível do espaço acima do 1°."
+  },
+  "criar_passagem": {
+    "nome": "Criar Passagem",
+    "nivel": 5,
+    "escola": "Transmutação",
+    "ritual": false,
+    "classes": [
+      "Mago"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "9 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "algumas sementes de gergelim"
+    },
+    "duracao": "1 hora",
+    "concentracao": false,
+    "descricao": "Uma passagem aparece em um ponto, à sua escolha, que você possa ver em uma superfície de madeira, gesso ou rocha (como um muro, um teto ou um piso) dentro do alcance e permanece pela duração. Você escolhe as dimensões da passagem: até 1,5 metro de largura, 2,10 de altura e 6 metros de profundidade. A passagem não provoca instabilidade na estrutura ao seu redor.\nQuando a abertura desaparecer, qualquer criatura ou objeto que ainda estiver dentro da passagem criada pela magia é ejetada em segurança para o espaço desocupado mais próximo da superfície onde a magia foi conjurada."
+  },
+  "cupula_antivida": {
+    "nome": "Cúpula Antivida",
+    "nivel": 5,
+    "escola": "Abjuração",
+    "ritual": false,
+    "classes": [
+      "Druida"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Pessoal (3 metros de raio)",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Concentração, até 1 hora",
+    "concentracao": true,
+    "descricao": "Uma barreira cintilante se estende de você até 3 metros de raio, e se move com você, permanecendo centrada em você e restringindo criaturas diferentes de mortos-vivos e constructos. A barreira mantem-se pela duração.\nA barreira previna uma criatura afetada de atravessa-la ou alcançar através dela. Uma criatura afetada pode conjurar magias ou realizar ataques à distância ou ataques com armas de haste através da barreira.\nSe você se mover forçando uma criatura afetada a atravessar a barreira, a magia termina."
+  },
+  "cura_completa": {
+    "nome": "Cura Completa",
+    "nivel": 6,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo",
+      "Druida"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Escolha uma criatura que você possa ver, dentro do alcance. Um surto de energia positiva banha a criatura, fazendo-a recuperar 70 pontos de vida. Essa magia também acaba com efeitos de cegueira, surdez e qualquer doença que estejam afetando o alvo. Essa magia não tem efeito em constructos ou mortos-vivos.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 7° nível ou superior, a quantidade de cura aumenta em 10 para cada nível do espaço acima do 6°."
+  },
+  "cura_completa_em_massa": {
+    "nome": "Cura Completa em Massa",
+    "nivel": 9,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Clérigo"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Uma inundação de energia curativa emerge de você para as criaturas feridas ao seu redor. Você restaura até 700 pontos de vida, divididos, à sua escolha, entre qualquer quantidade de criaturas que você possa ver, dentro do alcance. As criaturas curadas por essa magia também são curadas de todas as doenças e qualquer efeito que as deixou cegas ou surdas. Essa magia não afeta mortos-vivos ou constructos."
+  },
+  "curar_ferimentos": {
+    "nome": "Curar Ferimentos",
+    "nivel": 1,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Bardo",
+      "Clérigo",
+      "Druida",
+      "Paladino",
+      "Patrulheiro"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Toque",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Uma criatura que você tocar recupera uma quantidade de pontos de vida igual a 1d8 + seu modificador de habilidade de conjuração. Essa magia não produz efeito em mortos-vivos ou constructos.\nEm Níveis Superiores. Se você conjurar essa magia usando um espaço de magia de 2° nível ou superior, a cura aumenta em 1d8 para cada nível do espaço acima do 1°."
+  },
+  "curar_ferimentos_em_massa": {
+    "nome": "Curar Ferimentos em Massa",
+    "nivel": 5,
+    "escola": "Evocação",
+    "ritual": false,
+    "classes": [
+      "Bardo",
+      "Clérigo",
+      "Druida"
+    ],
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Instantânea",
+    "concentracao": false,
+    "descricao": "Uma onda de energia curativa emerge de um ponto, à sua escolha, dentro do alcance. Escolha até seis criaturas numa esfera de 9 metros de raio, centrada nesse ponto. Cada alvo recupera uma quantidade de pontos de vida igual a 3d8 + seu modificador de habilidade de conjuração. A magia não afeta mortos-vivos ou constructos.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 6° nível ou superior, a cura aumenta em 1d8 para cada nível do espaço acima do 5°."
+  }
+}

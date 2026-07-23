@@ -1,0 +1,405 @@
+{
+  "id": "bruxo",
+  "nome": "Bruxo",
+  "fonte": "Livro do Jogador",
+  "descricao": "Um desbravador do conhecimento que extrai sua magia de um pacto feito com seres misteriosos e entidades transcendentais.",
+  "dado_de_vida": 8,
+  "habilidades_primarias": [
+    "Carisma"
+  ],
+  "testes_de_resistencia": [
+    "Sabedoria",
+    "Carisma"
+  ],
+  "proficiencias": {
+    "armaduras": [
+      "Armaduras leves"
+    ],
+    "armas": [
+      "Armas simples"
+    ],
+    "ferramentas": [],
+    "pericias": {
+      "escolhas": 2,
+      "opcoes": [
+        "Arcanismo",
+        "Enganação",
+        "História",
+        "Intimidação",
+        "Investigação",
+        "Natureza",
+        "Religião"
+      ]
+    }
+  },
+  "equipamento_inicial": [
+    {
+      "grupo": 1,
+      "escolha": true,
+      "opcoes": [
+        {
+          "letra": "a",
+          "descricao": "uma besta leve e 20 virotes"
+        },
+        {
+          "letra": "b",
+          "descricao": "qualquer arma simples"
+        }
+      ]
+    },
+    {
+      "grupo": 2,
+      "escolha": true,
+      "opcoes": [
+        {
+          "letra": "a",
+          "descricao": "uma bolsa de componentes"
+        },
+        {
+          "letra": "b",
+          "descricao": "um foco arcano"
+        }
+      ]
+    },
+    {
+      "grupo": 3,
+      "escolha": true,
+      "opcoes": [
+        {
+          "letra": "a",
+          "descricao": "um pacote de estudioso"
+        },
+        {
+          "letra": "b",
+          "descricao": "um pacote de explorador"
+        }
+      ]
+    },
+    {
+      "grupo": 4,
+      "escolha": false,
+      "opcoes": [
+        {
+          "letra": null,
+          "descricao": "Armadura de couro, qualquer arma simples e duas adagas"
+        }
+      ]
+    }
+  ],
+  "caracteristicas_de_classe": [
+    {
+      "nivel": 1,
+      "nome": "Patrono Transcendental",
+      "descricao": "Você conclui uma barganha com um ser transcendental que lhe confere traços e uma lista de magias expandida."
+    },
+    {
+      "nivel": 1,
+      "nome": "Magia de Pacto",
+      "descricao": "A magia outorgada a você por seu patrono. Diferente de outras classes, seus espaços de magia são todos do mesmo nível (o mais alto disponível para você) e se recuperam em descansos curtos ou longos."
+    },
+    {
+      "nivel": 2,
+      "nome": "Invocações Místicas",
+      "descricao": "Fragmentos de conhecimento proibido que lhe infundem com habilidades mágicas permanentes ou conjurações à vontade."
+    },
+    {
+      "nivel": 3,
+      "nome": "Dádiva do Pacto",
+      "descricao": "Seu patrono lhe confere um dom por seus leais serviços (Corrente, Lâmina ou Tomo)."
+    },
+    {
+      "nivel": 11,
+      "nome": "Arcana Mística",
+      "descricao": "Você aprende um segredo mágico (magia de 6º nível) que pode ser conjurada uma vez sem gastar espaço de magia, recarregando em descanso longo. Ganha arcanas de 7º, 8º e 9º nos níveis 13, 15 e 17."
+    },
+    {
+      "nivel": 20,
+      "nome": "Mestre Místico",
+      "descricao": "Gaste 1 minuto suplicando ao seu patrono para recuperar todos os espaços de magia gastos da característica Magia de Pacto (1/descanso longo)."
+    },
+    {
+      "nivel": 4,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 8,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 12,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 16,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 19,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    }
+  ],
+  "conjuracao": {
+    "possui_magia": true,
+    "atributo_conjuracao": "Carisma",
+    "tipo_conjuracao": "Magia de Pacto (Espaços de nível único, recupera em descanso curto)",
+    "truques_iniciais": 2,
+    "magias_iniciais": 2,
+    "progressao_por_nivel": [
+      { "nivel": 1, "truques": 2, "magias_conhecidas": 2, "espacos_pacto": 1, "circulo_pacto": 1, "invocacoes": 0 },
+      { "nivel": 2, "truques": 2, "magias_conhecidas": 3, "espacos_pacto": 2, "circulo_pacto": 1, "invocacoes": 2 },
+      { "nivel": 3, "truques": 2, "magias_conhecidas": 4, "espacos_pacto": 2, "circulo_pacto": 2, "invocacoes": 2 },
+      { "nivel": 4, "truques": 3, "magias_conhecidas": 5, "espacos_pacto": 2, "circulo_pacto": 2, "invocacoes": 3 },
+      { "nivel": 5, "truques": 3, "magias_conhecidas": 6, "espacos_pacto": 2, "circulo_pacto": 3, "invocacoes": 3 },
+      { "nivel": 6, "truques": 3, "magias_conhecidas": 7, "espacos_pacto": 2, "circulo_pacto": 3, "invocacoes": 4 },
+      { "nivel": 7, "truques": 3, "magias_conhecidas": 8, "espacos_pacto": 2, "circulo_pacto": 4, "invocacoes": 4 },
+      { "nivel": 8, "truques": 3, "magias_conhecidas": 9, "espacos_pacto": 2, "circulo_pacto": 4, "invocacoes": 4 },
+      { "nivel": 9, "truques": 3, "magias_conhecidas": 10, "espacos_pacto": 2, "circulo_pacto": 5, "invocacoes": 5 },
+      { "nivel": 10, "truques": 4, "magias_conhecidas": 10, "espacos_pacto": 2, "circulo_pacto": 5, "invocacoes": 5 },
+      { "nivel": 11, "truques": 4, "magias_conhecidas": 11, "espacos_pacto": 3, "circulo_pacto": 5, "invocacoes": 5 },
+      { "nivel": 12, "truques": 4, "magias_conhecidas": 11, "espacos_pacto": 3, "circulo_pacto": 5, "invocacoes": 6 },
+      { "nivel": 13, "truques": 4, "magias_conhecidas": 12, "espacos_pacto": 3, "circulo_pacto": 5, "invocacoes": 6 },
+      { "nivel": 14, "truques": 4, "magias_conhecidas": 12, "espacos_pacto": 3, "circulo_pacto": 5, "invocacoes": 6 },
+      { "nivel": 15, "truques": 4, "magias_conhecidas": 13, "espacos_pacto": 3, "circulo_pacto": 5, "invocacoes": 7 },
+      { "nivel": 16, "truques": 4, "magias_conhecidas": 13, "espacos_pacto": 3, "circulo_pacto": 5, "invocacoes": 7 },
+      { "nivel": 17, "truques": 4, "magias_conhecidas": 14, "espacos_pacto": 4, "circulo_pacto": 5, "invocacoes": 7 },
+      { "nivel": 18, "truques": 4, "magias_conhecidas": 14, "espacos_pacto": 4, "circulo_pacto": 5, "invocacoes": 8 },
+      { "nivel": 19, "truques": 4, "magias_conhecidas": 15, "espacos_pacto": 4, "circulo_pacto": 5, "invocacoes": 8 },
+      { "nivel": 20, "truques": 4, "magias_conhecidas": 15, "espacos_pacto": 4, "circulo_pacto": 5, "invocacoes": 8 }
+    ]
+  },
+  "recursos_exclusivos": [
+    {
+      "id_recurso": "dadivas_do_pacto",
+      "nome": "Dádiva do Pacto",
+      "descricao": "Dom concedido pelo patrono ao bruxo por seus leais serviços.",
+      "opcoes": [
+        {
+          "id": "pacto_da_corrente",
+          "nome": "Pacto da Corrente",
+          "nivel_minimo": null,
+          "requisito_extra": null,
+          "descricao": "Aprende a magia 'convocar familiar' como ritual. Permite formas especiais (diabrete, pseudodragão, quasit ou sprite) e permite que o familiar ataque no seu lugar."
+        },
+        {
+          "id": "pacto_da_lamina",
+          "nome": "Pacto da Lâmina",
+          "nivel_minimo": null,
+          "requisito_extra": null,
+          "descricao": "Use sua ação para criar uma arma mágica de pacto em sua mão. Você é proficiente com ela. Pode transformar uma arma mágica real em sua arma de pacto com um ritual."
+        },
+        {
+          "id": "pacto_do_tomo",
+          "nome": "Pacto do Tomo",
+          "nivel_minimo": null,
+          "requisito_extra": null,
+          "descricao": "Ganha um Livro das Sombras com três truques de qualquer classe, que você pode conjurar à vontade. Eles contam como magias de bruxo para você."
+        }
+      ]
+    },
+    {
+      "id_recurso": "invocacoes_misticas",
+      "nome": "Invocações Místicas",
+      "descricao": "Fragmentos de conhecimento proibido que infundem habilidades mágicas permanentes ou conjurações à vontade.",
+      "opcoes": [
+        "Armadura de Sombras",
+        "Correntes de Cárceri",
+        "Encharcar a Mente",
+        "Escultor de Carne",
+        "Explosão Agonizante",
+        "Explosão Repulsiva",
+        "Idioma Bestial",
+        "Influência Enganadora",
+        "Lacaios do Caos",
+        "Lâmina Sedenta",
+        "Lança Mística",
+        "Larápio dos Cinco Destinos",
+        "Livro de Segredos Antigos",
+        "Máscara das Muitas Faces",
+        "Mestre das Infindáveis Formas",
+        "Olhar de Duas Mentes",
+        "Olhos do Guardião das Runas",
+        "Palavra Terrível",
+        "Passo Ascendente",
+        "Salto Transcendental",
+        "Sinal de Mau Agouro",
+        "Sorvedor de Vida",
+        "Sussurros da Sepultura",
+        "Sussurros Sedutores",
+        "Uno com as Sombras",
+        "Vigor Abissal",
+        "Visão da Bruxa",
+        "Visão Diabólica",
+        "Visão Mística",
+        "Visões de Reinos Distantes",
+        "Visões nas Brumas",
+        "Voz do Mestre das Correntes"
+      ]
+    }
+  ],
+  "subclasses": [
+    {
+      "id": "arquifada",
+      "nome": "A Arquifada",
+      "descricao": "Um senhor ou senhora das fadas cujos motivos envolvem sedução, poder feérico e resolução de desavenças antigas.",
+      "magias_de_subclasse": {
+        "possui": true,
+        "tipo": "Expandida",
+        "lista_por_nivel": {
+          "1": [
+            "fogo das fadas",
+            "sono"
+          ],
+          "2": [
+            "acalmar emoções",
+            "força fantasmagórica"
+          ],
+          "3": [
+            "piscar",
+            "ampliar plantas"
+          ],
+          "4": [
+            "dominar besta",
+            "invisibilidade maior"
+          ],
+          "5": [
+            "dominar pessoa",
+            "similaridade"
+          ]
+        }
+      },
+      "caracteristicas": [
+        {
+          "nivel": 1,
+          "nome": "Presença Feérica",
+          "descricao": "Com uma ação, criaturas num cubo de 3m devem fazer teste de Sabedoria ou ficarão enfeitiçadas ou amedrontadas até o próximo turno."
+        },
+        {
+          "nivel": 6,
+          "nome": "Névoa de Fuga",
+          "descricao": "Ao sofrer dano, use a reação para ficar invisível e teleportar até 18 metros."
+        },
+        {
+          "nivel": 10,
+          "nome": "Defesa Sedutora",
+          "descricao": "Imune a ser enfeitiçado. Pode usar reação para reverter o encanto de volta a quem tentou enfeitiçá-lo."
+        },
+        {
+          "nivel": 14,
+          "nome": "Delírio Sombrio",
+          "descricao": "Mergulhe uma criatura em um reino ilusório (teste de Sabedoria). Fica enfeitiçada/amedrontada e só vê a ilusão por 1 minuto."
+        }
+      ]
+    },
+    {
+      "id": "corruptor",
+      "nome": "O Corruptor",
+      "descricao": "Um pacto com um ser dos planos inferiores, como lordes demônios ou arquidiabos, focados em corrupção, destruição e fogo.",
+      "magias_de_subclasse": {
+        "possui": true,
+        "tipo": "Expandida",
+        "lista_por_nivel": {
+          "1": [
+            "mãos flamejantes",
+            "comando"
+          ],
+          "2": [
+            "cegueira/surdez",
+            "raio ardente"
+          ],
+          "3": [
+            "bola de fogo",
+            "névoa fétida"
+          ],
+          "4": [
+            "escudo de fogo",
+            "muralha de fogo"
+          ],
+          "5": [
+            "coluna de chamas",
+            "consagrar"
+          ]
+        }
+      },
+      "caracteristicas": [
+        {
+          "nivel": 1,
+          "nome": "Bênção do Obscuro",
+          "descricao": "Ao reduzir um inimigo a 0 PV, ganha PV temporários igual ao modificador de Car + nível de bruxo."
+        },
+        {
+          "nivel": 6,
+          "nome": "Sorte do Próprio Obscuro",
+          "descricao": "Adiciona 1d10 a um teste de habilidade ou resistência."
+        },
+        {
+          "nivel": 10,
+          "nome": "Resistência Demoníaca",
+          "descricao": "Escolha um tipo de dano após descanso curto/longo para ganhar resistência (armas mágicas e de prata ignoram)."
+        },
+        {
+          "nivel": 14,
+          "nome": "Lançar no Inferno",
+          "descricao": "Ao acertar um ataque, transporta o alvo para os planos inferiores. Ele volta no fim do turno sofrendo 10d10 de dano psíquico."
+        }
+      ]
+    },
+    {
+      "id": "grande_antigo",
+      "nome": "O Grande Antigo",
+      "descricao": "Entidades misteriosas, alienígenas e incomensuráveis (como Cthulhu), cujos segredos garantem poderes mentais aberrantes.",
+      "magias_de_subclasse": {
+        "possui": true,
+        "tipo": "Expandida",
+        "lista_por_nivel": {
+          "1": [
+            "sussurros dissonantes",
+            "riso histérico de Tasha"
+          ],
+          "2": [
+            "detectar pensamentos",
+            "força fantasmagórica"
+          ],
+          "3": [
+            "clarividência",
+            "enviar mensagem"
+          ],
+          "4": [
+            "dominar besta",
+            "tentáculos negros de Evard"
+          ],
+          "5": [
+            "dominar pessoa",
+            "telecinésia"
+          ]
+        }
+      },
+      "caracteristicas": [
+        {
+          "nivel": 1,
+          "nome": "Despertar a Mente",
+          "descricao": "Comunicação telepática com criaturas visíveis a até 18 metros."
+        },
+        {
+          "nivel": 6,
+          "nome": "Proteção Entrópica",
+          "descricao": "Usa reação para impor desvantagem em um ataque contra você. Se errar, seu próximo ataque contra ele tem vantagem."
+        },
+        {
+          "nivel": 10,
+          "nome": "Escudo de Pensamentos",
+          "descricao": "Pensamentos imunes a leitura. Resistência a dano psíquico. Quem causar dano psíquico a você sofre a mesma quantia."
+        },
+        {
+          "nivel": 14,
+          "nome": "Criar Lacaio",
+          "descricao": "Toque um humanoide incapacitado para enfeitiçá-lo permanentemente até ser quebrado por 'remover maldição'."
+        }
+      ]
+    }
+  ]
+}

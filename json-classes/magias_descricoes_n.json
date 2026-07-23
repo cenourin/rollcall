@@ -1,0 +1,148 @@
+{
+  "nevasca": {
+    "nome": "Nevasca",
+    "nivel": 3,
+    "escola": "Conjuração",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "45 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um punhado de poeira e algumas gotas de água"
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Até a magia acabar, uma chuva congelante e neve caem num cilindro de 6 metros de altura por 12 metros de raio, centrado num ponto, à sua escolha, dentro do alcance. A área é de escuridão densa e, chamas expostas na área são extintas.\nO solo na área é coberto por gelo escorregadio, tornando-o terreno difícil. Quando uma criatura entrar na área da magia pela primeira vez num turno ou começar seu turno nela, ela deve realizar um teste de resistência de Destreza. Se falhar, cairá no chão.\nSe um, criatura estiver se concentrando na área da magia, a criatura deve realizar um teste de resistência de Constituição contra a CD da magia, ou perderá a concentração.",
+    "classes": [
+      "Druida",
+      "Feiticeiro",
+      "Mago"
+    ]
+  },
+  "nevoa_fetida": {
+    "nome": "Névoa Fétida",
+    "nivel": 3,
+    "escola": "Conjuração",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "27 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "um ovo podre ou várias folhas de repolho"
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Você cria uma esfera, de 6 metros de raio, de gás amarelado nauseante, centrada num ponto dentro do alcance. A névoa se espalha, dobrando esquinas, e sua área é de escuridão densa. A névoa perdura no ar pela duração.\nCada criatura que estiver completamente dentro da névoa no início do seu turno deve realizar um teste de resistência de Constituição contra veneno. Se falhar na resistência, a criatura gastará sua ação nesse turno tentando vomitar e cambaleando.\nUm vento moderado (pelo menos 15 quilômetros por hora) dispersará a névoa depois de 4 rodadas. Um vento forte (pelo menos 30 quilômetros por hora) dispersará a névoa após 1 rodada.",
+    "classes": [
+      "Bardo",
+      "Feiticeiro",
+      "Mago"
+    ]
+  },
+  "nevoa_mortal": {
+    "nome": "Névoa Mortal",
+    "nivel": 5,
+    "escola": "Conjuração",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "36 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Concentração, até 10 minutos",
+    "concentracao": true,
+    "descricao": "Você cria uma esfera de nevoeiro venenoso de cor amarelo-esverdeado, com 6 metros de raio, centrado em um ponto, à sua escolha, dentro do alcance. O nevoeiro se espalha, dobrando esquinas. Ele permanece pela duração ou até um vento forte dispersar o nevoeiro, terminando a magia. Sua área é de escuridão densa.\nQuando uma criatura entra na área da magia pela primeira vez no turno dela ou começa seu turno lá, essa criatura deve realizar um teste de resistência de Constituição. A criatura sofre 5d8 de dano de veneno, ou metade desse dano, se passar no teste. As criaturas serão afetadas mesmo se prenderem a respiração ou não precisarem respirar.\nO nevoeiro se afasta 3 metros de você no começo de cada um dos seus turnos, deslizando pela superfície do solo. Os vapores são mais pesados que o ar, mantendo-se nos níveis mais baixos do terreno, até mesmo caindo em aberturas.\nEm Níveis Superiores. Se você conjurar essa magia usando um espaço de magia de 6° nível ou superior, o dano aumenta em 1d8 para cada nível do espaço acima do 5°.",
+    "classes": [
+      "Feiticeiro",
+      "Mago"
+    ]
+  },
+  "nevoa_obscurecente": {
+    "nome": "Névoa Obscurecente",
+    "nivel": 1,
+    "escola": "Conjuração",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "36 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Concentração, até 1 hora",
+    "concentracao": true,
+    "descricao": "Você cria uma esfera de 6 metros de raio de névoa, centrada num ponto, dentro do alcance. A esfera se espalha, dobrando esquinas, e a área dela é de escuridão densa. Ela permanece pela duração ou até um vento moderado ou mais rápido (pelo menos 15 quilômetros por hora) dispersa-la.\nEm Níveis Superiores. Quando você conjurar essa magia usando um espaço de magia de 2° nível ou superior, o raio da névoa aumenta em 6 metros para cada nível do espaço acima do 1°.",
+    "classes": [
+      "Druida",
+      "Feiticeiro",
+      "Mago",
+      "Patrulheiro"
+    ]
+  },
+  "nublar": {
+    "nome": "Nublar",
+    "nivel": 2,
+    "escola": "Ilusão",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "Pessoal",
+    "componentes": {
+      "verbal": true,
+      "somatico": false,
+      "material": null
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Seu corpo se torna turvo, mudando e oscilando para todos que puderem ver você. Pela duração, qualquer criatura terá desvantagem nas jogadas de ataque contra você. Um atacante é imune a esse efeito se não depender de visão, como os que tenham percepção às cegas ou os que puderem ver através de ilusões, como os com visão verdadeira.",
+    "classes": [
+      "Feiticeiro",
+      "Mago"
+    ]
+  },
+  "nuvem_de_adagas": {
+    "nome": "Nuvem de Adagas",
+    "nivel": 2,
+    "escola": "Conjuração",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "18 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": "uma lasca de vidro"
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Você preenche o ar com adagas giratórias num cubo de 1,5 metro quadrado, centrado em m ponto, à sua escolha, dentro do alcance. Uma criatura sofre 4d4 de dano cortante quando entra na área da magia pela primeira vez no turno dela ou começa seu turno na área.\nEm Níveis Superiores. Se você conjurar essa magia usando um espaço de magia de 3° nível ou superior, o dano aumenta em 2d4 para cada nível do espaço acima do 2°.",
+    "classes": [
+      "Bardo",
+      "Bruxo",
+      "Feiticeiro",
+      "Mago"
+    ]
+  },
+  "nuvem_incendiaria": {
+    "nome": "Nuvem Incendiária",
+    "nivel": 8,
+    "escola": "Conjuração",
+    "ritual": false,
+    "tempo_conjuracao": "1 ação",
+    "alcance": "45 metros",
+    "componentes": {
+      "verbal": true,
+      "somatico": true,
+      "material": null
+    },
+    "duracao": "Concentração, até 1 minuto",
+    "concentracao": true,
+    "descricao": "Uma nuvem de fumaça rodopiante que dispara brasas incandescentes aparece numa esfera de 6 metros centrada num ponto, dentro do alcance. A nuvem se espalha, dobrando esquinas, e gera escuridão densa. Ela permanece pela duração ou até que um vento de velocidade moderada ou mais forte (pelo menos 15 quilômetros por hora) a disperse.\nQuando a nuvem aparece, cada criatura deve realizar um teste de resistência de Destreza. Uma criatura sofre 10d8 de dano de fogo se falhar na resistência ou metade desse dano se passar. Uma criatura deve, também, realizar um teste de resistência quando entrar na área da magia pela primeira vez num turno ou terminar seu turno nela.\nA nuvem se afasta 3 metros de você numa direção, que você escolheu, no começo de cada um dos seus turnos.",
+    "classes": [
+      "Feiticeiro",
+      "Mago"
+    ]
+  }
+}

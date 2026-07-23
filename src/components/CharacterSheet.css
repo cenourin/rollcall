@@ -1,0 +1,411 @@
+.character-sheet__header {
+  border-bottom: 2px solid var(--color-primary);
+  padding-bottom: 1rem;
+}
+
+.character-sheet__header h2 {
+  color: var(--color-text);
+}
+
+.character-sheet__name {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.character-sheet__name-edit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+  background: transparent;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.character-sheet__name-edit:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.character-sheet__name-input {
+  font: inherit;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--color-text);
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid var(--color-primary);
+  padding: 0.1rem 1rem 0.1rem 0;
+  min-width: 0;
+  flex: 1 1 220px;
+}
+
+.character-sheet__name-input:focus {
+  outline: none;
+}
+
+.character-sheet__level-hint {
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+.character-sheet__summary {
+  font-size: clamp(0.75rem, 3vw, 0.95rem);
+}
+
+.character-sheet__header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.5rem;
+}
+
+.character-sheet__header-badges {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.level-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+  border: 1px solid var(--color-primary);
+  color: var(--color-primary);
+}
+
+.level-badge__controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15rem;
+  padding-left: 0.3rem;
+  margin-left: 0.1rem;
+  border-left: 1px solid var(--color-border);
+}
+
+.level-badge__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.3rem;
+  height: 1.3rem;
+  border-radius: var(--radius-full);
+  border: none;
+  background: transparent;
+  color: var(--color-primary);
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.level-badge__btn:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--color-primary) 20%, transparent);
+}
+
+.level-badge__btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.character-sheet__save-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+}
+
+.character-sheet__save-status--saved {
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.character-sheet__save-status--error {
+  color: var(--color-danger);
+  border-color: var(--color-danger);
+}
+
+.character-sheet__stats,
+.character-sheet__abilities {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 0.75rem;
+}
+
+.stat-tile {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  transition: transform 0.2s var(--ease-spring);
+}
+
+.stat-tile:hover {
+  transform: translateY(-2px);
+}
+
+.stat-tile__icon {
+  color: var(--color-primary);
+}
+
+.stat-tile__label {
+  font-size: clamp(0.6rem, 2.4vw, 0.75rem);
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.stat-tile__label--wrap {
+  white-space: normal;
+}
+
+.stat-tile__value {
+  /* stats/attributes are explicitly excluded from the display font in identidade-visual.md */
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: clamp(1.05rem, 4.5vw, 1.5rem);
+  color: var(--color-primary);
+  white-space: nowrap;
+}
+
+.stat-tile__value--editable {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* iOS/macOS-style stepper: chevrons stacked in a small bordered pill */
+.ios-stepper__buttons {
+  display: inline-flex;
+  flex-direction: column;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.ios-stepper__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.35rem;
+  height: 1rem;
+  background: var(--color-bg);
+  color: var(--color-primary);
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.ios-stepper__btn:first-child {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.ios-stepper__btn:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--color-primary) 18%, var(--color-bg));
+}
+
+.ios-stepper__btn:active:not(:disabled) {
+  background: color-mix(in srgb, var(--color-primary) 32%, var(--color-bg));
+}
+
+.ios-stepper__btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.ios-stepper__roll {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 6px;
+  border: 1px solid var(--color-border);
+  background: var(--color-bg);
+  color: var(--color-primary);
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.ios-stepper__roll:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--color-primary) 18%, var(--color-bg));
+}
+
+.ios-stepper__roll:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.character-sheet__columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.character-sheet__columns h3,
+.character-sheet section h3 {
+  color: var(--color-text);
+  font-size: 1.1rem;
+}
+
+.character-sheet__section-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* magical/narrative content per identidade-visual.md — lighter text variant for contrast */
+.character-sheet__spells h3 {
+  color: var(--color-magical-text);
+}
+
+.character-sheet__spell-group + .character-sheet__spell-group {
+  margin-top: 1rem;
+}
+
+.spellcasting-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+  cursor: help;
+  width: fit-content;
+}
+
+.spellcasting-summary__item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.spellcasting-summary__label {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.spellcasting-summary__value {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--color-primary);
+}
+
+.proficiency-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.proficiency-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.3rem 0.5rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+}
+
+.proficiency-row--proficient {
+  background: color-mix(in srgb, var(--color-primary) 12%, transparent);
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.proficiency-row__name {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.proficiency-row__icon-slot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  flex-shrink: 0;
+  color: var(--color-primary);
+}
+
+.proficiency-row__value {
+  font-variant-numeric: tabular-nums;
+}
+
+.spell-option--static {
+  cursor: default;
+}
+
+.spell-option--static:hover {
+  border-color: var(--color-border);
+}
+
+@media (max-width: 600px) {
+  .character-sheet__header-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.6rem;
+  }
+
+  .character-sheet__header-badges {
+    width: 100%;
+  }
+
+  .character-sheet__name-input {
+    flex-basis: auto;
+    width: 100%;
+  }
+
+  .character-sheet__stats,
+  .character-sheet__abilities {
+    grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+    gap: 0.5rem;
+  }
+
+  .stat-tile {
+    padding: 0.5rem;
+  }
+
+  .character-sheet__columns {
+    gap: 1rem;
+  }
+
+  .spellcasting-summary {
+    gap: 1rem;
+  }
+}

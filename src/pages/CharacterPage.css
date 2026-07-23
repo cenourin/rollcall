@@ -1,0 +1,20 @@
+.character-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.character-page__status {
+  padding: 2rem;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .character-page {
+    padding: 1.25rem 0.85rem;
+    gap: 1rem;
+  }
+}

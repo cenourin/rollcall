@@ -1,0 +1,413 @@
+{
+  "id": "monge",
+  "nome": "Monge",
+  "fonte": "Livro do Jogador",
+  "descricao": "Mestres nas artes marciais que aproveitam magicamente a energia que flui em seus corpos, o chi, para exceder a capacidade física e criar efeitos extraordinários.",
+  "dado_de_vida": 8,
+  "habilidades_primarias": [
+    "Destreza",
+    "Sabedoria"
+  ],
+  "testes_de_resistencia": [
+    "Força",
+    "Destreza"
+  ],
+  "proficiencias": {
+    "armaduras": [
+      "Nenhuma"
+    ],
+    "armas": [
+      "Armas simples",
+      "Espadas curtas"
+    ],
+    "ferramentas": [
+      "Escolha um tipo de ferramenta de artesão ou um instrumento musical"
+    ],
+    "pericias": {
+      "escolhas": 2,
+      "opcoes": [
+        "Acrobacia",
+        "Atletismo",
+        "Furtividade",
+        "História",
+        "Intuição",
+        "Religião"
+      ]
+    }
+  },
+  "equipamento_inicial": [
+    {
+      "grupo": 1,
+      "escolha": true,
+      "opcoes": [
+        {
+          "letra": "a",
+          "descricao": "uma espada curta"
+        },
+        {
+          "letra": "b",
+          "descricao": "qualquer arma simples"
+        }
+      ]
+    },
+    {
+      "grupo": 2,
+      "escolha": true,
+      "opcoes": [
+        {
+          "letra": "a",
+          "descricao": "um pacote de explorador"
+        },
+        {
+          "letra": "b",
+          "descricao": "um pacote de aventureiro"
+        }
+      ]
+    },
+    {
+      "grupo": 3,
+      "escolha": false,
+      "opcoes": [
+        {
+          "letra": null,
+          "descricao": "10 dardos"
+        }
+      ]
+    }
+  ],
+  "caracteristicas_de_classe": [
+    {
+      "nivel": 1,
+      "nome": "Defesa sem Armadura",
+      "descricao": "Quando você não estiver vestindo nenhuma armadura nem empunhando um escudo, sua CA será 10 + seu modificador de Destreza + seu modificador de Sabedoria."
+    },
+    {
+      "nivel": 1,
+      "nome": "Artes Marciais",
+      "descricao": "Você pode usar Destreza no lugar de Força para ataques e danos com golpes desarmados e armas de monge. O dano desarmado é um d4 (que aumenta com o nível) e você pode realizar um ataque desarmado como ação bônus se usar a ação de Ataque."
+    },
+    {
+      "nivel": 2,
+      "nome": "Chi",
+      "descricao": "Seu treinamento concede pontos de chi (recuperáveis em descanso curto ou longo meditativo). Você pode gastá-los para ativar Rajada de Golpes, Defesa Paciente ou Passo do Vento."
+    },
+    {
+      "nivel": 2,
+      "nome": "Movimento sem Armadura",
+      "descricao": "Seu deslocamento aumenta em 3 metros enquanto não usar armadura ou escudo (o bônus aumenta em níveis superiores). No 9º nível, permite correr em superfícies verticais e líquidos."
+    },
+    {
+      "nivel": 3,
+      "nome": "Tradição Monástica",
+      "descricao": "Você ingressa em uma tradição: Caminho da Mão Aberta, Caminho da Sombra ou Caminho dos Quatro Elementos."
+    },
+    {
+      "nivel": 3,
+      "nome": "Defletir Projéteis",
+      "descricao": "Usa a reação para reduzir o dano de uma arma à distância em 1d10 + mod. Destreza + nível de monge. Se o dano cair a 0, pode apanhar o projétil e gastar 1 ponto de chi para fazer um ataque à distância com ele como parte da reação."
+    },
+    {
+      "nivel": 4,
+      "nome": "Queda Lenta",
+      "descricao": "Usa a reação ao cair para reduzir o dano de queda em um valor igual a cinco vezes seu nível de monge."
+    },
+    {
+      "nivel": 5,
+      "nome": "Ataque Extra",
+      "descricao": "Pode atacar duas vezes sempre que realizar a ação de Ataque."
+    },
+    {
+      "nivel": 5,
+      "nome": "Ataque Atordoante",
+      "descricao": "Gasta 1 ponto de chi ao atingir um ataque corpo-a-corpo para forçar um teste de Constituição. Se o alvo falhar, fica atordoado até o final do seu próximo turno."
+    },
+    {
+      "nivel": 6,
+      "nome": "Golpes de Chi",
+      "descricao": "Seus golpes desarmados contam como armas mágicas para ultrapassar resistência e imunidade a dano não-mágico."
+    },
+    {
+      "nivel": 7,
+      "nome": "Evasão",
+      "descricao": "Em efeitos que permitem teste de Destreza para metade do dano, você não sofre dano se passar e sofre apenas metade se falhar."
+    },
+    {
+      "nivel": 7,
+      "nome": "Mente Tranquila",
+      "descricao": "Você pode usar sua ação para terminar um efeito de amedrontado ou enfeitiçado em si mesmo."
+    },
+    {
+      "nivel": 10,
+      "nome": "Pureza Corporal",
+      "descricao": "Você se torna imune a doenças e venenos."
+    },
+    {
+      "nivel": 13,
+      "nome": "Idiomas do Sol e da Lua",
+      "descricao": "Você compreende todos os idiomas falados e as criaturas que conhecem um idioma podem entender o que você fala."
+    },
+    {
+      "nivel": 14,
+      "nome": "Alma de Diamante",
+      "descricao": "Você ganha proficiência em todos os testes de resistência. Pode gastar 1 ponto de chi para rolar de novo um teste falho."
+    },
+    {
+      "nivel": 15,
+      "nome": "Corpo Atemporal",
+      "descricao": "Você não sofre efeitos da velhice, não pode envelhecer magicamente e não precisa mais comer nem beber."
+    },
+    {
+      "nivel": 18,
+      "nome": "Corpo Vazio",
+      "descricao": "Com uma ação e 4 pontos de chi, você fica invisível por 1 minuto e ganha resistência a todos os danos, exceto energia. Pode gastar 8 pontos para conjurar 'projeção astral'."
+    },
+    {
+      "nivel": 20,
+      "nome": "Auto Aperfeiçoamento",
+      "descricao": "Se você rolar iniciativa e não tiver nenhum ponto de chi, recupera 4 pontos de chi."
+    },
+    {
+      "nivel": 4,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 8,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 12,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 16,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    },
+    {
+      "nivel": 19,
+      "nome": "Incremento no Valor de Habilidade",
+      "descricao": "Quando você alcança o 4º nível, e novamente nos níveis 8º, 12º, 16º e 19º, você pode aumentar um valor de habilidade em 2 pontos, ou pode aumentar dois valores de habilidade em 1 ponto cada. Como sempre, você não pode aumentar um valor de habilidade acima de 20 usando esta característica."
+    }
+  ],
+  "conjuracao": {
+    "possui_magia": false,
+    "atributo_conjuracao": null,
+    "tipo_conjuracao": null,
+    "truques_iniciais": 0,
+    "magias_iniciais": 0
+  },
+  "recursos_exclusivos": [
+    {
+      "id_recurso": "disciplinas_elementais",
+      "nome": "Disciplinas Elementais",
+      "descricao": "O Caminho dos Quatro Elementos ensina disciplinas mágicas. Elas requerem gastos de pontos de chi.",
+      "opcoes": [
+        {
+          "id": null,
+          "nome": "Cavalgar o Vento",
+          "nivel_minimo": 11,
+          "requisito_extra": null,
+          "descricao": "Gasta 4 pontos de chi para conjurar 'voo' em si mesmo."
+        },
+        {
+          "id": null,
+          "nome": "Chamas da Fênix",
+          "nivel_minimo": 11,
+          "requisito_extra": null,
+          "descricao": "Gasta 4 pontos de chi para conjurar 'bola de fogo'."
+        },
+        {
+          "id": null,
+          "nome": "Chicote de Água",
+          "nivel_minimo": null,
+          "requisito_extra": null,
+          "descricao": "Gasta 2 pontos de chi com uma ação para causar dano contundente e puxar (7,5m) ou derrubar um inimigo."
+        },
+        {
+          "id": null,
+          "nome": "Defesa Eterna da Montanha",
+          "nivel_minimo": 17,
+          "requisito_extra": null,
+          "descricao": "Gasta 5 pontos de chi para conjurar 'pele de pedra' em si mesmo."
+        },
+        {
+          "id": null,
+          "nome": "Golpe de Varredura Cauterizante",
+          "nivel_minimo": null,
+          "requisito_extra": null,
+          "descricao": "Gasta 2 pontos de chi para conjurar 'mãos flamejantes'."
+        },
+        {
+          "id": null,
+          "nome": "Gongo do Pico",
+          "nivel_minimo": 6,
+          "requisito_extra": null,
+          "descricao": "Gasta 3 pontos de chi para conjurar 'despedaçar'."
+        },
+        {
+          "id": null,
+          "nome": "Investida dos Espíritos da Ventania",
+          "nivel_minimo": null,
+          "requisito_extra": null,
+          "descricao": "Gasta 2 pontos de chi para conjurar 'lufada de vento'."
+        },
+        {
+          "id": null,
+          "nome": "Moldar o Rio Corrente",
+          "nivel_minimo": null,
+          "requisito_extra": null,
+          "descricao": "Gasta 1 ponto de chi para transformar até 9m² de água em gelo, ou vice-versa, permitindo remodelar a elevação e as formas de gelo criadas."
+        },
+        {
+          "id": null,
+          "nome": "Onda de Pedras Rolantes",
+          "nivel_minimo": 17,
+          "requisito_extra": null,
+          "descricao": "Gasta 6 pontos de chi para conjurar 'muralha de pedra'."
+        },
+        {
+          "id": null,
+          "nome": "Postura da Neblina",
+          "nivel_minimo": 11,
+          "requisito_extra": null,
+          "descricao": "Gasta 4 pontos de chi para conjurar 'forma gasosa'."
+        },
+        {
+          "id": null,
+          "nome": "Presas da Serpente de Fogo",
+          "nivel_minimo": null,
+          "requisito_extra": null,
+          "descricao": "Gasta 1 ponto de chi para aumentar o alcance dos desarmados em 3m e transformá-los em dano de fogo; gasta 1 a mais no acerto para causar +1d10 de fogo."
+        },
+        {
+          "id": null,
+          "nome": "Punho do Ar Contínuo",
+          "nivel_minimo": null,
+          "requisito_extra": null,
+          "descricao": "Gasta 2 pontos de chi para forçar resistência de Força num alvo a 9m. Falha resulta em 3d10 contundente e arremessa para longe em 6m."
+        },
+        {
+          "id": null,
+          "nome": "Punho dos Quatro Trovões",
+          "nivel_minimo": null,
+          "requisito_extra": null,
+          "descricao": "Gasta 2 pontos de chi para conjurar 'onda trovejante'."
+        },
+        {
+          "id": null,
+          "nome": "Rio de Chamas Famintas",
+          "nivel_minimo": 17,
+          "requisito_extra": null,
+          "descricao": "Gasta 5 pontos de chi para conjurar 'muralha de fogo'."
+        },
+        {
+          "id": null,
+          "nome": "Serragem do Vento do Norte",
+          "nivel_minimo": 6,
+          "requisito_extra": null,
+          "descricao": "Gasta 3 pontos de chi para conjurar 'imobilizar pessoa'."
+        },
+        {
+          "id": null,
+          "nome": "Sintonia Elemental",
+          "nivel_minimo": null,
+          "requisito_extra": null,
+          "descricao": "Efeitos inofensivos de água, ar, fogo ou terra (ex: chuva de faíscas, brisas leves, acender velas ou gelar 0,5kg de inorgânico)."
+        },
+        {
+          "id": null,
+          "nome": "Sopro do Inverno",
+          "nivel_minimo": 17,
+          "requisito_extra": null,
+          "descricao": "Gasta 6 pontos de chi para conjurar 'cone de frio'."
+        }
+      ]
+    }
+  ],
+  "subclasses": [
+    {
+      "id": "caminho_da_mao_aberta",
+      "nome": "Caminho da Mão Aberta",
+      "descricao": "Mestres supremos das artes de combate marcial, capazes de empurrar oponentes, curar ferimentos próprios e criar vibrações letais.",
+      "magias_de_subclasse": {
+        "possui": false,
+        "tipo": null,
+        "lista_por_nivel": {}
+      },
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Técnica da Mão Aberta",
+          "descricao": "Quando atinge criatura com Rajada de Golpes, pode impor queda (Força), empurrão de 4,5m (Destreza) ou impedi-la de usar reações."
+        },
+        {
+          "nivel": 6,
+          "nome": "Integridade Corporal",
+          "descricao": "Com uma ação, pode recuperar PV igual a três vezes seu nível de monge (1 uso por descanso longo)."
+        },
+        {
+          "nivel": 11,
+          "nome": "Tranquilidade",
+          "descricao": "No fim de um descanso longo, ganha o efeito da magia 'santuário' que dura até o começo do próximo descanso longo."
+        },
+        {
+          "nivel": 17,
+          "nome": "Palma Vibrante",
+          "descricao": "Gasta 3 chi no acerto desarmado para criar vibrações por dias iguais ao nível de monge. Com uma ação depois, o alvo faz teste de Constituição: sucesso toma 10d10 necrótico; falha é reduzido a 0 PV."
+        }
+      ]
+    },
+    {
+      "id": "caminho_da_sombra",
+      "nome": "Caminho da Sombra",
+      "descricao": "Monges furtivos, também chamados ninjas ou dançarinos das sombras, que servem como espiões, ladrões ou assassinos guiados pelo sigilo.",
+      "magias_de_subclasse": {
+        "possui": false,
+        "tipo": null,
+        "lista_por_nivel": {}
+      },
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Artes Sombrias",
+          "descricao": "Pode gastar 2 pontos de chi para conjurar 'escuridão', 'visão no escuro', 'passos sem pegadas' ou 'silêncio'. Aprende o truque 'ilusão menor'."
+        },
+        {
+          "nivel": 6,
+          "nome": "Passo das Sombras",
+          "descricao": "Em penumbra ou escuridão, com ação bônus, pode se teletransportar até 18 metros para outra área escurecida, ganhando vantagem no próximo ataque corpo-a-corpo neste turno."
+        },
+        {
+          "nivel": 11,
+          "nome": "Manto de Sombras",
+          "descricao": "Em penumbra ou escuridão, usa ação para se tornar invisível até atacar, conjurar ou ir para luz plena."
+        },
+        {
+          "nivel": 17,
+          "nome": "Oportunista",
+          "descricao": "Sempre que uma criatura a 1,5m for atingida por um ataque de outrem, você pode usar a reação para realizar um ataque corpo-a-corpo contra ela."
+        }
+      ]
+    },
+    {
+      "id": "caminho_dos_quatro_elementos",
+      "nome": "Caminho dos Quatro Elementos",
+      "descricao": "Ensina a se alinhar com as forças da criação e moldar os elementos à vontade, usando o chi para manipular água, ar, fogo e terra.",
+      "magias_de_subclasse": {
+        "possui": true,
+        "tipo": "Disciplinas Elementais",
+        "lista_por_nivel": {}
+      },
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Discípulo dos Elementos",
+          "descricao": "Você aprende Sintonia Elemental e uma disciplina elemental à sua escolha. Aprende disciplinas adicionais nos níveis 6, 11 e 17. Permite gastar chi adicional (após o nível 5) para aumentar o nível da magia correspondente."
+        }
+      ]
+    }
+  ]
+}
