@@ -47,6 +47,15 @@ export function WizardLayout() {
   const canGoNext = isStepComplete(currentStep, character)
   const isSecondToLastStep = currentStepIndex === steps.length - 2
 
+  const nextButtonLabel = isSecondToLastStep ? (
+    t('wizard.nav.finish')
+  ) : (
+    <>
+      {t('wizard.nav.next')}
+      <ChevronRight size={16} aria-hidden="true" />
+    </>
+  )
+
   return (
     <div className="wizard-layout">
       <header className="wizard-header">
@@ -87,6 +96,19 @@ export function WizardLayout() {
         </ol>
       </nav>
 
+      {currentStep !== 'finalSheet' && (
+        <div className="wizard-nav-top">
+          <button
+            type="button"
+            className="btn btn--primary"
+            onClick={() => dispatch({ type: 'GO_NEXT' })}
+            disabled={!canGoNext}
+          >
+            {nextButtonLabel}
+          </button>
+        </div>
+      )}
+
       <main className="wizard-content">
         <StepComponent />
       </main>
@@ -107,14 +129,7 @@ export function WizardLayout() {
             onClick={() => dispatch({ type: 'GO_NEXT' })}
             disabled={!canGoNext}
           >
-            {isSecondToLastStep ? (
-              t('wizard.nav.finish')
-            ) : (
-              <>
-                {t('wizard.nav.next')}
-                <ChevronRight size={16} aria-hidden="true" />
-              </>
-            )}
+            {nextButtonLabel}
           </button>
         </footer>
       )}
