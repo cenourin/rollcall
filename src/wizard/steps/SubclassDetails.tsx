@@ -41,7 +41,9 @@ export function SubclassDetails({
 
       <p className="helper-text">{spellcastingDetail}</p>
 
-      {subclass.spellcasting && <ClassProgressionTable spellcasting={subclass.spellcasting} />}
+      {subclass.spellcasting?.levelProgression && (
+        <ClassProgressionTable rows={subclass.spellcasting.levelProgression} />
+      )}
 
       <section>
         <h3>{t('wizard.classDetails.features')}</h3>

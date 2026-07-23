@@ -18,7 +18,7 @@ import { Modal } from '../../components/Modal'
 import { computeGrantedSpellKeys } from '../../domain/calculations'
 import { useWizard } from '../WizardContext'
 import { MULTI_PICK_RESOURCE_COUNTS, SINGLE_PICK_RESOURCE_KEYS } from '../resourcePickConfig'
-import { ClassProgressionTable } from './ClassProgressionTable'
+import { BARE_LEVEL_PROGRESSION, ClassProgressionTable } from './ClassProgressionTable'
 import { GrantedSpellList } from './GrantedSpellList'
 import { SubclassDetails } from './SubclassDetails'
 import './steps.css'
@@ -70,12 +70,10 @@ export function SubclassStep() {
     <div className="step">
       <h2>{t('wizard.steps.subclass')}</h2>
 
-      {classDef.spellcasting && (
-        <ClassProgressionTable
-          spellcasting={classDef.spellcasting}
-          featuresByLevel={classFeaturesByLevel}
-        />
-      )}
+      <ClassProgressionTable
+        rows={classDef.spellcasting?.levelProgression ?? classDef.levelProgression ?? BARE_LEVEL_PROGRESSION}
+        featuresByLevel={classFeaturesByLevel}
+      />
 
       {singlePickResources.map((resource) => (
         <div key={resource.key} className="equipment-group">
