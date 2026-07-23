@@ -636,13 +636,15 @@
       }
     },
     "abilityScores": {
-      "instructions": "Click a value, then click the ability you want to assign it to. Click a filled ability again to release its value."
+      "instructions": "Click a value, then click the ability you want to assign it to. Click a filled ability again to release its value.",
+      "spellcastingAbility": "Spellcasting Ability"
     },
     "skills": {
       "instructions": "Choose {{count}} skills from {{className}}.",
       "selected": "{{selected}}/{{limit}} selected",
       "grantedByRace": "Granted by race",
-      "grantedByBackground": "Granted by background"
+      "grantedByBackground": "Granted by background",
+      "fullListHint": "Every skill is listed below with its current bonus, including ones you don't have yet — so it's easy to see what's missing."
     },
     "equipment": {
       "classEquipment": "Class equipment",
@@ -668,7 +670,9 @@
       "componentSomatic": "S",
       "componentMaterial": "M",
       "cantripBadge": "Cantrip",
-      "spellBadge": "Spell"
+      "spellBadge": "Spell",
+      "showDescription": "Show description",
+      "hideDescription": "Hide description"
     },
     "finalSheet": {
       "level": "Level",
@@ -686,6 +690,8 @@
       "spells": "Spells",
       "spellSaveDc": "Spell Save DC",
       "spellAttackBonus": "Spell Attack Bonus",
+      "spellSaveDcFormula": "Spell save DC = 8 + your proficiency bonus + your {{ability}} modifier",
+      "spellAttackBonusFormula": "Spell attack modifier = your proficiency bonus + your {{ability}} modifier",
       "background": "Background",
       "proficient": "Proficient",
       "languages": "Languages",

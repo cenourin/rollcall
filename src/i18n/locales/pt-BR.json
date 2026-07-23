@@ -6287,13 +6287,15 @@
       }
     },
     "abilityScores": {
-      "instructions": "Clique em um valor e depois no atributo desejado para atribuí-lo. Clique num atributo já preenchido para liberar o valor de volta."
+      "instructions": "Clique em um valor e depois no atributo desejado para atribuí-lo. Clique num atributo já preenchido para liberar o valor de volta.",
+      "spellcastingAbility": "Habilidade de Conjuração"
     },
     "skills": {
       "instructions": "Escolha {{count}} perícias de {{className}}.",
       "selected": "{{selected}}/{{limit}} selecionadas",
       "grantedByRace": "Concedida pela raça",
-      "grantedByBackground": "Concedida pelo antecedente"
+      "grantedByBackground": "Concedida pelo antecedente",
+      "fullListHint": "Todas as perícias estão listadas abaixo com o bônus atual, incluindo as que você ainda não tem — assim fica fácil ver o que falta."
     },
     "equipment": {
       "classEquipment": "Equipamento de classe",
@@ -6319,7 +6321,9 @@
       "componentSomatic": "S",
       "componentMaterial": "M",
       "cantripBadge": "Truque",
-      "spellBadge": "Magia"
+      "spellBadge": "Magia",
+      "showDescription": "Ver descrição",
+      "hideDescription": "Ocultar descrição"
     },
     "finalSheet": {
       "level": "Nível",
@@ -6337,6 +6341,8 @@
       "spells": "Magias",
       "spellSaveDc": "CD de Magia",
       "spellAttackBonus": "Bônus de Ataque com Magia",
+      "spellSaveDcFormula": "CD para suas magias = 8 + bônus de proficiência + seu modificador de {{ability}}",
+      "spellAttackBonusFormula": "Modificador de ataque de magia = seu bônus de proficiência + seu modificador de {{ability}}",
       "background": "Antecedente",
       "proficient": "Proficiente",
       "languages": "Idiomas",
