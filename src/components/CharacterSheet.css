@@ -54,12 +54,17 @@
   line-height: 1.4;
 }
 
+.character-sheet__summary {
+  font-size: clamp(0.75rem, 3vw, 0.95rem);
+}
+
 .character-sheet__header-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
   flex-wrap: wrap;
+  margin-bottom: 0.5rem;
 }
 
 .character-sheet__header-badges {
@@ -165,7 +170,7 @@
 }
 
 .stat-tile__label {
-  font-size: 0.75rem;
+  font-size: clamp(0.6rem, 2.4vw, 0.75rem);
   color: var(--color-text-muted);
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -181,7 +186,7 @@
   /* stats/attributes are explicitly excluded from the display font in identidade-visual.md */
   font-family: var(--font-body);
   font-weight: 700;
-  font-size: 1.5rem;
+  font-size: clamp(1.05rem, 4.5vw, 1.5rem);
   color: var(--color-primary);
   white-space: nowrap;
 }
@@ -368,4 +373,39 @@
 
 .spell-option--static:hover {
   border-color: var(--color-border);
+}
+
+@media (max-width: 600px) {
+  .character-sheet__header-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.6rem;
+  }
+
+  .character-sheet__header-badges {
+    width: 100%;
+  }
+
+  .character-sheet__name-input {
+    flex-basis: auto;
+    width: 100%;
+  }
+
+  .character-sheet__stats,
+  .character-sheet__abilities {
+    grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+    gap: 0.5rem;
+  }
+
+  .stat-tile {
+    padding: 0.5rem;
+  }
+
+  .character-sheet__columns {
+    gap: 1rem;
+  }
+
+  .spellcasting-summary {
+    gap: 1rem;
+  }
 }

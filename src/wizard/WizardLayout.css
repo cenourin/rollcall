@@ -52,6 +52,7 @@
 .wizard-timeline__item {
   position: relative;
   flex: 1;
+  min-width: 0;
   display: flex;
   justify-content: center;
   transition: opacity 0.2s ease;
@@ -133,11 +134,35 @@
 .wizard-timeline__label {
   font-size: 0.75rem;
   white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
 }
 
 .wizard-timeline__item--active .wizard-timeline__label {
   color: var(--color-primary);
   font-weight: 600;
+}
+
+/* past 7 steps, labels no longer fit side by side without crowding — keep only
+   the active step's label, matching the narrow-viewport behavior below. The
+   active label is lifted out of flex flow so it can show the full word
+   instead of being squeezed (and ellipsized) into its item's 1/9th share. */
+.wizard-timeline:has(.wizard-timeline__item:nth-child(8))
+  .wizard-timeline__item:not(.wizard-timeline__item--active)
+  .wizard-timeline__label {
+  display: none;
+}
+
+.wizard-timeline:has(.wizard-timeline__item:nth-child(8))
+  .wizard-timeline__item--active
+  .wizard-timeline__label {
+  position: absolute;
+  top: 100%;
+  margin-top: 0.4rem;
+  overflow: visible;
+  max-width: none;
+  text-overflow: clip;
 }
 
 .wizard-timeline__button:not(:disabled) {

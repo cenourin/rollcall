@@ -11,3 +11,10 @@
   padding: 2rem;
   text-align: center;
 }
+
+@media (max-width: 600px) {
+  .character-page {
+    padding: 1.25rem 0.85rem;
+    gap: 1rem;
+  }
+}
