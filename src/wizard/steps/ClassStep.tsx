@@ -1,8 +1,10 @@
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { Dumbbell, Heart, ShieldCheck, Swords } from 'lucide-react'
+import { Dumbbell, Heart, Info, ShieldCheck, Swords } from 'lucide-react'
 import { CLASSES } from '../../data/classes'
 import { Modal } from '../../components/Modal'
+import { FilterChipGroup } from '../../components/FilterChipGroup'
+import { ABILITY_KEYS, type AbilityKey } from '../../types/character'
 import { useWizard } from '../WizardContext'
 import { ClassDetails } from './ClassDetails'
 import './steps.css'
@@ -17,13 +19,35 @@ export function ClassStep() {
   const { t } = useTranslation()
   const { character, dispatch } = useWizard()
   const [detailsKey, setDetailsKey] = useState<string | null>(null)
+  const [abilityFilter, setAbilityFilter] = useState<AbilityKey | null>(null)
   const detailsClass = CLASSES.find((c) => c.key === detailsKey) ?? null
+
+  const filteredClasses = CLASSES.filter(
+    (classDef) => !abilityFilter || classDef.primaryAbilities.includes(abilityFilter),
+  )
 
   return (
     <div className="step">
       <h2>{t('wizard.steps.class')}</h2>
+
+      <div className="filter-bar">
+        <FilterChipGroup
+          label={t('wizard.class.filterByPrimaryAbility')}
+          value={abilityFilter}
+          onChange={setAbilityFilter}
+          options={ABILITY_KEYS.map((key) => ({ key, label: t(`ability.${key}`) }))}
+        />
+        {abilityFilter && (
+          <button type="button" className="filter-bar__clear" onClick={() => setAbilityFilter(null)}>
+            {t('wizard.filters.clear')}
+          </button>
+        )}
+      </div>
+
+      {filteredClasses.length === 0 && <p className="helper-text">{t('wizard.filters.noResults')}</p>}
+
       <div className="selection-grid">
-        {CLASSES.map((classDef) => {
+        {filteredClasses.map((classDef) => {
           const savingThrows = classDef.savingThrows.map((a) => t(`ability.${a}`)).join(' & ')
           const joinerKey = PRIMARY_ABILITY_JOINERS[classDef.key] ?? 'and'
           const primaryAbilities = classDef.primaryAbilities
@@ -74,6 +98,7 @@ export function ClassStep() {
                 className="selection-card__details-btn"
                 onClick={() => setDetailsKey(classDef.key)}
               >
+                <Info size={14} aria-hidden="true" />
                 {t('wizard.classDetails.viewDetails')}
               </button>
             </div>
